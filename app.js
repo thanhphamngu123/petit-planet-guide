@@ -19,11 +19,6 @@
   let activeSpeciesFilter = 'all';
   let selectedFlower = null; // { speciesId, colorId }
 
-  // Planner state (5x5)
-  let plannerSpeciesId = 'sunflower';
-  let plannerBrushColor = 'yellow'; // colorId or 'eraser'
-  let grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-
   async function loadData() {
     try {
       const res = await fetch('data.json', { cache: 'no-store' });
@@ -303,7 +298,6 @@
       <div class="sample-layout-box">
         <div class="sample-layout-header">
           <h4>🟩 Ô đất mẫu (Tính cả 8 ô xung quanh &amp; ô chéo)</h4>
-          <button type="button" class="btn-open-planner" id="btn-send-to-planner">Mở trong Giả Lập 5×5 →</button>
         </div>
         <div class="sample-toggle-row">
           <button type="button" class="sample-mode-btn active" data-mode="checker">♟️ Kiểu Xen Kẽ (Khuyên dùng)</button>
@@ -341,234 +335,10 @@
             : `Đặt <strong>${p1?.viName}</strong> + <strong>${p2?.viName}</strong> sát nhau: hoa lai mọc ở 2 ô trống chính giữa (các ô ngoài rìa chỉ chạm 1 cây dễ bị nhân bản).`;
       });
     });
-
-    document.getElementById('btn-send-to-planner')?.addEventListener('click', () => {
-      plannerSpeciesId = sp.id;
-      const select = document.getElementById('planner-species');
-      if (select) select.value = sp.id;
-      plannerBrushColor = finalPair[0];
-      grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-      if (currentSampleMode === 'checker') {
-        for (let r = 0; r < 5; r++) {
-          for (let c = 0; c < 5; c++) {
-            if ((r + c) % 2 === 0) {
-              grid[r][c] = r % 2 === 0 ? finalPair[0] : finalPair[1];
-            }
-          }
-        }
-      } else {
-        grid[1][1] = finalPair[0];
-        grid[1][2] = finalPair[1];
-        grid[3][1] = finalPair[0];
-        grid[3][2] = finalPair[1];
-      }
-      renderPalette();
-      renderGrid();
-      document.querySelector('.tab-btn[data-tab="planner"]')?.click();
-    });
   }
 
   // ========================
-  // TAB 2: GIẢ LẬP Ô ĐẤT 5x5
-  // ========================
-  function initPlanner() {
-    const select = document.getElementById('planner-species');
-    if (!APP_DATA.flowers.length) return;
-
-    select.innerHTML = APP_DATA.flowers
-      .map((f) => `<option value="${f.id}">${f.emoji} ${f.viName} (${f.name})</option>`)
-      .join('');
-    plannerSpeciesId = APP_DATA.flowers[0].id;
-    select.value = plannerSpeciesId;
-
-    select.addEventListener('change', () => {
-      plannerSpeciesId = select.value;
-      const sp = APP_DATA.flowers.find((f) => f.id === plannerSpeciesId);
-      plannerBrushColor = Object.keys(sp.colors)[0];
-      grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-      renderPalette();
-      renderGrid();
-    });
-
-    document.getElementById('preset-isolated').addEventListener('click', applyIsolatedPreset);
-    document.getElementById('preset-checker').addEventListener('click', applyCheckerPreset);
-    document.getElementById('preset-clear').addEventListener('click', () => {
-      grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-      renderGrid();
-    });
-
-    renderPalette();
-    applyIsolatedPreset();
-  }
-
-  function applyIsolatedPreset() {
-    const sp = APP_DATA.flowers.find((f) => f.id === plannerSpeciesId);
-    if (!sp) return;
-    const firstRecipe = sp.recipes[0];
-    const c1 = firstRecipe ? firstRecipe.parents[0][0] : Object.keys(sp.colors)[0];
-    const c2 = firstRecipe ? firstRecipe.parents[0][1] : Object.keys(sp.colors)[1] || c1;
-
-    grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-    // Cặp 1 ở hàng 1, cặp 2 ở hàng 3 — tách rời hoàn toàn để không lai chéo nhầm
-    grid[1][1] = c1;
-    grid[1][2] = c2;
-    grid[3][1] = c1;
-    grid[3][2] = c2;
-    renderGrid();
-  }
-
-  function applyCheckerPreset() {
-    const sp = APP_DATA.flowers.find((f) => f.id === plannerSpeciesId);
-    if (!sp) return;
-    const firstRecipe = sp.recipes[0];
-    const c1 = firstRecipe ? firstRecipe.parents[0][0] : Object.keys(sp.colors)[0];
-    const c2 = firstRecipe ? firstRecipe.parents[0][1] : Object.keys(sp.colors)[1] || c1;
-
-    grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-    for (let r = 0; r < 5; r++) {
-      for (let c = 0; c < 5; c++) {
-        if ((r + c) % 2 === 0) {
-          grid[r][c] = r % 2 === 0 ? c1 : c2;
-        }
-      }
-    }
-    renderGrid();
-  }
-
-  function renderPalette() {
-    const container = document.getElementById('color-palette');
-    const sp = APP_DATA.flowers.find((f) => f.id === plannerSpeciesId);
-    if (!sp) return;
-
-    const items = Object.entries(sp.colors)
-      .map(
-        ([cid, c]) => `
-        <button class="palette-btn ${plannerBrushColor === cid ? 'active' : ''}" data-brush="${cid}">
-          ${c.img ? `<img class="pill-icon" src="${c.img}" alt="${c.viName}" />` : `<span class="swatch" style="width:18px;height:18px;background:${c.hex};"></span>`}
-          <span>${c.viName}</span>
-        </button>`
-      )
-      .join('');
-
-    container.innerHTML = `
-      ${items}
-      <button class="palette-btn ${plannerBrushColor === 'eraser' ? 'active' : ''}" data-brush="eraser">
-        <span>🧹</span>
-        <span>Xóa ô đất</span>
-      </button>`;
-
-    container.querySelectorAll('.palette-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        plannerBrushColor = btn.dataset.brush;
-        renderPalette();
-      });
-    });
-  }
-
-  function getNeighbors(r, c) {
-    const dirs = [
-      [-1, 0], [1, 0], [0, -1], [0, 1],
-      [-1, -1], [-1, 1], [1, -1], [1, 1]
-    ];
-    const res = [];
-    for (const [dr, dc] of dirs) {
-      const nr = r + dr;
-      const nc = c + dc;
-      if (nr >= 0 && nr < 5 && nc >= 0 && nc < 5) {
-        res.push({ r: nr, c: nc, val: grid[nr][nc] });
-      }
-    }
-    return res;
-  }
-
-  function findPossibleOffspring(sp, neighborColors) {
-    const results = new Set();
-    for (let i = 0; i < neighborColors.length; i++) {
-      for (let j = i + 1; j < neighborColors.length; j++) {
-        const a = neighborColors[i];
-        const b = neighborColors[j];
-        for (const recipe of sp.recipes) {
-          for (const pair of recipe.parents) {
-            if ((pair[0] === a && pair[1] === b) || (pair[0] === b && pair[1] === a)) {
-              results.add(sp.colors[recipe.result]?.viName || recipe.result);
-            }
-          }
-        }
-      }
-    }
-    return Array.from(results);
-  }
-
-  function renderGrid() {
-    const gridEl = document.getElementById('garden-grid');
-    const statsEl = document.getElementById('planner-stats');
-    const sp = APP_DATA.flowers.find((f) => f.id === plannerSpeciesId);
-    if (!sp) return;
-
-    let plantedCount = 0;
-    let spawnSlotCount = 0;
-    let lonelyCount = 0;
-    const allPossibleOffspring = new Set();
-
-    let html = '';
-    for (let r = 0; r < 5; r++) {
-      for (let c = 0; c < 5; c++) {
-        const cellVal = grid[r][c];
-        const neighbors = getNeighbors(r, c).filter((n) => n.val !== null);
-
-        if (cellVal) {
-          plantedCount++;
-          const col = sp.colors[cellVal];
-          const isLonely = neighbors.length === 0;
-          if (isLonely) lonelyCount++;
-          const cellVisual = col?.img
-            ? `<img class="cell-icon" src="${col.img}" alt="${col.viName}" />`
-            : `<span class="cell-dot" style="background:${col?.hex || '#fff'};"></span>`;
-          html += `
-            <div class="soil-cell ${isLonely ? 'warn-alone' : ''}" data-r="${r}" data-c="${c}" title="${col?.viName || cellVal}${isLonely ? ' (Đứng lẻ một mình, dễ tự nhân bản)' : ''}">
-              ${cellVisual}
-              <span class="cell-label">${col?.viName || cellVal}</span>
-            </div>`;
-        } else {
-          const neighborColors = neighbors.map((n) => n.val);
-          const offspring = findPossibleOffspring(sp, neighborColors);
-          if (offspring.length > 0) {
-            spawnSlotCount++;
-            offspring.forEach((o) => allPossibleOffspring.add(o));
-          }
-          html += `
-            <div class="soil-cell ${offspring.length > 0 ? 'can-spawn' : ''}" data-r="${r}" data-c="${c}">
-              ${
-                offspring.length > 0
-                  ? `<span class="spawn-badge">🌱 Ra:<br/>${offspring.slice(0, 2).join(', ')}</span>`
-                  : `<span style="font-size:11px;color:#786554;">Trống</span>`
-              }
-            </div>`;
-        }
-      }
-    }
-
-    gridEl.innerHTML = html;
-    gridEl.querySelectorAll('.soil-cell').forEach((cell) => {
-      cell.addEventListener('click', () => {
-        const r = Number(cell.dataset.r);
-        const c = Number(cell.dataset.c);
-        grid[r][c] = plannerBrushColor === 'eraser' ? null : plannerBrushColor;
-        renderGrid();
-      });
-    });
-
-    statsEl.innerHTML = `
-      <div>🌱 Số cây đang trồng: <strong>${plantedCount}</strong></div>
-      <div>✨ Ô trống có thể mọc hoa lai: <strong style="color:var(--green)">${spawnSlotCount}</strong></div>
-      <div>🌸 Màu lai có thể nhận: <strong>${allPossibleOffspring.size ? Array.from(allPossibleOffspring).join(', ') : 'Chưa có cặp hợp lệ'}</strong></div>
-      ${lonelyCount > 0 ? `<div style="color:var(--accent);">⚠️ Có ${lonelyCount} cây đứng lẻ (nên đặt cặp 2 cây sát nhau).</div>` : ''}
-      ${spawnSlotCount > 10 ? `<div style="color:var(--danger);">⚠️ Vượt quá giới hạn ~10 hoa mọc mới/ngày của hành tinh.</div>` : ''}
-    `;
-  }
-
-  // ========================
-  // TAB 3 & 4: CROPS & MECHANICS
+  // TAB 2: CROPS & MECHANICS
   // ========================
   let activeCropCat = 'all';
   let selectedCropId = 'tomato';
@@ -659,32 +429,32 @@
     el.innerHTML = APP_DATA.crops
       .map((crop) => {
         let cardImg = crop.img;
-        let gridData = crop.grid;
+        let gridData = crop.grid.map((row) => row.map((txt) => ({ label: txt, img: '' })));
         if (currentCrop) {
           if (crop.id === 'plump') {
             cardImg = currentCrop.imgs.plump;
             gridData = [
-              [currentCrop.viName, currentCrop.viName, currentCrop.viName],
-              [currentCrop.viName, currentCrop.viName, currentCrop.viName]
+              [{ label: currentCrop.viName, img: currentCrop.imgs.normal }, { label: currentCrop.viName, img: currentCrop.imgs.normal }, { label: currentCrop.viName, img: currentCrop.imgs.normal }],
+              [{ label: currentCrop.viName, img: currentCrop.imgs.normal }, { label: currentCrop.viName, img: currentCrop.imgs.normal }, { label: currentCrop.viName, img: currentCrop.imgs.normal }]
             ];
           } else if (crop.id === 'strange') {
             cardImg = currentCrop.imgs.strange;
             gridData = [
-              [currentCrop.viName, partnerCrop.viName, currentCrop.viName],
-              [partnerCrop.viName, currentCrop.viName, partnerCrop.viName]
+              [{ label: currentCrop.viName, img: currentCrop.imgs.normal }, { label: partnerCrop.viName, img: partnerCrop.imgs.normal }, { label: currentCrop.viName, img: currentCrop.imgs.normal }],
+              [{ label: partnerCrop.viName, img: partnerCrop.imgs.normal }, { label: currentCrop.viName, img: currentCrop.imgs.normal }, { label: partnerCrop.viName, img: partnerCrop.imgs.normal }]
             ];
           } else if (crop.id === 'dreamcrown') {
             cardImg = currentCrop.imgs.dreamcrown;
             gridData = [
-              [`🌟 Plump ${currentCrop.viName}`, `🌱 Hạt ${currentCrop.viName}`],
-              [`🔮 Strange ${currentCrop.viName}`, `🌱 Hạt ${currentCrop.viName}`]
+              [{ label: `Plump`, img: currentCrop.imgs.plump }, { label: `Hạt thường`, img: currentCrop.imgs.normal }],
+              [{ label: `Strange`, img: currentCrop.imgs.strange }, { label: `Hạt thường`, img: currentCrop.imgs.normal }]
             ];
           }
         }
         const cols = gridData[0]?.length || 2;
         const cells = gridData
           .flat()
-          .map((txt) => `<div class="mini-cell">${txt}</div>`)
+          .map((cell) => `<div class="mini-cell">${cell.img ? `<img src="${cell.img}" alt="${cell.label}" />` : ''}<span>${cell.label}</span></div>`)
           .join('');
         return `
           <article class="crop-card">
@@ -728,7 +498,6 @@
     }
     renderSpeciesChips();
     renderFlowerList();
-    initPlanner();
     renderCrops();
     renderMechanics();
 

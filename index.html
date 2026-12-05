@@ -22,7 +22,6 @@
 
   <nav class="tabs" role="tablist">
     <button class="tab-btn active" data-tab="breeding" role="tab">🌸 Lai Tạo Hoa</button>
-    <button class="tab-btn" data-tab="planner" role="tab">🟩 Giả Lập Ô Đất 5×5</button>
     <button class="tab-btn" data-tab="crops" role="tab">🌾 Đột Biến Nông Sản</button>
     <button class="tab-btn" data-tab="mechanics" role="tab">📖 Quy Tắc &amp; Mẹo</button>
   </nav>
@@ -49,43 +48,7 @@
       </div>
     </section>
 
-    <!-- TAB 2: GIẢ LẬP XẾP Ô ĐẤT 5x5 -->
-    <section id="tab-planner" class="tab-panel">
-      <div class="planner-header">
-        <div>
-          <h2>Bảng Giả Lập Xếp Vườn (5×5)</h2>
-          <p>Chọn loài hoa và màu bên dưới, rồi bấm vào các ô đất để thử nghiệm cách xếp luống. Ô trống màu xanh lá là nơi mầm hoa mới có thể mọc.</p>
-        </div>
-        <div class="planner-presets">
-          <button class="btn-secondary" id="preset-isolated">✨ Mẫu Cặp Tách Rời</button>
-          <button class="btn-secondary" id="preset-checker">♟️ Mẫu Bàn Cờ</button>
-          <button class="btn-danger" id="preset-clear">🗑️ Xóa hết</button>
-        </div>
-      </div>
-
-      <div class="planner-body">
-        <div class="palette-card">
-          <label class="field-label" for="planner-species">1. Chọn loài hoa</label>
-          <select id="planner-species" class="select-input"></select>
-
-          <div class="field-label" style="margin-top: 16px;">2. Chọn màu để đặt lên đất</div>
-          <div id="color-palette" class="color-palette"></div>
-
-          <div class="planner-stats" id="planner-stats"></div>
-        </div>
-
-        <div class="grid-wrapper">
-          <div id="garden-grid" class="garden-grid"></div>
-          <div class="grid-legend">
-            <span><i class="dot dot-parent"></i> Cây đã trồng</span>
-            <span><i class="dot dot-spawn"></i> Ô trống có thể mọc hoa lai</span>
-            <span><i class="dot dot-clone"></i> Cảnh báo: Cây đứng lẻ (dễ tự nhân bản)</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 3: ĐỘT BIẾN NÔNG SẢN -->
+    <!-- TAB 2: ĐỘT BIẾN NÔNG SẢN -->
     <section id="tab-crops" class="tab-panel">
       <div class="section-intro">
         <h2>Cơ Chế Đột Biến Nông Sản: Plump → Strange → Dreamcrown</h2>
