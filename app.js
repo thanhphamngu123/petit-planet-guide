@@ -269,25 +269,50 @@
       return `<div class="mini-sample-cell ${roleClass}">${img}<span>${fallbackLabel || colorObj.viName}</span></div>`;
     };
 
-    const sampleGridHtml = `
-      <div class="sample-layout-box">
-        <div class="sample-layout-header">
-          <h4>🟩 Ô đất mẫu (Đặt cạnh nhau &amp; chừa trống)</h4>
-          <button type="button" class="btn-open-planner" id="btn-send-to-planner">Mở trong Giả Lập 5×5 →</button>
-        </div>
-        <div class="mini-sample-grid">
+    const renderSampleGridCells = (mode) => {
+      if (mode === 'pair') {
+        // Đặt cặp sát nhau ở giữa: chỉ có ô (0,1) và (2,1) chạm cả 2 cây; các ô góc dễ bị nhân bản
+        return `
           ${renderSampleCell(null, '', 'Ô trống')}
-          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
           ${renderSampleCell(null, '', 'Ô trống')}
           ${renderSampleCell(p1, 'is-parent', p1?.viName)}
           ${renderSampleCell(p2, 'is-parent', p2?.viName)}
+          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(null, '', 'Ô trống')}
           ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
           ${renderSampleCell(null, '', 'Ô trống')}
-          ${renderSampleCell(null, '', 'Ô trống')}
-          ${renderSampleCell(null, '', 'Ô trống')}
+        `;
+      }
+      // Kiểu Xen Kẽ (Checkerboard X): cả 4 ô trống chữ thập đều chạm cả p1 và p2 (tính cả đường chéo)
+      return `
+        ${renderSampleCell(p1, 'is-parent', p1?.viName)}
+        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(p2, 'is-parent', p2?.viName)}
+        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(p2, 'is-parent', p2?.viName)}
+        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(p2, 'is-parent', p2?.viName)}
+        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(p1, 'is-parent', p1?.viName)}
+      `;
+    };
+
+    const sampleGridHtml = `
+      <div class="sample-layout-box">
+        <div class="sample-layout-header">
+          <h4>🟩 Ô đất mẫu (Tính cả 8 ô xung quanh &amp; ô chéo)</h4>
+          <button type="button" class="btn-open-planner" id="btn-send-to-planner">Mở trong Giả Lập 5×5 →</button>
         </div>
-        <p style="font-size:11px;color:var(--text-muted);margin-top:8px;text-align:center;">
-          Đặt <strong>${p1?.viName}</strong> + <strong>${p2?.viName}</strong> sát nhau, tưới nước mỗi ngày để mọc ra <strong>${col.viName}</strong> ở ô trống kế bên.
+        <div class="sample-toggle-row">
+          <button type="button" class="sample-mode-btn active" data-mode="checker">♟️ Kiểu Xen Kẽ (Khuyên dùng)</button>
+          <button type="button" class="sample-mode-btn" data-mode="pair">👯 Kiểu Đặt Cặp</button>
+        </div>
+        <div class="mini-sample-grid" id="mini-sample-grid">
+          ${renderSampleGridCells('checker')}
+        </div>
+        <p id="sample-layout-caption" style="font-size:11px;color:var(--text-muted);margin-top:8px;text-align:center;">
+          Xếp <strong>xen kẽ</strong> giúp cả 4 ô trống đều kề/chéo với cả <strong>${p1?.viName}</strong> &amp; <strong>${p2?.viName}</strong>, tối đa tỷ lệ mọc <strong>${col.viName}</strong> và tránh nhân bản nhầm.
         </p>
       </div>`;
 
@@ -302,16 +327,40 @@
       <div class="tree-steps">${stepsHtml}</div>
       ${sampleGridHtml}`;
 
+    let currentSampleMode = 'checker';
+    panel.querySelectorAll('.sample-mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        currentSampleMode = btn.dataset.mode;
+        panel.querySelectorAll('.sample-mode-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('mini-sample-grid').innerHTML = renderSampleGridCells(currentSampleMode);
+        document.getElementById('sample-layout-caption').innerHTML =
+          currentSampleMode === 'checker'
+            ? `Xếp <strong>xen kẽ</strong> giúp cả 4 ô trống đều kề/chéo với cả <strong>${p1?.viName}</strong> &amp; <strong>${p2?.viName}</strong>, tối đa tỷ lệ mọc <strong>${col.viName}</strong> và tránh nhân bản nhầm.`
+            : `Đặt <strong>${p1?.viName}</strong> + <strong>${p2?.viName}</strong> sát nhau: hoa lai mọc ở 2 ô trống chính giữa (các ô ngoài rìa chỉ chạm 1 cây dễ bị nhân bản).`;
+      });
+    });
+
     document.getElementById('btn-send-to-planner')?.addEventListener('click', () => {
       plannerSpeciesId = sp.id;
       const select = document.getElementById('planner-species');
       if (select) select.value = sp.id;
       plannerBrushColor = finalPair[0];
       grid = Array.from({ length: 5 }, () => Array(5).fill(null));
-      grid[1][1] = finalPair[0];
-      grid[1][2] = finalPair[1];
-      grid[3][1] = finalPair[0];
-      grid[3][2] = finalPair[1];
+      if (currentSampleMode === 'checker') {
+        for (let r = 0; r < 5; r++) {
+          for (let c = 0; c < 5; c++) {
+            if ((r + c) % 2 === 0) {
+              grid[r][c] = r % 2 === 0 ? finalPair[0] : finalPair[1];
+            }
+          }
+        }
+      } else {
+        grid[1][1] = finalPair[0];
+        grid[1][2] = finalPair[1];
+        grid[3][1] = finalPair[0];
+        grid[3][2] = finalPair[1];
+      }
       renderPalette();
       renderGrid();
       document.querySelector('.tab-btn[data-tab="planner"]')?.click();
