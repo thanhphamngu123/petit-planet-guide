@@ -11,19 +11,18 @@
 
   <header class="topbar">
     <div class="brand">
-      <div class="brand-logo">🪐</div>
       <div>
         <h1>Petit Planet Guide</h1>
-        <p>Tra cứu công thức lai hoa &amp; giả lập ô đất trồng trọt</p>
+        <p>Tra cứu công thức lai hoa &amp; đột biến nông sản</p>
       </div>
     </div>
-    <div class="meta-pill" id="data-version-pill">Dữ liệu v1.0</div>
+    <div class="meta-pill" id="data-version-pill">Dữ liệu v1.2</div>
   </header>
 
   <nav class="tabs" role="tablist">
-    <button class="tab-btn active" data-tab="breeding" role="tab">🌸 Lai Tạo Hoa</button>
-    <button class="tab-btn" data-tab="crops" role="tab">🌾 Đột Biến Nông Sản</button>
-    <button class="tab-btn" data-tab="mechanics" role="tab">📖 Quy Tắc &amp; Mẹo</button>
+    <button class="tab-btn active" data-tab="breeding" role="tab">Lai Tạo Hoa</button>
+    <button class="tab-btn" data-tab="crops" role="tab">Đột Biến Nông Sản</button>
+    <button class="tab-btn" data-tab="mechanics" role="tab">Quy Tắc &amp; Mẹo</button>
   </nav>
 
   <main class="container">
@@ -40,7 +39,6 @@
         <div class="flower-list" id="flower-list"></div>
         <aside class="tree-panel" id="tree-panel">
           <div class="empty-tree">
-            <span class="empty-icon">🌱</span>
             <h3>Chọn một màu hoa lai để xem cây phả hệ</h3>
             <p>Web sẽ tự động truy ngược từ màu gốc đến màu hiếm bạn muốn trồng.</p>
           </div>
@@ -62,17 +60,17 @@
       <div id="crops-container" class="crops-grid"></div>
     </section>
 
-    <!-- TAB 4: QUY TẮC & MẸO -->
+    <!-- TAB 3: QUY TẮC & MẸO -->
     <section id="tab-mechanics" class="tab-panel">
       <div class="section-intro">
-        <h2>5 Quy Tắc Vàng Khi Trồng &amp; Lai Hoa</h2>
-        <p>Nắm vững các quy tắc này để không bị lãng phí lượt mọc hoa mỗi ngày.</p>
+        <h2>Quy Tắc Trồng Trọt &amp; Mẹo Chơi Petit Planet</h2>
+        <p>Tổng hợp các cơ chế quan trọng giúp tối ưu đất trồng, lên cấp Luca Arbor nhanh và kiếm nhiều Dough.</p>
       </div>
       <div id="mechanics-container" class="mechanics-grid"></div>
 
       <div class="data-note-card">
-        <h3>🔧 Dành cho chủ web: Cách cập nhật dữ liệu mới</h3>
-        <p>Toàn bộ danh sách hoa và công thức nằm trong file <code>data.json</code>. Khi game cập nhật thêm loài hoa mới hoặc bạn có bảng dữ liệu trích xuất từ game, chỉ cần mở <code>data.json</code> và thêm vào mảng <code>flowers</code> hoặc <code>recipes</code> — giao diện và máy tính giả lập sẽ tự động nhận công thức mới.</p>
+        <h3>Dành cho chủ web: Cách cập nhật dữ liệu mới</h3>
+        <p>Toàn bộ danh sách hoa, nông sản và quy tắc nằm trong file <code>data.json</code>. Khi game cập nhật thêm loài mới, chỉ cần mở <code>data.json</code> bổ sung vào mảng <code>flowers</code> hoặc <code>cropList</code> là web tự động cập nhật theo.</p>
       </div>
     </section>
   </main>

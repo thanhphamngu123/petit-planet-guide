@@ -9,33 +9,75 @@
   "mechanics": [
     {
       "id": "same-species",
-      "icon": "🧬",
-      "title": "Cùng loài mới lai được",
-      "desc": "Chỉ các bông hoa CÙNG LOÀI đặt gần nhau (kề cạnh hoặc chéo góc) mới thụ phấn chéo được (VD: Hướng dương + Hướng dương). Khác loài không lai được."
+      "tag": "Lai Hoa",
+      "title": "Chỉ lai được trong cùng một loài hoa",
+      "desc": "Chỉ các bông hoa CÙNG LOÀI đặt gần nhau (kề cạnh hoặc chéo góc) mới có thể thụ phấn chéo (VD: Hướng dương + Hướng dương). Trồng khác loài cạnh nhau sẽ không ra hoa lai."
     },
     {
       "id": "checkerboard",
-      "icon": "♟️",
-      "title": "Xếp xen kẽ (Checkerboard) chống nhân bản nhầm",
-      "desc": "Game tính tất cả 8 ô xung quanh một ô đất trống (kể cả 4 ô chéo). Xếp xen kẽ giúp mỗi ô trống đều tiếp xúc với cả 2 màu bố mẹ, tránh trường hợp ô trống chỉ chạm 1 cây dẫn đến tự nhân bản (cloning)."
+      "tag": "Lai Hoa",
+      "title": "Xếp xen kẽ (Checkerboard) để tránh nhân bản nhầm",
+      "desc": "Game tính tất cả 8 ô xung quanh một ô đất trống (bao gồm cả 4 ô chéo). Xếp xen kẽ giúp mọi ô trống đều chạm cả 2 màu bố mẹ, tránh trường hợp ô trống chỉ chạm 1 cây khiến cây tự nhân bản (cloning)."
     },
     {
       "id": "daily-cap",
-      "icon": "⏳",
-      "title": "Giới hạn ~10 hoa mới / ngày / hành tinh",
-      "desc": "Mỗi hành tinh chỉ mọc tối đa khoảng 10 bông hoa mới mỗi ngày sau khi reset. Không nên tưới quá nhiều hoa thường cùng lúc kẻo ăn mất lượt của hoa hiếm."
+      "tag": "Lai Hoa",
+      "title": "Giới hạn khoảng 10 hoa mới / ngày / hành tinh",
+      "desc": "Mỗi hành tinh chỉ mọc tối đa khoảng 10 bông hoa mới sau mỗi lần reset ngày. Đừng tưới quá nhiều hoa thường cùng lúc kẻo ăn hết lượt mọc của các cặp hoa hiếm."
     },
     {
       "id": "coop-water",
-      "icon": "💧",
-      "title": "Tưới nước mỗi ngày & Co-op",
-      "desc": "Phải tưới nước cho cây bố mẹ hàng ngày (hoặc nhờ trời mưa). Nhờ bạn bè sang hành tinh tưới hộ sẽ tăng mạnh tỷ lệ đột biến ra màu hiếm/Stellar."
+      "tag": "Lai Hoa",
+      "title": "Tưới nước mỗi ngày & nhờ bạn bè tưới hộ",
+      "desc": "Phải tưới nước cho hoa bố mẹ hàng ngày (hoặc nhờ thời tiết mưa/tuyết). Mời bạn bè hoặc hàng xóm sang hành tinh tưới hộ sẽ tăng mạnh tỷ lệ đột biến ra màu Rare/Stellar."
     },
     {
       "id": "plant-vs-pick",
-      "icon": "⛏️",
-      "title": "Phân biệt 'Plant' (Cả gốc) và 'Picked' (Hoa hái)",
-      "desc": "Dùng xẻng đào cả cây có chữ 'Plant' mới đem đi trồng lại để lai tiếp được. Hoa đã hái chỉ dùng làm thuốc nhuộm tóc, tặng quà hoặc chế đồ."
+      "tag": "Lai Hoa",
+      "title": "Phân biệt cây có chữ Plant và hoa đã hái",
+      "desc": "Dùng Xẻng (Shovel) đào cả bụi có chữ Plant mới đem đi trồng lại để lai tiếp được. Hoa hái rời chỉ dùng làm thuốc nhuộm tóc tại Spellbound Salon, tặng quà hoặc chế đồ."
+    },
+    {
+      "id": "crop-precision",
+      "tag": "Nông Sản",
+      "title": "Giữ nút thao tác để gieo hạt và tưới hàng loạt",
+      "desc": "Trong chế độ Precision Farming, bạn có thể nhấn giữ nút hành động và di chuyển để gieo hạt, tưới nước hoặc bón phân liên tục qua nhiều ô đất mà không cần bấm từng ô."
+    },
+    {
+      "id": "crop-shovel",
+      "tag": "Nông Sản",
+      "title": "Dùng Xẻng dời cây Plump/Strange, không thu hoạch nhầm",
+      "desc": "Khi đã mọc ra cây Plump hoặc Strange, tuyệt đối không bấm thu hoạch thành nguyên liệu rời nếu muốn ghép Dreamcrown. Hãy dùng Xẻng đào nguyên gốc để di chuyển vào khối 2x2."
+    },
+    {
+      "id": "luca-arbor",
+      "tag": "Tiến Trình",
+      "title": "Mẹo cày cấp Luca Arbor nhanh trong ngày đầu",
+      "desc": "Thay vì cố cày max cấp một thành tựu, hãy làm mốc cấp 1 của thật nhiều thành tựu dễ (nhổ cỏ, chặt gỗ, bắt bọ, câu cá) để gom Luca nhanh, sớm đạt mốc mở hệ thống thời tiết và mở rộng đất."
+    },
+    {
+      "id": "greenmarket",
+      "tag": "Kinh Tế",
+      "title": "Kiểm tra bảng giá Greenmarket trước khi bán nông sản",
+      "desc": "Giá thu mua tại Greenmarket của Glenn thay đổi mỗi ngày (thường có thưởng độ tươi cho nông sản mới thu hoạch). Có thể sang hành tinh của bạn bè để tìm bảng giá cao hơn trước khi xả kho."
+    },
+    {
+      "id": "stardash",
+      "tag": "Kinh Tế",
+      "title": "Ưu tiên trả đơn StarDash và không tiêu Dough sớm",
+      "desc": "Hoàn thành đơn đặt hàng StarDash của hàng xóm giúp kiếm Dough ổn định và tăng điểm thân thiết. Thời gian đầu nên ưu tiên giữ Dough để nâng cấp nhà và mở rộng ô đất trước khi mua đồ trang trí."
+    },
+    {
+      "id": "starsea",
+      "tag": "Khám Phá",
+      "title": "Dùng hết lượt Star Anchor mỗi ngày đi Starsea",
+      "desc": "Mua Star Anchor tại Loomix Mart (bằng Footprints) để chèo thuyền khám phá các tiểu đảo (Islets). Đây là nguồn chính để tìm hạt giống/bụi hoa mới (Bellflower, Violet, Agapanthus, Moss Rose...) và vật phẩm hiếm."
+    },
+    {
+      "id": "neighbors",
+      "tag": "Hàng Xóm",
+      "title": "Trò chuyện & tặng quà hàng xóm mỗi ngày",
+      "desc": "Tăng cấp thân thiết với các Fuzzy Neighbors giúp mở khóa thêm công thức nấu ăn, bộ nội thất độc quyền, hạt giống mới và các mốc nhiệm vụ phát triển hành tinh."
     }
   ],
   "flowers": [
@@ -44,7 +86,6 @@
       "name": "Sunflower",
       "viName": "Hướng Dương",
       "galaxy": "Taffeh",
-      "emoji": "🌻",
       "colors": {
         "yellow": {
           "name": "Yellow",
@@ -133,7 +174,6 @@
       "name": "Lily",
       "viName": "Hoa Loa Kèn (Lily)",
       "galaxy": "Hexia",
-      "emoji": "🌷",
       "colors": {
         "white": {
           "name": "White",
@@ -222,7 +262,6 @@
       "name": "King Protea",
       "viName": "Hoàng Đế (King Protea)",
       "galaxy": "Taffeh",
-      "emoji": "👑",
       "colors": {
         "white": {
           "name": "White",
@@ -311,7 +350,6 @@
       "name": "Mooncycle Rose",
       "viName": "Hoa Hồng Mooncycle",
       "galaxy": "Hexia",
-      "emoji": "🌹",
       "colors": {
         "pink": {
           "name": "Pink",
@@ -400,7 +438,6 @@
       "name": "Daisy",
       "viName": "Hoa Cúc (Daisy)",
       "galaxy": "Hexia",
-      "emoji": "🌼",
       "colors": {
         "white": {
           "name": "White",
@@ -489,7 +526,6 @@
       "name": "Amaryllis",
       "viName": "Hoa Loa Kèn Đỏ (Amaryllis)",
       "galaxy": "Taffeh",
-      "emoji": "🌺",
       "colors": {
         "orange": {
           "name": "Orange",
@@ -578,7 +614,6 @@
       "name": "Canna",
       "viName": "Hoa Chuối Cảnh (Canna)",
       "galaxy": "Taffeh",
-      "emoji": "🔥",
       "colors": {
         "orange": {
           "name": "Orange",
@@ -677,7 +712,6 @@
       "name": "Bellflower",
       "viName": "Hoa Chuông (Bellflower)",
       "galaxy": "Islets",
-      "emoji": "🔔",
       "colors": {
         "white": {
           "name": "White",
@@ -784,7 +818,6 @@
       "name": "Violet",
       "viName": "Hoa Violet",
       "galaxy": "Islets",
-      "emoji": "🪻",
       "colors": {
         "violet": {
           "name": "Violet",
@@ -909,7 +942,6 @@
       "name": "Agapanthus",
       "viName": "Hoa Thanh Anh (Agapanthus)",
       "galaxy": "Islets",
-      "emoji": "💠",
       "colors": {
         "white": {
           "name": "White",
@@ -1016,7 +1048,6 @@
       "name": "Dwarf Dahlia",
       "viName": "Thược Dược Lùn (Dwarf Dahlia)",
       "galaxy": "Islets",
-      "emoji": "🌸",
       "colors": {
         "yellow": {
           "name": "Yellow",
@@ -1123,7 +1154,6 @@
       "name": "Moss Rose",
       "viName": "Hoa Mười Giờ (Moss Rose)",
       "galaxy": "Islets",
-      "emoji": "🏵️",
       "colors": {
         "white": {
           "name": "White",
@@ -1248,7 +1278,6 @@
       "name": "Winter Adonis",
       "viName": "Phúc Thọ (Winter Adonis)",
       "galaxy": "Islets",
-      "emoji": "❄️",
       "colors": {
         "white": {
           "name": "White",
@@ -1406,12 +1435,12 @@
       "fertilizer": "Bón Quality / QualityPro Fertilizer cho 2 hạt giống thường mới trồng và tưới nước đầy đủ.",
       "grid": [
         [
-          "🌟 Plump",
-          "🌱 Hạt thường"
+          "Plump",
+          "Hạt thường"
         ],
         [
-          "🔮 Strange",
-          "🌱 Hạt thường"
+          "Strange",
+          "Hạt thường"
         ]
       ],
       "tip": "Nếu reset ngày không ra Dreamcrown, CHỈ thu hoạch 2 cây thường rồi trồng lại 2 hạt thường + bón phân tiếp. Giữ nguyên cây Plump và Strange tại chỗ!"

@@ -50,7 +50,7 @@
     const container = document.getElementById('species-chips');
     const chips = [
       { id: 'all', label: 'Tất cả loài' },
-      ...APP_DATA.flowers.map((f) => ({ id: f.id, label: `${f.emoji} ${f.viName}` }))
+      ...APP_DATA.flowers.map((f) => ({ id: f.id, label: f.viName }))
     ];
     container.innerHTML = chips
       .map(
@@ -69,12 +69,12 @@
   }
 
   function getTierClass(colorObj) {
-    if (colorObj.base) return { cls: 'tier-base', label: `Màu gốc • 💰${colorObj.price || 5}` };
+    if (colorObj.base) return { cls: 'tier-base', label: `Màu gốc • ${colorObj.price || 5} Dough` };
     const t = (colorObj.tier || 'Hybrid').toLowerCase();
-    const p = colorObj.price ? ` • 💰${colorObj.price}` : '';
-    if (t === 'stellar') return { cls: 'tier-stellar', label: `⭐ Stellar${p}` };
-    if (t === 'rare') return { cls: 'tier-rare', label: `✨ Rare${p}` };
-    return { cls: 'tier-hybrid', label: `🌸 Uncommon${p}` };
+    const p = colorObj.price ? ` • ${colorObj.price} Dough` : '';
+    if (t === 'stellar') return { cls: 'tier-stellar', label: `Stellar${p}` };
+    if (t === 'rare') return { cls: 'tier-rare', label: `Rare${p}` };
+    return { cls: 'tier-hybrid', label: `Uncommon${p}` };
   }
 
   function renderFlowerList() {
@@ -84,7 +84,7 @@
     if (!APP_DATA.flowers.length) {
       listEl.innerHTML = `
         <div class="species-card">
-          <h3>⚠️ Chưa nạp được data.json</h3>
+          <h3>Chưa nạp được data.json</h3>
           <p style="color: var(--text-muted); font-size: 13px; margin-top: 6px;">
             Trình duyệt chặn đọc file <code>data.json</code> khi mở trực tiếp bằng đường dẫn <code>file:///</code>.<br/>
             Hãy chạy nhanh lệnh <code>python -m http.server 8080</code> trong thư mục web rồi mở <code>http://localhost:8080</code> (hoặc up lên GitHub Pages / Vercel).
@@ -133,7 +133,7 @@
         return `
           <div class="species-card">
             <div class="species-header">
-              <div class="species-title"><span>${sp.emoji}</span><span>${titleText}</span></div>
+              <div class="species-title"><span>${titleText}</span></div>
               <span class="galaxy-badge">${sp.galaxy}</span>
             </div>
             <div class="color-grid">${colorCards}</div>
@@ -201,7 +201,7 @@
         <div class="tree-header">
           ${headerIcon}
           <div>
-            <h3>${sp.emoji} ${col.viName} (${col.name})</h3>
+            <h3>${col.viName} (${col.name})</h3>
             <span class="tier-tag ${tier.cls}">${tier.label}</span>
           </div>
         </div>
@@ -217,7 +217,7 @@
         <div class="tree-header">
           ${headerIcon}
           <div>
-            <h3>${sp.emoji} ${col.viName} (${col.name})</h3>
+            <h3>${col.viName} (${col.name})</h3>
             <span class="tier-tag ${tier.cls}">${tier.label}</span>
           </div>
         </div>
@@ -270,26 +270,26 @@
         // Đặt cặp sát nhau ở giữa: chỉ có ô (0,1) và (2,1) chạm cả 2 cây; các ô góc dễ bị nhân bản
         return `
           ${renderSampleCell(null, '', 'Ô trống')}
-          ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+          ${renderSampleCell(col, 'is-result', col.viName)}
           ${renderSampleCell(null, '', 'Ô trống')}
           ${renderSampleCell(p1, 'is-parent', p1?.viName)}
           ${renderSampleCell(p2, 'is-parent', p2?.viName)}
           ${renderSampleCell(null, '', 'Ô trống')}
           ${renderSampleCell(null, '', 'Ô trống')}
-          ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+          ${renderSampleCell(col, 'is-result', col.viName)}
           ${renderSampleCell(null, '', 'Ô trống')}
         `;
       }
       // Kiểu Xen Kẽ (Checkerboard X): cả 4 ô trống chữ thập đều chạm cả p1 và p2 (tính cả đường chéo)
       return `
         ${renderSampleCell(p1, 'is-parent', p1?.viName)}
-        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(col, 'is-result', col.viName)}
         ${renderSampleCell(p2, 'is-parent', p2?.viName)}
-        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(col, 'is-result', col.viName)}
         ${renderSampleCell(p2, 'is-parent', p2?.viName)}
-        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(col, 'is-result', col.viName)}
         ${renderSampleCell(p2, 'is-parent', p2?.viName)}
-        ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+        ${renderSampleCell(col, 'is-result', col.viName)}
         ${renderSampleCell(p1, 'is-parent', p1?.viName)}
       `;
     };
@@ -297,11 +297,11 @@
     const sampleGridHtml = `
       <div class="sample-layout-box">
         <div class="sample-layout-header">
-          <h4>🟩 Ô đất mẫu (Tính cả 8 ô xung quanh &amp; ô chéo)</h4>
+          <h4>Ô đất mẫu (Tính cả 8 ô xung quanh &amp; ô chéo)</h4>
         </div>
         <div class="sample-toggle-row">
-          <button type="button" class="sample-mode-btn active" data-mode="checker">♟️ Kiểu Xen Kẽ (Khuyên dùng)</button>
-          <button type="button" class="sample-mode-btn" data-mode="pair">👯 Kiểu Đặt Cặp</button>
+          <button type="button" class="sample-mode-btn active" data-mode="checker">Kiểu Xen Kẽ (Khuyên dùng)</button>
+          <button type="button" class="sample-mode-btn" data-mode="pair">Kiểu Đặt Cặp</button>
         </div>
         <div class="mini-sample-grid" id="mini-sample-grid">
           ${renderSampleGridCells('checker')}
@@ -315,7 +315,7 @@
       <div class="tree-header">
         ${headerIcon}
         <div>
-          <h3>${sp.emoji} ${col.viName} (${col.name})</h3>
+          <h3>${col.viName} (${col.name})</h3>
           <span class="tier-tag ${tier.cls}">${tier.label}</span>
         </div>
       </div>
@@ -352,9 +352,9 @@
     const cropList = APP_DATA.cropList || [];
     const cats = [
       { id: 'all', label: 'Tất cả (17)' },
-      { id: 'vegetable', label: '🥬 Rau Củ (8)' },
-      { id: 'fruit', label: '🍓 Trái Cây (6)' },
-      { id: 'grain', label: '🌾 Ngũ Cốc (3)' }
+      { id: 'vegetable', label: 'Rau Củ (8)' },
+      { id: 'fruit', label: 'Trái Cây (6)' },
+      { id: 'grain', label: 'Ngũ Cốc (3)' }
     ];
 
     if (chipsEl) {
@@ -400,28 +400,28 @@
           <img src="${currentCrop.imgs.normal}" alt="${currentCrop.viName}" />
           <div>
             <strong>${currentCrop.viName} Thường</strong>
-            <span class="tier-tag tier-hybrid">Uncommon • 💰10</span>
+            <span class="tier-tag tier-hybrid">Uncommon • 10 Dough</span>
           </div>
         </div>
         <div class="stage-box">
           <img src="${currentCrop.imgs.plump}" alt="Plump ${currentCrop.viName}" />
           <div>
             <strong>Plump (Khổng lồ)</strong>
-            <span class="tier-tag tier-rare">Rare • 💰15</span>
+            <span class="tier-tag tier-rare">Rare • 15 Dough</span>
           </div>
         </div>
         <div class="stage-box">
           <img src="${currentCrop.imgs.strange}" alt="Strange ${currentCrop.viName}" />
           <div>
             <strong>Strange (Kỳ dị)</strong>
-            <span class="tier-tag tier-rare">Rare • 💰15</span>
+            <span class="tier-tag tier-rare">Rare • 15 Dough</span>
           </div>
         </div>
         <div class="stage-box">
           <img src="${currentCrop.imgs.dreamcrown}" alt="Dreamcrown ${currentCrop.viName}" />
           <div>
             <strong>Dreamcrown</strong>
-            <span class="tier-tag tier-stellar">⭐ Stellar • 💰30</span>
+            <span class="tier-tag tier-stellar">Stellar • 30 Dough</span>
           </div>
         </div>`;
     }
@@ -470,7 +470,7 @@
             <div class="mini-grid" style="grid-template-columns: repeat(${cols}, minmax(72px, 1fr));">
               ${cells}
             </div>
-            <div class="crop-tip">💡 ${crop.tip}</div>
+            <div class="crop-tip">${crop.tip}</div>
           </article>`;
       })
       .join('');
@@ -482,7 +482,7 @@
       .map(
         (m) => `
         <article class="mech-card">
-          <div class="mech-icon">${m.icon}</div>
+          ${m.tag ? `<span class="crop-badge" style="background:rgba(56,189,248,0.2);color:#7dd3fc;">${m.tag}</span>` : ''}
           <h3>${m.title}</h3>
           <p>${m.desc}</p>
         </article>`
