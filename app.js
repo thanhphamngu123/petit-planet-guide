@@ -118,9 +118,12 @@
           .map(([cid, c]) => {
             const tier = getTierClass(c);
             const isSel = selectedFlower && selectedFlower.speciesId === sp.id && selectedFlower.colorId === cid;
+            const iconHtml = c.img
+              ? `<img class="flower-icon" src="${c.img}" alt="${c.viName}" loading="lazy" />`
+              : `<span class="swatch" style="background:${c.hex};"></span>`;
             return `
               <button class="color-item ${isSel ? 'selected' : ''}" data-species="${sp.id}" data-color="${cid}">
-                <span class="swatch" style="background:${c.hex};"></span>
+                ${iconHtml}
                 <span class="color-meta">
                   <span class="color-name">${c.viName}</span>
                   <span class="color-sub">${c.name}</span>
@@ -153,9 +156,12 @@
   function renderColorPill(species, colorId) {
     const c = species.colors[colorId];
     if (!c) return `<span>${colorId}</span>`;
+    const dot = c.img
+      ? `<img class="pill-icon" src="${c.img}" alt="${c.viName}" />`
+      : `<span class="pill-dot" style="background:${c.hex}"></span>`;
     return `
       <span class="pill-color">
-        <span class="pill-dot" style="background:${c.hex}"></span>
+        ${dot}
         <span>${c.viName}</span>
       </span>`;
   }
@@ -189,11 +195,14 @@
     if (!sp || !col) return;
 
     const tier = getTierClass(col);
+    const headerIcon = col.img
+      ? `<img class="flower-icon-lg" src="${col.img}" alt="${col.viName}" />`
+      : `<span class="swatch" style="width:36px;height:36px;background:${col.hex};"></span>`;
 
     if (col.base) {
       panel.innerHTML = `
         <div class="tree-header">
-          <span class="swatch" style="width:36px;height:36px;background:${col.hex};"></span>
+          ${headerIcon}
           <div>
             <h3>${sp.emoji} ${col.viName} (${col.name})</h3>
             <span class="tier-tag ${tier.cls}">${tier.label}</span>
@@ -209,7 +218,7 @@
     if (!steps.length) {
       panel.innerHTML = `
         <div class="tree-header">
-          <span class="swatch" style="width:36px;height:36px;background:${col.hex};"></span>
+          ${headerIcon}
           <div>
             <h3>${sp.emoji} ${col.viName} (${col.name})</h3>
             <span class="tier-tag ${tier.cls}">${tier.label}</span>
@@ -246,7 +255,7 @@
 
     panel.innerHTML = `
       <div class="tree-header">
-        <span class="swatch" style="width:36px;height:36px;background:${col.hex};"></span>
+        ${headerIcon}
         <div>
           <h3>${sp.emoji} ${col.viName} (${col.name})</h3>
           <span class="tier-tag ${tier.cls}">${tier.label}</span>
@@ -334,7 +343,7 @@
       .map(
         ([cid, c]) => `
         <button class="palette-btn ${plannerBrushColor === cid ? 'active' : ''}" data-brush="${cid}">
-          <span class="swatch" style="width:18px;height:18px;background:${c.hex};"></span>
+          ${c.img ? `<img class="pill-icon" src="${c.img}" alt="${c.viName}" />` : `<span class="swatch" style="width:18px;height:18px;background:${c.hex};"></span>`}
           <span>${c.viName}</span>
         </button>`
       )
@@ -411,9 +420,12 @@
           const col = sp.colors[cellVal];
           const isLonely = neighbors.length === 0;
           if (isLonely) lonelyCount++;
+          const cellVisual = col?.img
+            ? `<img class="cell-icon" src="${col.img}" alt="${col.viName}" />`
+            : `<span class="cell-dot" style="background:${col?.hex || '#fff'};"></span>`;
           html += `
             <div class="soil-cell ${isLonely ? 'warn-alone' : ''}" data-r="${r}" data-c="${c}" title="${col?.viName || cellVal}${isLonely ? ' (Đứng lẻ một mình, dễ tự nhân bản)' : ''}">
-              <span class="cell-dot" style="background:${col?.hex || '#fff'};"></span>
+              ${cellVisual}
               <span class="cell-label">${col?.viName || cellVal}</span>
             </div>`;
         } else {
@@ -468,8 +480,13 @@
           .join('');
         return `
           <article class="crop-card">
-            <span class="crop-badge" style="background:${crop.color};">${crop.badge}</span>
-            <h3>${crop.name}</h3>
+            <div class="crop-header-row">
+              <div>
+                <span class="crop-badge" style="background:${crop.color};">${crop.badge}</span>
+                <h3>${crop.name}</h3>
+              </div>
+              ${crop.img ? `<img class="crop-icon" src="${crop.img}" alt="${crop.name}" />` : ''}
+            </div>
             <p>${crop.layoutDesc}</p>
             <p><strong>Phân bón:</strong> ${crop.fertilizer}</p>
             <div class="mini-grid" style="grid-template-columns: repeat(${cols}, minmax(72px, 1fr));">
