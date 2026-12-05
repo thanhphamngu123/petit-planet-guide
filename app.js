@@ -133,10 +133,11 @@
           })
           .join('');
 
+        const titleText = sp.viName.includes(sp.name) ? sp.viName : `${sp.viName} (${sp.name})`;
         return `
           <div class="species-card">
             <div class="species-header">
-              <div class="species-title"><span>${sp.emoji}</span><span>${sp.viName} (${sp.name})</span></div>
+              <div class="species-title"><span>${sp.emoji}</span><span>${titleText}</span></div>
               <span class="galaxy-badge">${sp.galaxy}</span>
             </div>
             <div class="color-grid">${colorCards}</div>
@@ -253,6 +254,43 @@
       })
       .join('');
 
+    const finalStep = steps[steps.length - 1];
+    const finalPair = finalStep.parents[0];
+    const p1 = sp.colors[finalPair[0]];
+    const p2 = sp.colors[finalPair[1]];
+
+    const renderSampleCell = (colorObj, roleClass, fallbackLabel) => {
+      if (!colorObj) {
+        return `<div class="mini-sample-cell is-empty"><span>${fallbackLabel}</span></div>`;
+      }
+      const img = colorObj.img
+        ? `<img src="${colorObj.img}" alt="${colorObj.viName}" />`
+        : `<span class="swatch" style="width:22px;height:22px;background:${colorObj.hex};"></span>`;
+      return `<div class="mini-sample-cell ${roleClass}">${img}<span>${fallbackLabel || colorObj.viName}</span></div>`;
+    };
+
+    const sampleGridHtml = `
+      <div class="sample-layout-box">
+        <div class="sample-layout-header">
+          <h4>🟩 Ô đất mẫu (Đặt cạnh nhau &amp; chừa trống)</h4>
+          <button type="button" class="btn-open-planner" id="btn-send-to-planner">Mở trong Giả Lập 5×5 →</button>
+        </div>
+        <div class="mini-sample-grid">
+          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(p1, 'is-parent', p1?.viName)}
+          ${renderSampleCell(p2, 'is-parent', p2?.viName)}
+          ${renderSampleCell(col, 'is-result', '🌱 ' + col.viName)}
+          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(null, '', 'Ô trống')}
+          ${renderSampleCell(null, '', 'Ô trống')}
+        </div>
+        <p style="font-size:11px;color:var(--text-muted);margin-top:8px;text-align:center;">
+          Đặt <strong>${p1?.viName}</strong> + <strong>${p2?.viName}</strong> sát nhau, tưới nước mỗi ngày để mọc ra <strong>${col.viName}</strong> ở ô trống kế bên.
+        </p>
+      </div>`;
+
     panel.innerHTML = `
       <div class="tree-header">
         ${headerIcon}
@@ -262,9 +300,22 @@
         </div>
       </div>
       <div class="tree-steps">${stepsHtml}</div>
-      <p style="font-size:12px;color:var(--text-muted);margin-top:14px;">
-        💡 Nhớ chừa ít nhất <strong>1 ô đất trống</strong> bên cạnh cặp hoa bố mẹ và tưới nước mỗi ngày!
-      </p>`;
+      ${sampleGridHtml}`;
+
+    document.getElementById('btn-send-to-planner')?.addEventListener('click', () => {
+      plannerSpeciesId = sp.id;
+      const select = document.getElementById('planner-species');
+      if (select) select.value = sp.id;
+      plannerBrushColor = finalPair[0];
+      grid = Array.from({ length: 5 }, () => Array(5).fill(null));
+      grid[1][1] = finalPair[0];
+      grid[1][2] = finalPair[1];
+      grid[3][1] = finalPair[0];
+      grid[3][2] = finalPair[1];
+      renderPalette();
+      renderGrid();
+      document.querySelector('.tab-btn[data-tab="planner"]')?.click();
+    });
   }
 
   // ========================
