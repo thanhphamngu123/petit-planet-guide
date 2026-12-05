@@ -74,11 +74,12 @@
   }
 
   function getTierClass(colorObj) {
-    if (colorObj.base) return { cls: 'tier-base', label: 'Màu gốc' };
+    if (colorObj.base) return { cls: 'tier-base', label: `Màu gốc • 💰${colorObj.price || 5}` };
     const t = (colorObj.tier || 'Hybrid').toLowerCase();
-    if (t === 'stellar') return { cls: 'tier-stellar', label: '⭐ Stellar' };
-    if (t === 'rare') return { cls: 'tier-rare', label: '✨ Hiếm' };
-    return { cls: 'tier-hybrid', label: '🌸 Lai tạo' };
+    const p = colorObj.price ? ` • 💰${colorObj.price}` : '';
+    if (t === 'stellar') return { cls: 'tier-stellar', label: `⭐ Stellar${p}` };
+    if (t === 'rare') return { cls: 'tier-rare', label: `✨ Rare${p}` };
+    return { cls: 'tier-hybrid', label: `🌸 Uncommon${p}` };
   }
 
   function renderFlowerList() {
