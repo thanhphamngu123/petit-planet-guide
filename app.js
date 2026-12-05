@@ -476,6 +476,162 @@
       .join('');
   }
 
+  // ========================
+  // TAB 3: NẤU ĂN
+  // ========================
+  let recipeFilter = 'all';
+
+  function renderRecipes() {
+    const chipsEl = document.getElementById('recipe-filter-chips');
+    const gridEl = document.getElementById('recipes-grid');
+    if (!chipsEl || !gridEl) return;
+
+    const list = APP_DATA.recipes || [];
+    const filters = [
+      { id: 'all', label: `Tất cả (${list.length})` },
+      { id: 'Cooking Pot', label: 'Cooking Pot' },
+      { id: 'Oven', label: 'Oven' },
+      { id: 'Blender', label: 'Blender' },
+      { id: 'effect', label: 'Có Hiệu Ứng (Buff)' },
+      { id: 'loved', label: 'Món Yêu Thích (Loved)' }
+    ];
+
+    chipsEl.innerHTML = filters
+      .map((f) => `<button class="chip ${recipeFilter === f.id ? 'active' : ''}" data-rf="${f.id}">${f.label}</button>`)
+      .join('');
+    chipsEl.querySelectorAll('.chip').forEach((b) => {
+      b.addEventListener('click', () => {
+        recipeFilter = b.dataset.rf;
+        renderRecipes();
+      });
+    });
+
+    const q = (document.getElementById('recipe-search')?.value || '').trim().toLowerCase();
+    const filtered = list
+      .filter((r) => {
+        if (recipeFilter === 'Cooking Pot' || recipeFilter === 'Oven' || recipeFilter === 'Blender') {
+          if (r.station !== recipeFilter) return false;
+        } else if (recipeFilter === 'effect' && !r.effect) {
+          return false;
+        } else if (recipeFilter === 'loved' && !r.lovedBy) {
+          return false;
+        }
+        if (!q) return true;
+        return (
+          r.name.toLowerCase().includes(q) ||
+          r.ingredients.toLowerCase().includes(q) ||
+          (r.effect || '').toLowerCase().includes(q) ||
+          (r.lovedBy || '').toLowerCase().includes(q)
+        );
+      })
+      .sort((a, b) => (b.strength || 0) - (a.strength || 0));
+
+    if (!filtered.length) {
+      gridEl.innerHTML = `<div class="species-card"><p style="color:var(--text-muted);">Không tìm thấy công thức phù hợp.</p></div>`;
+      return;
+    }
+
+    gridEl.innerHTML = filtered
+      .map(
+        (r) => `
+        <article class="entry-card">
+          <div class="entry-top">
+            ${r.img ? `<img class="entry-icon" src="${r.img}" alt="${r.name}" loading="lazy" />` : ''}
+            <div>
+              <div class="entry-title">${r.name}</div>
+              <div class="entry-sub">${r.type} • ${r.station}</div>
+            </div>
+          </div>
+          <div class="entry-tags">
+            <span class="entry-tag highlight">Stamina +${r.strength}</span>
+            ${r.effect ? `<span class="entry-tag effect">${r.effect}</span>` : ''}
+            ${r.lovedBy ? `<span class="entry-tag rare">Thích: ${r.lovedBy}</span>` : ''}
+          </div>
+          <div class="entry-detail"><strong>Nguyên liệu:</strong> ${r.ingredients}</div>
+        </article>`
+      )
+      .join('');
+  }
+
+  // ========================
+  // TAB 4: CÁ & CÔN TRÙNG
+  // ========================
+  let creatureFilter = 'all';
+
+  function renderCreatures() {
+    const chipsEl = document.getElementById('creature-filter-chips');
+    const gridEl = document.getElementById('creatures-grid');
+    if (!chipsEl || !gridEl) return;
+
+    const all = [...(APP_DATA.fish || []), ...(APP_DATA.bugs || [])];
+    const filters = [
+      { id: 'all', label: `Tất cả (${all.length})` },
+      { id: 'fish', label: `Cá (${(APP_DATA.fish || []).length})` },
+      { id: 'bug', label: `Côn Trùng & Bờ Biển (${(APP_DATA.bugs || []).length})` },
+      { id: 'rain', label: 'Trời Mưa (Rainy)' },
+      { id: 'night', label: 'Ban Đêm (Night)' },
+      { id: 'high', label: 'Giá Cao (>= 150 Dough)' }
+    ];
+
+    chipsEl.innerHTML = filters
+      .map((f) => `<button class="chip ${creatureFilter === f.id ? 'active' : ''}" data-cf="${f.id}">${f.label}</button>`)
+      .join('');
+    chipsEl.querySelectorAll('.chip').forEach((b) => {
+      b.addEventListener('click', () => {
+        creatureFilter = b.dataset.cf;
+        renderCreatures();
+      });
+    });
+
+    const q = (document.getElementById('creature-search')?.value || '').trim().toLowerCase();
+    const filtered = all
+      .filter((c) => {
+        if (creatureFilter === 'fish' && c.group !== 'fish') return false;
+        if (creatureFilter === 'bug' && c.group !== 'bug') return false;
+        if (creatureFilter === 'rain' && !c.weather.toLowerCase().includes('rain')) return false;
+        if (creatureFilter === 'night' && !c.time.toLowerCase().includes('night')) return false;
+        if (creatureFilter === 'high' && (c.price || 0) < 150) return false;
+        if (!q) return true;
+        return (
+          c.name.toLowerCase().includes(q) ||
+          c.type.toLowerCase().includes(q) ||
+          c.weather.toLowerCase().includes(q) ||
+          c.time.toLowerCase().includes(q) ||
+          c.season.toLowerCase().includes(q)
+        );
+      })
+      .sort((a, b) => (b.price || 0) - (a.price || 0));
+
+    if (!filtered.length) {
+      gridEl.innerHTML = `<div class="species-card"><p style="color:var(--text-muted);">Không tìm thấy sinh vật phù hợp.</p></div>`;
+      return;
+    }
+
+    gridEl.innerHTML = filtered
+      .map(
+        (c) => `
+        <article class="entry-card">
+          <div class="entry-top">
+            ${c.img ? `<img class="entry-icon" src="${c.img}" alt="${c.name}" loading="lazy" />` : ''}
+            <div>
+              <div class="entry-title">${c.name}</div>
+              <div class="entry-sub">${c.type}</div>
+            </div>
+          </div>
+          <div class="entry-tags">
+            <span class="entry-tag highlight">Giá max: ${c.price} Dough</span>
+            ${c.weather !== 'Any Weather' ? `<span class="entry-tag effect">${c.weather}</span>` : ''}
+            ${c.time !== 'Any time' ? `<span class="entry-tag rare">${c.time}</span>` : ''}
+          </div>
+          <div class="entry-detail">
+            <strong>Giờ:</strong> ${c.time} • <strong>Thời tiết:</strong> ${c.weather}<br/>
+            <strong>Mùa:</strong> ${c.season} • <strong>Kích thước:</strong> ${c.size}
+          </div>
+        </article>`
+      )
+      .join('');
+  }
+
   function renderMechanics() {
     const el = document.getElementById('mechanics-container');
     el.innerHTML = APP_DATA.mechanics
@@ -499,9 +655,13 @@
     renderSpeciesChips();
     renderFlowerList();
     renderCrops();
+    renderRecipes();
+    renderCreatures();
     renderMechanics();
 
     document.getElementById('flower-search').addEventListener('input', renderFlowerList);
+    document.getElementById('recipe-search')?.addEventListener('input', renderRecipes);
+    document.getElementById('creature-search')?.addEventListener('input', renderCreatures);
   }
 
   boot();

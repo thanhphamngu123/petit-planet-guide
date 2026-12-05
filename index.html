@@ -22,6 +22,8 @@
   <nav class="tabs" role="tablist">
     <button class="tab-btn active" data-tab="breeding" role="tab">Lai Tạo Hoa</button>
     <button class="tab-btn" data-tab="crops" role="tab">Đột Biến Nông Sản</button>
+    <button class="tab-btn" data-tab="cooking" role="tab">Nấu Ăn</button>
+    <button class="tab-btn" data-tab="creatures" role="tab">Cá &amp; Côn Trùng</button>
     <button class="tab-btn" data-tab="mechanics" role="tab">Quy Tắc &amp; Mẹo</button>
   </nav>
 
@@ -60,7 +62,37 @@
       <div id="crops-container" class="crops-grid"></div>
     </section>
 
-    <!-- TAB 3: QUY TẮC & MẸO -->
+    <!-- TAB 3: NẤU ĂN -->
+    <section id="tab-cooking" class="tab-panel">
+      <div class="section-intro">
+        <h2>Công Thức Nấu Ăn (Sắp xếp theo Stamina cao nhất)</h2>
+        <p>Tra cứu 120 món ăn, nguyên liệu cần dùng, dụng cụ nấu, lượng Stamina hồi phục và hiệu ứng hỗ trợ.</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="text" id="recipe-search" placeholder="Tìm tên món, nguyên liệu hoặc hiệu ứng (VD: Pizza, Dreamcrown, Mighty Strike...)" />
+        </div>
+        <div class="species-chips" id="recipe-filter-chips"></div>
+      </div>
+      <div id="recipes-grid" class="catalog-grid"></div>
+    </section>
+
+    <!-- TAB 4: CÁ & CÔN TRÙNG -->
+    <section id="tab-creatures" class="tab-panel">
+      <div class="section-intro">
+        <h2>Cá &amp; Côn Trùng (Sắp xếp theo giá bán cao nhất)</h2>
+        <p>Tra cứu 270 loài cá, bọ và sinh vật bờ biển kèm khung giờ, thời tiết, mùa và giá bán tối đa.</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="text" id="creature-search" placeholder="Tìm tên loài, thời tiết hoặc mùa (VD: Rainy, Night, Crab, Ray...)" />
+        </div>
+        <div class="species-chips" id="creature-filter-chips"></div>
+      </div>
+      <div id="creatures-grid" class="catalog-grid"></div>
+    </section>
+
+    <!-- TAB 5: QUY TẮC & MẸO -->
     <section id="tab-mechanics" class="tab-panel">
       <div class="section-intro">
         <h2>Quy Tắc Trồng Trọt &amp; Mẹo Chơi Petit Planet</h2>
