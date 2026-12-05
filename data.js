@@ -2,7 +2,7 @@
 window.PETIT_PLANET_DATA = {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.1 (Wiki Verified - 13 Loài Hoa)",
+    "version": "1.2 (13 Loài Hoa + 17 Nông Sản)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -1416,6 +1416,229 @@ window.PETIT_PLANET_DATA = {
         ]
       ],
       "tip": "Nếu reset ngày không ra Dreamcrown, CHỈ thu hoạch 2 cây thường rồi trồng lại 2 hạt thường + bón phân tiếp. Giữ nguyên cây Plump và Strange tại chỗ!"
+    }
+  ],
+  "cropList": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "viName": "Cà Chua",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/tomato.webp",
+        "plump": "assets/crops/plump-tomato.webp",
+        "strange": "assets/crops/strange-tomato.webp",
+        "dreamcrown": "assets/crops/dreamcrown-tomato.webp"
+      }
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "viName": "Cà Rốt",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/carrot.webp",
+        "plump": "assets/crops/plump-carrot.webp",
+        "strange": "assets/crops/strange-carrot.webp",
+        "dreamcrown": "assets/crops/dreamcrown-carrot.webp"
+      }
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "viName": "Bắp Cải",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/cabbage.webp",
+        "plump": "assets/crops/plump-cabbage.webp",
+        "strange": "assets/crops/strange-cabbage.webp",
+        "dreamcrown": "assets/crops/dreamcrown-cabbage.webp"
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "viName": "Dưa Chuột",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/cucumber.webp",
+        "plump": "assets/crops/plump-cucumber.webp",
+        "strange": "assets/crops/strange-cucumber.webp",
+        "dreamcrown": "assets/crops/dreamcrown-cucumber.webp"
+      }
+    },
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "viName": "Cà Tím",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/eggplant.webp",
+        "plump": "assets/crops/plump-eggplant.webp",
+        "strange": "assets/crops/strange-eggplant.webp",
+        "dreamcrown": "assets/crops/dreamcrown-eggplant.webp"
+      }
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "viName": "Tỏi",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/garlic.webp",
+        "plump": "assets/crops/plump-garlic.webp",
+        "strange": "assets/crops/strange-garlic.webp",
+        "dreamcrown": "assets/crops/dreamcrown-garlic.webp"
+      }
+    },
+    {
+      "id": "pepper",
+      "name": "Pepper",
+      "viName": "Ớt Chuông",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/pepper.webp",
+        "plump": "assets/crops/plump-pepper.webp",
+        "strange": "assets/crops/strange-pepper.webp",
+        "dreamcrown": "assets/crops/dreamcrown-pepper.webp"
+      }
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "viName": "Khoai Tây",
+      "category": "vegetable",
+      "catVi": "Rau Củ",
+      "imgs": {
+        "normal": "assets/crops/potato.webp",
+        "plump": "assets/crops/plump-potato.webp",
+        "strange": "assets/crops/strange-potato.webp",
+        "dreamcrown": "assets/crops/dreamcrown-potato.webp"
+      }
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "viName": "Việt Quất",
+      "category": "fruit",
+      "catVi": "Trái Cây",
+      "imgs": {
+        "normal": "assets/crops/blueberry.webp",
+        "plump": "assets/crops/plump-blueberry.webp",
+        "strange": "assets/crops/strange-blueberry.webp",
+        "dreamcrown": "assets/crops/dreamcrown-blueberry.webp"
+      }
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "viName": "Dâu Tây",
+      "category": "fruit",
+      "catVi": "Trái Cây",
+      "imgs": {
+        "normal": "assets/crops/strawberry.webp",
+        "plump": "assets/crops/plump-strawberry.webp",
+        "strange": "assets/crops/strange-strawberry.webp",
+        "dreamcrown": "assets/crops/dreamcrown-strawberry.webp"
+      }
+    },
+    {
+      "id": "melon",
+      "name": "Melon",
+      "viName": "Dưa Lưới",
+      "category": "fruit",
+      "catVi": "Trái Cây",
+      "imgs": {
+        "normal": "assets/crops/melon.webp",
+        "plump": "assets/crops/plump-melon.webp",
+        "strange": "assets/crops/strange-melon.webp",
+        "dreamcrown": "assets/crops/dreamcrown-melon.webp"
+      }
+    },
+    {
+      "id": "dragon-fruit",
+      "name": "Dragon Fruit",
+      "viName": "Thanh Long",
+      "category": "fruit",
+      "catVi": "Trái Cây",
+      "imgs": {
+        "normal": "assets/crops/dragon-fruit.webp",
+        "plump": "assets/crops/plump-dragon-fruit.webp",
+        "strange": "assets/crops/strange-dragon-fruit.webp",
+        "dreamcrown": "assets/crops/dreamcrown-dragon-fruit.webp"
+      }
+    },
+    {
+      "id": "passion-fruit",
+      "name": "Passion Fruit",
+      "viName": "Chanh Dây",
+      "category": "fruit",
+      "catVi": "Trái Cây",
+      "imgs": {
+        "normal": "assets/crops/passion-fruit.webp",
+        "plump": "assets/crops/plump-passion-fruit.webp",
+        "strange": "assets/crops/strange-passion-fruit.webp",
+        "dreamcrown": "assets/crops/dreamcrown-passion-fruit.webp"
+      }
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "viName": "Dứa (Thơm)",
+      "category": "fruit",
+      "catVi": "Trái Cây",
+      "imgs": {
+        "normal": "assets/crops/pineapple.webp",
+        "plump": "assets/crops/plump-pineapple.webp",
+        "strange": "assets/crops/strange-pineapple.webp",
+        "dreamcrown": "assets/crops/dreamcrown-pineapple.webp"
+      }
+    },
+    {
+      "id": "rice",
+      "name": "Rice",
+      "viName": "Lúa Gạo",
+      "category": "grain",
+      "catVi": "Ngũ Cốc",
+      "imgs": {
+        "normal": "assets/crops/rice.webp",
+        "plump": "assets/crops/plump-rice.webp",
+        "strange": "assets/crops/strange-rice.webp",
+        "dreamcrown": "assets/crops/dreamcrown-rice.webp"
+      }
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "viName": "Lúa Mì",
+      "category": "grain",
+      "catVi": "Ngũ Cốc",
+      "imgs": {
+        "normal": "assets/crops/wheat.webp",
+        "plump": "assets/crops/plump-wheat.webp",
+        "strange": "assets/crops/strange-wheat.webp",
+        "dreamcrown": "assets/crops/dreamcrown-wheat.webp"
+      }
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "viName": "Ngô (Bắp)",
+      "category": "grain",
+      "catVi": "Ngũ Cốc",
+      "imgs": {
+        "normal": "assets/crops/corn.webp",
+        "plump": "assets/crops/plump-corn.webp",
+        "strange": "assets/crops/strange-corn.webp",
+        "dreamcrown": "assets/crops/dreamcrown-corn.webp"
+      }
     }
   ]
 };

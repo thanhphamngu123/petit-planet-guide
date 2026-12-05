@@ -570,12 +570,119 @@
   // ========================
   // TAB 3 & 4: CROPS & MECHANICS
   // ========================
+  let activeCropCat = 'all';
+  let selectedCropId = 'tomato';
+
   function renderCrops() {
+    const chipsEl = document.getElementById('crop-cat-chips');
+    const catalogEl = document.getElementById('crop-catalog');
+    const bannerEl = document.getElementById('crop-stages-banner');
     const el = document.getElementById('crops-container');
+
+    const cropList = APP_DATA.cropList || [];
+    const cats = [
+      { id: 'all', label: 'Tất cả (17)' },
+      { id: 'vegetable', label: '🥬 Rau Củ (8)' },
+      { id: 'fruit', label: '🍓 Trái Cây (6)' },
+      { id: 'grain', label: '🌾 Ngũ Cốc (3)' }
+    ];
+
+    if (chipsEl) {
+      chipsEl.innerHTML = cats
+        .map((c) => `<button class="chip ${activeCropCat === c.id ? 'active' : ''}" data-cat="${c.id}">${c.label}</button>`)
+        .join('');
+      chipsEl.querySelectorAll('.chip').forEach((b) => {
+        b.addEventListener('click', () => {
+          activeCropCat = b.dataset.cat;
+          renderCrops();
+        });
+      });
+    }
+
+    const filtered = cropList.filter((c) => activeCropCat === 'all' || c.category === activeCropCat);
+    if (catalogEl) {
+      catalogEl.innerHTML = filtered
+        .map(
+          (c) => `
+          <button class="crop-pick-btn ${selectedCropId === c.id ? 'active' : ''}" data-crop="${c.id}">
+            <img src="${c.imgs.normal}" alt="${c.viName}" loading="lazy" />
+            <span class="color-meta">
+              <span class="color-name">${c.viName}</span>
+              <span class="color-sub">${c.name}</span>
+            </span>
+          </button>`
+        )
+        .join('');
+      catalogEl.querySelectorAll('.crop-pick-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedCropId = btn.dataset.crop;
+          renderCrops();
+        });
+      });
+    }
+
+    const currentCrop = cropList.find((c) => c.id === selectedCropId) || cropList[0];
+    const partnerCrop = cropList.find((c) => c.id !== currentCrop?.id) || currentCrop;
+
+    if (bannerEl && currentCrop) {
+      bannerEl.innerHTML = `
+        <div class="stage-box">
+          <img src="${currentCrop.imgs.normal}" alt="${currentCrop.viName}" />
+          <div>
+            <strong>${currentCrop.viName} Thường</strong>
+            <span class="tier-tag tier-hybrid">Uncommon • 💰10</span>
+          </div>
+        </div>
+        <div class="stage-box">
+          <img src="${currentCrop.imgs.plump}" alt="Plump ${currentCrop.viName}" />
+          <div>
+            <strong>Plump (Khổng lồ)</strong>
+            <span class="tier-tag tier-rare">Rare • 💰15</span>
+          </div>
+        </div>
+        <div class="stage-box">
+          <img src="${currentCrop.imgs.strange}" alt="Strange ${currentCrop.viName}" />
+          <div>
+            <strong>Strange (Kỳ dị)</strong>
+            <span class="tier-tag tier-rare">Rare • 💰15</span>
+          </div>
+        </div>
+        <div class="stage-box">
+          <img src="${currentCrop.imgs.dreamcrown}" alt="Dreamcrown ${currentCrop.viName}" />
+          <div>
+            <strong>Dreamcrown</strong>
+            <span class="tier-tag tier-stellar">⭐ Stellar • 💰30</span>
+          </div>
+        </div>`;
+    }
+
     el.innerHTML = APP_DATA.crops
       .map((crop) => {
-        const cols = crop.grid[0]?.length || 2;
-        const cells = crop.grid
+        let cardImg = crop.img;
+        let gridData = crop.grid;
+        if (currentCrop) {
+          if (crop.id === 'plump') {
+            cardImg = currentCrop.imgs.plump;
+            gridData = [
+              [currentCrop.viName, currentCrop.viName, currentCrop.viName],
+              [currentCrop.viName, currentCrop.viName, currentCrop.viName]
+            ];
+          } else if (crop.id === 'strange') {
+            cardImg = currentCrop.imgs.strange;
+            gridData = [
+              [currentCrop.viName, partnerCrop.viName, currentCrop.viName],
+              [partnerCrop.viName, currentCrop.viName, partnerCrop.viName]
+            ];
+          } else if (crop.id === 'dreamcrown') {
+            cardImg = currentCrop.imgs.dreamcrown;
+            gridData = [
+              [`🌟 Plump ${currentCrop.viName}`, `🌱 Hạt ${currentCrop.viName}`],
+              [`🔮 Strange ${currentCrop.viName}`, `🌱 Hạt ${currentCrop.viName}`]
+            ];
+          }
+        }
+        const cols = gridData[0]?.length || 2;
+        const cells = gridData
           .flat()
           .map((txt) => `<div class="mini-cell">${txt}</div>`)
           .join('');
@@ -586,7 +693,7 @@
                 <span class="crop-badge" style="background:${crop.color};">${crop.badge}</span>
                 <h3>${crop.name}</h3>
               </div>
-              ${crop.img ? `<img class="crop-icon" src="${crop.img}" alt="${crop.name}" />` : ''}
+              ${cardImg ? `<img class="crop-icon" src="${cardImg}" alt="${crop.name}" />` : ''}
             </div>
             <p>${crop.layoutDesc}</p>
             <p><strong>Phân bón:</strong> ${crop.fertilizer}</p>

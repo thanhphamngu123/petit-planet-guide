@@ -841,6 +841,82 @@ body {
   color: #e2e8f0;
 }
 
+.crop-catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.crop-pick-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.crop-pick-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent-2);
+}
+
+.crop-pick-btn.active {
+  border-color: var(--accent);
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.crop-pick-btn img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.crop-stages-banner {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 18px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.stage-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid var(--border);
+}
+
+.stage-box img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.stage-box strong {
+  display: block;
+  font-size: 13px;
+}
+
+.stage-box span {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
 .mech-icon {
   font-size: 26px;
   margin-bottom: 8px;
