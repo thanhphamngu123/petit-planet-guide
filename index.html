@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petit Planet — Cẩm Nang Lai Hoa &amp; Đột Biến Nông Sản</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">🪐</div>
+      <div>
+        <h1>Petit Planet Guide</h1>
+        <p>Tra cứu công thức lai hoa &amp; giả lập ô đất trồng trọt</p>
+      </div>
+    </div>
+    <div class="meta-pill" id="data-version-pill">Dữ liệu v1.0</div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" data-tab="breeding" role="tab">🌸 Lai Tạo Hoa</button>
+    <button class="tab-btn" data-tab="planner" role="tab">🟩 Giả Lập Ô Đất 5×5</button>
+    <button class="tab-btn" data-tab="crops" role="tab">🌾 Đột Biến Nông Sản</button>
+    <button class="tab-btn" data-tab="mechanics" role="tab">📖 Quy Tắc &amp; Mẹo</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: TRA CỨU LAI HOA -->
+    <section id="tab-breeding" class="tab-panel active">
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="text" id="flower-search" placeholder="Tìm tên hoa hoặc màu (VD: Hồng Pastel, Sunflower, Starlace...)" />
+        </div>
+        <div class="species-chips" id="species-chips"></div>
+      </div>
+
+      <div class="breeding-layout">
+        <div class="flower-list" id="flower-list"></div>
+        <aside class="tree-panel" id="tree-panel">
+          <div class="empty-tree">
+            <span class="empty-icon">🌱</span>
+            <h3>Chọn một màu hoa lai để xem cây phả hệ</h3>
+            <p>Web sẽ tự động truy ngược từ màu gốc đến màu hiếm bạn muốn trồng.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: GIẢ LẬP XẾP Ô ĐẤT 5x5 -->
+    <section id="tab-planner" class="tab-panel">
+      <div class="planner-header">
+        <div>
+          <h2>Bảng Giả Lập Xếp Vườn (5×5)</h2>
+          <p>Chọn loài hoa và màu bên dưới, rồi bấm vào các ô đất để thử nghiệm cách xếp luống. Ô trống màu xanh lá là nơi mầm hoa mới có thể mọc.</p>
+        </div>
+        <div class="planner-presets">
+          <button class="btn-secondary" id="preset-isolated">✨ Mẫu Cặp Tách Rời</button>
+          <button class="btn-secondary" id="preset-checker">♟️ Mẫu Bàn Cờ</button>
+          <button class="btn-danger" id="preset-clear">🗑️ Xóa hết</button>
+        </div>
+      </div>
+
+      <div class="planner-body">
+        <div class="palette-card">
+          <label class="field-label" for="planner-species">1. Chọn loài hoa</label>
+          <select id="planner-species" class="select-input"></select>
+
+          <div class="field-label" style="margin-top: 16px;">2. Chọn màu để đặt lên đất</div>
+          <div id="color-palette" class="color-palette"></div>
+
+          <div class="planner-stats" id="planner-stats"></div>
+        </div>
+
+        <div class="grid-wrapper">
+          <div id="garden-grid" class="garden-grid"></div>
+          <div class="grid-legend">
+            <span><i class="dot dot-parent"></i> Cây đã trồng</span>
+            <span><i class="dot dot-spawn"></i> Ô trống có thể mọc hoa lai</span>
+            <span><i class="dot dot-clone"></i> Cảnh báo: Cây đứng lẻ (dễ tự nhân bản)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ĐỘT BIẾN NÔNG SẢN -->
+    <section id="tab-crops" class="tab-panel">
+      <div class="section-intro">
+        <h2>Cơ Chế Đột Biến Nông Sản: Plump → Strange → Dreamcrown</h2>
+        <p>Khác với hoa, nông sản (Cà chua, Lúa, Ớt, Dưa...) đột biến dựa vào <strong>cách xếp ô đất</strong> và <strong>phân bón Quality</strong>.</p>
+      </div>
+      <div id="crops-container" class="crops-grid"></div>
+    </section>
+
+    <!-- TAB 4: QUY TẮC & MẸO -->
+    <section id="tab-mechanics" class="tab-panel">
+      <div class="section-intro">
+        <h2>5 Quy Tắc Vàng Khi Trồng &amp; Lai Hoa</h2>
+        <p>Nắm vững các quy tắc này để không bị lãng phí lượt mọc hoa mỗi ngày.</p>
+      </div>
+      <div id="mechanics-container" class="mechanics-grid"></div>
+
+      <div class="data-note-card">
+        <h3>🔧 Dành cho chủ web: Cách cập nhật dữ liệu mới</h3>
+        <p>Toàn bộ danh sách hoa và công thức nằm trong file <code>data.json</code>. Khi game cập nhật thêm loài hoa mới hoặc bạn có bảng dữ liệu trích xuất từ game, chỉ cần mở <code>data.json</code> và thêm vào mảng <code>flowers</code> hoặc <code>recipes</code> — giao diện và máy tính giả lập sẽ tự động nhận công thức mới.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
