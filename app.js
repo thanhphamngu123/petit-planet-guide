@@ -570,9 +570,11 @@
   // TAB 4: CÁ & CÔN TRÙNG
   // ========================
   let creatureFilter = 'all';
+  let creatureLocFilter = 'all';
 
   function renderCreatures() {
     const chipsEl = document.getElementById('creature-filter-chips');
+    const locChipsEl = document.getElementById('creature-loc-chips');
     const gridEl = document.getElementById('creatures-grid');
     if (!chipsEl || !gridEl) return;
 
@@ -596,6 +598,31 @@
       });
     });
 
+    const locFilters = [
+      { id: 'all', label: 'Mọi vị trí' },
+      { id: 'sea', label: 'Biển' },
+      { id: 'river', label: 'Sông' },
+      { id: 'lowland_lake', label: 'Hồ thấp' },
+      { id: 'mountain_lake', label: 'Hồ trên núi' },
+      { id: 'shore', label: 'Bờ biển / Bãi cát' },
+      { id: 'air_flower', label: 'Bay / Gần hoa' },
+      { id: 'tree_ground', label: 'Thân cây / Mặt đất' },
+      { id: 'grass_flower', label: 'Đồng cỏ / Vườn' },
+      { id: 'cave', label: 'Trong hang' }
+    ];
+
+    if (locChipsEl) {
+      locChipsEl.innerHTML = locFilters
+        .map((lf) => `<button class="chip ${creatureLocFilter === lf.id ? 'active' : ''}" data-lf="${lf.id}">${lf.label}</button>`)
+        .join('');
+      locChipsEl.querySelectorAll('.chip').forEach((b) => {
+        b.addEventListener('click', () => {
+          creatureLocFilter = b.dataset.lf;
+          renderCreatures();
+        });
+      });
+    }
+
     const q = (document.getElementById('creature-search')?.value || '').trim().toLowerCase();
     const filtered = all
       .filter((c) => {
@@ -604,10 +631,13 @@
         if (creatureFilter === 'rain' && !c.weather.toLowerCase().includes('rain')) return false;
         if (creatureFilter === 'night' && !c.time.toLowerCase().includes('night')) return false;
         if (creatureFilter === 'high' && (c.price || 0) < 150) return false;
+        if (creatureLocFilter !== 'all' && c.locCat !== creatureLocFilter) return false;
         if (!q) return true;
         return (
           c.name.toLowerCase().includes(q) ||
           c.type.toLowerCase().includes(q) ||
+          (c.location || '').toLowerCase().includes(q) ||
+          (c.galaxy || '').toLowerCase().includes(q) ||
           c.weather.toLowerCase().includes(q) ||
           c.time.toLowerCase().includes(q) ||
           c.season.toLowerCase().includes(q)
@@ -633,8 +663,9 @@
           </div>
           <div class="entry-tags">
             <span class="entry-tag highlight">Giá max: ${c.price} Dough</span>
-            ${c.weather !== 'Any Weather' ? `<span class="entry-tag effect">${c.weather}</span>` : ''}
-            ${c.time !== 'Any time' ? `<span class="entry-tag rare">${c.time}</span>` : ''}
+            ${c.location ? `<span class="entry-tag effect">${c.location}</span>` : ''}
+            ${c.galaxy && c.galaxy !== 'Chung' ? `<span class="entry-tag">${c.galaxy}</span>` : ''}
+            ${c.weather !== 'Any Weather' ? `<span class="entry-tag rare">${c.weather}</span>` : ''}
           </div>
           <div class="entry-detail">
             <strong>Giờ:</strong> ${c.time} • <strong>Thời tiết:</strong> ${c.weather}<br/>

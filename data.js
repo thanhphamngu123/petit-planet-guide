@@ -2,7 +2,7 @@
 window.PETIT_PLANET_DATA = {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.4 (Đã đối chiếu chéo Wiki & Dex)",
+    "version": "1.5 (Đầy đủ Vị Trí Cá & Sinh Vật)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -2956,7 +2956,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 21,
-      "img": "assets/creatures/golden-threadfin-bream.webp"
+      "img": "assets/creatures/golden-threadfin-bream.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Blackspot Tuskfish",
@@ -2967,7 +2970,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 256,
-      "img": "assets/creatures/blackspot-tuskfish.webp"
+      "img": "assets/creatures/blackspot-tuskfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Silver Pomfret",
@@ -2978,7 +2984,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 21,
-      "img": "assets/creatures/silver-pomfret.webp"
+      "img": "assets/creatures/silver-pomfret.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Longtail Butterfly Ray",
@@ -2989,7 +2998,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "75 – 150",
       "price": 230,
-      "img": "assets/creatures/longtail-butterfly-ray.webp"
+      "img": "assets/creatures/longtail-butterfly-ray.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Regal Tang",
@@ -3000,7 +3012,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 57,
-      "img": "assets/creatures/regal-tang.webp"
+      "img": "assets/creatures/regal-tang.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Blue Blanquillo",
@@ -3011,7 +3026,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 40,
-      "img": "assets/creatures/blue-blanquillo.webp"
+      "img": "assets/creatures/blue-blanquillo.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Moonfish",
@@ -3022,7 +3040,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "110 – 209",
       "price": 246,
-      "img": "assets/creatures/moonfish.webp"
+      "img": "assets/creatures/moonfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Emperor Angelfish",
@@ -3033,7 +3054,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 48,
-      "img": "assets/creatures/emperor-angelfish.webp"
+      "img": "assets/creatures/emperor-angelfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Large Yellow Croaker",
@@ -3044,7 +3068,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 49,
-      "img": "assets/creatures/large-yellow-croaker.webp"
+      "img": "assets/creatures/large-yellow-croaker.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Sardine",
@@ -3055,7 +3082,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 19,
-      "img": "assets/creatures/sardine.webp"
+      "img": "assets/creatures/sardine.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Pink Square Anthias",
@@ -3066,7 +3096,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 58,
-      "img": "assets/creatures/pink-square-anthias.webp"
+      "img": "assets/creatures/pink-square-anthias.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Hexia"
     },
     {
       "name": "Ornate Angelfish",
@@ -3077,7 +3110,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 246,
-      "img": "assets/creatures/ornate-angelfish.webp"
+      "img": "assets/creatures/ornate-angelfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Bluelined Angelfish",
@@ -3088,7 +3124,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 21,
-      "img": "assets/creatures/bluelined-angelfish.webp"
+      "img": "assets/creatures/bluelined-angelfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Hexia"
     },
     {
       "name": "Bay Salmon",
@@ -3099,7 +3138,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 18,
-      "img": "assets/creatures/bay-salmon.webp"
+      "img": "assets/creatures/bay-salmon.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Small Yellow Croaker",
@@ -3110,7 +3152,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "12 – 24",
       "price": 21,
-      "img": "assets/creatures/small-yellow-croaker.webp"
+      "img": "assets/creatures/small-yellow-croaker.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Blue Trim Parrotfish",
@@ -3121,7 +3166,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 48,
-      "img": "assets/creatures/blue-trim-parrotfish.webp"
+      "img": "assets/creatures/blue-trim-parrotfish.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Red-Breasted Wrasse",
@@ -3132,7 +3180,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 52,
-      "img": "assets/creatures/red-breasted-wrasse.webp"
+      "img": "assets/creatures/red-breasted-wrasse.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Royal Angelfish",
@@ -3143,7 +3194,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 48,
-      "img": "assets/creatures/royal-angelfish.webp"
+      "img": "assets/creatures/royal-angelfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Leopard Whipray",
@@ -3154,7 +3208,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "75 – 150",
       "price": 159,
-      "img": "assets/creatures/leopard-whipray.webp"
+      "img": "assets/creatures/leopard-whipray.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Blue Tang",
@@ -3165,7 +3222,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 57,
-      "img": "assets/creatures/blue-tang.webp"
+      "img": "assets/creatures/blue-tang.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Anchovy",
@@ -3176,7 +3236,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 21,
-      "img": "assets/creatures/anchovy.webp"
+      "img": "assets/creatures/anchovy.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Red Hind",
@@ -3187,7 +3250,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 47,
-      "img": "assets/creatures/red-hind.webp"
+      "img": "assets/creatures/red-hind.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Four-Line Wrasse",
@@ -3198,7 +3264,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 49,
-      "img": "assets/creatures/four-line-wrasse.webp"
+      "img": "assets/creatures/four-line-wrasse.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Yellowfin Tuna",
@@ -3209,7 +3278,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "60 – 120",
       "price": 234,
-      "img": "assets/creatures/yellowfin-tuna.webp"
+      "img": "assets/creatures/yellowfin-tuna.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Rainbow Parrotfish",
@@ -3220,7 +3292,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 218,
-      "img": "assets/creatures/rainbow-parrotfish.webp"
+      "img": "assets/creatures/rainbow-parrotfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Whiptail Stingray",
@@ -3231,7 +3306,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "75 – 150",
       "price": 234,
-      "img": "assets/creatures/whiptail-stingray.webp"
+      "img": "assets/creatures/whiptail-stingray.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Yellow Boxfish",
@@ -3242,7 +3320,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6 – 10",
       "price": 49,
-      "img": "assets/creatures/yellow-boxfish.webp"
+      "img": "assets/creatures/yellow-boxfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Milkfish",
@@ -3253,7 +3334,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "12 – 24",
       "price": 21,
-      "img": "assets/creatures/milkfish.webp"
+      "img": "assets/creatures/milkfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Clownfish",
@@ -3264,7 +3348,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 47,
-      "img": "assets/creatures/clownfish.webp"
+      "img": "assets/creatures/clownfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Barred Spinefoot",
@@ -3275,7 +3362,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 52,
-      "img": "assets/creatures/barred-spinefoot.webp"
+      "img": "assets/creatures/barred-spinefoot.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Giant Bluefin Tuna",
@@ -3286,7 +3376,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "100 – 190",
       "price": 240,
-      "img": "assets/creatures/giant-bluefin-tuna.webp"
+      "img": "assets/creatures/giant-bluefin-tuna.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Fairy Basslet",
@@ -3297,7 +3390,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 234,
-      "img": "assets/creatures/fairy-basslet.webp"
+      "img": "assets/creatures/fairy-basslet.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Turbot",
@@ -3308,7 +3404,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 18,
-      "img": "assets/creatures/turbot.webp"
+      "img": "assets/creatures/turbot.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Gray Angelfish",
@@ -3319,7 +3418,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 22,
-      "img": "assets/creatures/gray-angelfish.webp"
+      "img": "assets/creatures/gray-angelfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Largetooth Flounder",
@@ -3330,7 +3432,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 18,
-      "img": "assets/creatures/largetooth-flounder.webp"
+      "img": "assets/creatures/largetooth-flounder.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Unicorn Sole",
@@ -3341,7 +3446,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 43,
-      "img": "assets/creatures/unicorn-sole.webp"
+      "img": "assets/creatures/unicorn-sole.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Orangeback Fairy-Wrasse",
@@ -3352,7 +3460,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "3 – 5",
       "price": 0,
-      "img": "assets/creatures/orangeback-fairy-wrasse.webp"
+      "img": "assets/creatures/orangeback-fairy-wrasse.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Cod",
@@ -3363,7 +3474,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "36 – 72",
       "price": 0,
-      "img": "assets/creatures/cod.webp"
+      "img": "assets/creatures/cod.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Seagrass Wrasse",
@@ -3374,7 +3488,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "3 – 5",
       "price": 239,
-      "img": "assets/creatures/seagrass-wrasse.webp"
+      "img": "assets/creatures/seagrass-wrasse.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Yellowfin Seabream",
@@ -3385,7 +3502,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "8 – 16",
       "price": 19,
-      "img": "assets/creatures/yellowfin-seabream.webp"
+      "img": "assets/creatures/yellowfin-seabream.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Ocean Sunfish",
@@ -3396,7 +3516,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "120 – 216",
       "price": 0,
-      "img": "assets/creatures/ocean-sunfish.webp"
+      "img": "assets/creatures/ocean-sunfish.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Tiger Puffer",
@@ -3407,7 +3530,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "16 – 32",
       "price": 0,
-      "img": "assets/creatures/tiger-puffer.webp"
+      "img": "assets/creatures/tiger-puffer.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Snowflake Moray",
@@ -3418,7 +3544,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "60 – 120",
       "price": 34,
-      "img": "assets/creatures/snowflake-moray.webp"
+      "img": "assets/creatures/snowflake-moray.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Pinktail Triggerfish",
@@ -3429,7 +3558,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 21,
-      "img": "assets/creatures/pinktail-triggerfish.webp"
+      "img": "assets/creatures/pinktail-triggerfish.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Brown-Marbled Grouper",
@@ -3440,7 +3572,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "60 – 120",
       "price": 26,
-      "img": "assets/creatures/brown-marbled-grouper.webp"
+      "img": "assets/creatures/brown-marbled-grouper.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Yellowback Demoiselle",
@@ -3451,7 +3586,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3 – 5",
       "price": 21,
-      "img": "assets/creatures/yellowback-demoiselle.webp"
+      "img": "assets/creatures/yellowback-demoiselle.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Round Ribbontail Ray",
@@ -3462,7 +3600,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "75 – 150",
       "price": 247,
-      "img": "assets/creatures/round-ribbontail-ray.webp"
+      "img": "assets/creatures/round-ribbontail-ray.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Peacock Flounder",
@@ -3473,7 +3614,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "30 – 60",
       "price": 216,
-      "img": "assets/creatures/peacock-flounder.webp"
+      "img": "assets/creatures/peacock-flounder.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Bluefin Tuna",
@@ -3484,7 +3628,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "100 – 190",
       "price": 286,
-      "img": "assets/creatures/bluefin-tuna.webp"
+      "img": "assets/creatures/bluefin-tuna.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Sheepshead Wrasse",
@@ -3495,7 +3642,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "110 – 209",
       "price": 250,
-      "img": "assets/creatures/sheepshead-wrasse.webp"
+      "img": "assets/creatures/sheepshead-wrasse.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Peppermint Angelfish",
@@ -3506,7 +3656,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "6 – 10",
       "price": 247,
-      "img": "assets/creatures/peppermint-angelfish.webp"
+      "img": "assets/creatures/peppermint-angelfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Hexia"
     },
     {
       "name": "Bluecheek Butterflyfish",
@@ -3517,7 +3670,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "20 – 40",
       "price": 203,
-      "img": "assets/creatures/bluecheek-butterflyfish.webp"
+      "img": "assets/creatures/bluecheek-butterflyfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Black-Saddled Coral Grouper",
@@ -3528,7 +3684,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "8 – 16",
       "price": 211,
-      "img": "assets/creatures/black-saddled-coral-grouper.webp"
+      "img": "assets/creatures/black-saddled-coral-grouper.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Smallscale Toothfish",
@@ -3539,7 +3698,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "36 – 72",
       "price": 34,
-      "img": "assets/creatures/smallscale-toothfish.webp"
+      "img": "assets/creatures/smallscale-toothfish.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Red Stingray",
@@ -3550,7 +3712,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "60 – 95",
       "price": 40,
-      "img": "assets/creatures/red-stingray.webp"
+      "img": "assets/creatures/red-stingray.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Leopard Coral Grouper",
@@ -3561,7 +3726,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 36,
-      "img": "assets/creatures/leopard-coral-grouper.webp"
+      "img": "assets/creatures/leopard-coral-grouper.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "King Salmon",
@@ -3572,7 +3740,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 49,
-      "img": "assets/creatures/king-salmon.webp"
+      "img": "assets/creatures/king-salmon.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Orangeside Triggerfish",
@@ -3583,7 +3754,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 51,
-      "img": "assets/creatures/orangeside-triggerfish.webp"
+      "img": "assets/creatures/orangeside-triggerfish.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Half-And-Half Chromis",
@@ -3594,7 +3768,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 48,
-      "img": "assets/creatures/half-and-half-chromis.webp"
+      "img": "assets/creatures/half-and-half-chromis.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Leopard Flounder",
@@ -3605,7 +3782,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 47,
-      "img": "assets/creatures/leopard-flounder.webp"
+      "img": "assets/creatures/leopard-flounder.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Peacock Sole",
@@ -3616,7 +3796,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 53,
-      "img": "assets/creatures/peacock-sole.webp"
+      "img": "assets/creatures/peacock-sole.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Bluespotted Ribbontail Ray",
@@ -3627,7 +3810,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "60 – 95",
       "price": 49,
-      "img": "assets/creatures/bluespotted-ribbontail-ray.webp"
+      "img": "assets/creatures/bluespotted-ribbontail-ray.webp",
+      "location": "Biển (Saltwater)",
+      "locCat": "sea",
+      "galaxy": "Biển"
     },
     {
       "name": "Whitetail Dascyllus",
@@ -3638,7 +3824,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "6 – 10",
       "price": 49,
-      "img": "assets/creatures/whitetail-dascyllus.webp"
+      "img": "assets/creatures/whitetail-dascyllus.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Golden Pinecone Fish",
@@ -3649,7 +3838,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3 – 5",
       "price": 39,
-      "img": "assets/creatures/golden-pinecone-fish.webp"
+      "img": "assets/creatures/golden-pinecone-fish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Hexia"
     },
     {
       "name": "Spiny Hatchetfish",
@@ -3660,7 +3852,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3 – 5",
       "price": 57,
-      "img": "assets/creatures/spiny-hatchetfish.webp"
+      "img": "assets/creatures/spiny-hatchetfish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Canary Wrasse",
@@ -3671,7 +3866,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "1.5 – 2.5",
       "price": 49,
-      "img": "assets/creatures/canary-wrasse.webp"
+      "img": "assets/creatures/canary-wrasse.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Leatherjacket Fish",
@@ -3682,7 +3880,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "36 – 72",
       "price": 49,
-      "img": "assets/creatures/leatherjacket-fish.webp"
+      "img": "assets/creatures/leatherjacket-fish.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Grass Carp",
@@ -3693,7 +3894,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 18,
-      "img": "assets/creatures/grass-carp.webp"
+      "img": "assets/creatures/grass-carp.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Mosquitofish",
@@ -3704,7 +3908,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 19,
-      "img": "assets/creatures/mosquitofish.webp"
+      "img": "assets/creatures/mosquitofish.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Bluegill",
@@ -3715,7 +3922,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 47,
-      "img": "assets/creatures/bluegill.webp"
+      "img": "assets/creatures/bluegill.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Black Carp",
@@ -3726,7 +3936,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "32 – 72",
       "price": 21,
-      "img": "assets/creatures/black-carp.webp"
+      "img": "assets/creatures/black-carp.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Hexia"
     },
     {
       "name": "Shadow Bass",
@@ -3737,7 +3950,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 51,
-      "img": "assets/creatures/shadow-bass.webp"
+      "img": "assets/creatures/shadow-bass.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Sockeye Salmon",
@@ -3748,7 +3964,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 169,
-      "img": "assets/creatures/sockeye-salmon.webp"
+      "img": "assets/creatures/sockeye-salmon.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Black Tilapia",
@@ -3759,7 +3978,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 18,
-      "img": "assets/creatures/black-tilapia.webp"
+      "img": "assets/creatures/black-tilapia.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Red Tilapia",
@@ -3770,7 +3992,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 21,
-      "img": "assets/creatures/red-tilapia.webp"
+      "img": "assets/creatures/red-tilapia.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Phoenix Barb",
@@ -3781,7 +4006,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 53,
-      "img": "assets/creatures/phoenix-barb.webp"
+      "img": "assets/creatures/phoenix-barb.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Piranha",
@@ -3792,7 +4020,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 21,
-      "img": "assets/creatures/piranha.webp"
+      "img": "assets/creatures/piranha.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Orange-Blotched Pacu",
@@ -3803,7 +4034,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "60 – 120",
       "price": 238,
-      "img": "assets/creatures/orange-blotched-pacu.webp"
+      "img": "assets/creatures/orange-blotched-pacu.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Hooksnout Carp",
@@ -3814,7 +4048,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "12 – 24",
       "price": 21,
-      "img": "assets/creatures/hooksnout-carp.webp"
+      "img": "assets/creatures/hooksnout-carp.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Light's Bitterling",
@@ -3825,7 +4062,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 47,
-      "img": "assets/creatures/lights-bitterling.webp"
+      "img": "assets/creatures/lights-bitterling.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "River Tonguesole",
@@ -3836,7 +4076,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 190,
-      "img": "assets/creatures/river-tonguesole.webp"
+      "img": "assets/creatures/river-tonguesole.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Dwarf Snakehead",
@@ -3847,7 +4090,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "30 – 60",
       "price": 208,
-      "img": "assets/creatures/dwarf-snakehead.webp"
+      "img": "assets/creatures/dwarf-snakehead.webp",
+      "location": "Biển (Coastal)",
+      "locCat": "sea",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Red-Striped Perch",
@@ -3858,7 +4104,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "8 – 16",
       "price": 49,
-      "img": "assets/creatures/red-striped-perch.webp"
+      "img": "assets/creatures/red-striped-perch.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Spined Loach",
@@ -3869,7 +4118,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 43,
-      "img": "assets/creatures/spined-loach.webp"
+      "img": "assets/creatures/spined-loach.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Electric Yellow Cichlid",
@@ -3880,7 +4132,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 21,
-      "img": "assets/creatures/electric-yellow-cichlid.webp"
+      "img": "assets/creatures/electric-yellow-cichlid.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Hummingbird Tetra",
@@ -3891,7 +4146,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 49,
-      "img": "assets/creatures/hummingbird-tetra.webp"
+      "img": "assets/creatures/hummingbird-tetra.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Royal Tetra",
@@ -3902,7 +4160,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 209,
-      "img": "assets/creatures/royal-tetra.webp"
+      "img": "assets/creatures/royal-tetra.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Arapaima",
@@ -3913,7 +4174,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "100 – 190",
       "price": 168,
-      "img": "assets/creatures/arapaima.webp"
+      "img": "assets/creatures/arapaima.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Goldfish",
@@ -3924,7 +4188,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "8 – 16",
       "price": 18,
-      "img": "assets/creatures/goldfish.webp"
+      "img": "assets/creatures/goldfish.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Pond Smelt",
@@ -3935,7 +4202,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "3 – 5",
       "price": 42,
-      "img": "assets/creatures/pond-smelt.webp"
+      "img": "assets/creatures/pond-smelt.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Chum Salmon",
@@ -3946,7 +4216,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "36 – 72",
       "price": 33,
-      "img": "assets/creatures/chum-salmon.webp"
+      "img": "assets/creatures/chum-salmon.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Noodlefish",
@@ -3957,7 +4230,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 21,
-      "img": "assets/creatures/noodlefish.webp"
+      "img": "assets/creatures/noodlefish.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Red Garra",
@@ -3968,7 +4244,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 26,
-      "img": "assets/creatures/red-garra.webp"
+      "img": "assets/creatures/red-garra.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Silver Arowana",
@@ -3979,7 +4258,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "100 – 190",
       "price": 198,
-      "img": "assets/creatures/silver-arowana.webp"
+      "img": "assets/creatures/silver-arowana.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Giant Freshwater Stingray",
@@ -3990,7 +4272,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "75 – 150",
       "price": 225,
-      "img": "assets/creatures/giant-freshwater-stingray.webp"
+      "img": "assets/creatures/giant-freshwater-stingray.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Zebrafish",
@@ -4001,7 +4286,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "1.5 – 2.5",
       "price": 47,
-      "img": "assets/creatures/zebrafish.webp"
+      "img": "assets/creatures/zebrafish.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Whitespotted Pike",
@@ -4012,7 +4300,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "100 – 190",
       "price": 226,
-      "img": "assets/creatures/whitespotted-pike.webp"
+      "img": "assets/creatures/whitespotted-pike.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Blackspotted Pike",
@@ -4023,7 +4314,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "100 – 190",
       "price": 248,
-      "img": "assets/creatures/blackspotted-pike.webp"
+      "img": "assets/creatures/blackspotted-pike.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Silver Pacu",
@@ -4034,7 +4328,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "8 – 16",
       "price": 36,
-      "img": "assets/creatures/silver-pacu.webp"
+      "img": "assets/creatures/silver-pacu.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Gold Leopard Dojo Loach",
@@ -4045,7 +4342,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "20 – 40",
       "price": 51,
-      "img": "assets/creatures/gold-leopard-dojo-loach.webp"
+      "img": "assets/creatures/gold-leopard-dojo-loach.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Spaghetti Eel",
@@ -4056,7 +4356,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "42 – 84",
       "price": 0,
-      "img": "assets/creatures/spaghetti-eel.webp"
+      "img": "assets/creatures/spaghetti-eel.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Sweetfish",
@@ -4067,7 +4370,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "12 – 24",
       "price": 21,
-      "img": "assets/creatures/sweetfish.webp"
+      "img": "assets/creatures/sweetfish.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Mint Tetra",
@@ -4078,7 +4384,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 58,
-      "img": "assets/creatures/mint-tetra.webp"
+      "img": "assets/creatures/mint-tetra.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Burton's Mouthbrooder",
@@ -4089,7 +4398,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "16 – 32",
       "price": 48,
-      "img": "assets/creatures/burtons-mouthbrooder.webp"
+      "img": "assets/creatures/burtons-mouthbrooder.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Lyretail Killifish",
@@ -4100,7 +4412,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4 – 8",
       "price": 45,
-      "img": "assets/creatures/lyretail-killifish.webp"
+      "img": "assets/creatures/lyretail-killifish.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Redfin Pickerel",
@@ -4111,7 +4426,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "12 – 24",
       "price": 55,
-      "img": "assets/creatures/redfin-pickerel.webp"
+      "img": "assets/creatures/redfin-pickerel.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Shiro Utsuri Koi",
@@ -4122,7 +4440,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 48,
-      "img": "assets/creatures/shiro-utsuri-koi.webp"
+      "img": "assets/creatures/shiro-utsuri-koi.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Argus Snakehead",
@@ -4133,7 +4454,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "30 – 60",
       "price": 52,
-      "img": "assets/creatures/argus-snakehead.webp"
+      "img": "assets/creatures/argus-snakehead.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Target Puffer",
@@ -4144,7 +4468,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "8 – 16",
       "price": 48,
-      "img": "assets/creatures/target-puffer.webp"
+      "img": "assets/creatures/target-puffer.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Golden Puffer",
@@ -4155,7 +4482,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "6 – 10",
       "price": 48,
-      "img": "assets/creatures/golden-puffer.webp"
+      "img": "assets/creatures/golden-puffer.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Neon Tetra",
@@ -4166,7 +4496,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "1.5 – 2.5",
       "price": 48,
-      "img": "assets/creatures/neon-tetra.webp"
+      "img": "assets/creatures/neon-tetra.webp",
+      "location": "Sông (River)",
+      "locCat": "river",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Rainbow Trout",
@@ -4177,7 +4510,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 49,
-      "img": "assets/creatures/rainbow-trout.webp"
+      "img": "assets/creatures/rainbow-trout.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Golden Rainbow Trout",
@@ -4188,7 +4524,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 234,
-      "img": "assets/creatures/golden-rainbow-trout.webp"
+      "img": "assets/creatures/golden-rainbow-trout.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Speckled Peacock Bass",
@@ -4199,7 +4538,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 48,
-      "img": "assets/creatures/speckled-peacock-bass.webp"
+      "img": "assets/creatures/speckled-peacock-bass.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Blue Neon Cichlid",
@@ -4210,7 +4552,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 183,
-      "img": "assets/creatures/blue-neon-cichlid.webp"
+      "img": "assets/creatures/blue-neon-cichlid.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Red-Spotted Loach",
@@ -4221,7 +4566,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 47,
-      "img": "assets/creatures/red-spotted-loach.webp"
+      "img": "assets/creatures/red-spotted-loach.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Yellow Dappled Koi",
@@ -4232,7 +4580,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 44,
-      "img": "assets/creatures/yellow-dappled-koi.webp"
+      "img": "assets/creatures/yellow-dappled-koi.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Alligator Gar",
@@ -4243,7 +4594,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "100 – 190",
       "price": 198,
-      "img": "assets/creatures/alligator-gar.webp"
+      "img": "assets/creatures/alligator-gar.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Obscure Pufferfish",
@@ -4254,7 +4608,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "16 – 32",
       "price": 0,
-      "img": "assets/creatures/obscure-pufferfish.webp"
+      "img": "assets/creatures/obscure-pufferfish.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Rainbow Shiner",
@@ -4265,7 +4622,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "1.5 – 2.5",
       "price": 40,
-      "img": "assets/creatures/rainbow-shiner.webp"
+      "img": "assets/creatures/rainbow-shiner.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Sharpbelly",
@@ -4276,7 +4636,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3 – 5",
       "price": 21,
-      "img": "assets/creatures/sharpbelly.webp"
+      "img": "assets/creatures/sharpbelly.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Taimen",
@@ -4287,7 +4650,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "100 – 190",
       "price": 286,
-      "img": "assets/creatures/taimen.webp"
+      "img": "assets/creatures/taimen.webp",
+      "location": "Hồ trên núi (Mountain Lake)",
+      "locCat": "mountain_lake",
+      "galaxy": "Hexia"
     },
     {
       "name": "Obscure Snakehead",
@@ -4298,7 +4664,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "30 – 60",
       "price": 234,
-      "img": "assets/creatures/obscure-snakehead.webp"
+      "img": "assets/creatures/obscure-snakehead.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Calico Koi",
@@ -4309,7 +4678,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "36 – 72",
       "price": 45,
-      "img": "assets/creatures/calico-koi.webp"
+      "img": "assets/creatures/calico-koi.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Red-Line Torpedo Barb",
@@ -4320,7 +4692,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 56,
-      "img": "assets/creatures/red-line-torpedo-barb.webp"
+      "img": "assets/creatures/red-line-torpedo-barb.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Hexia"
     },
     {
       "name": "Rice Fish",
@@ -4331,7 +4706,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 49,
-      "img": "assets/creatures/rice-fish.webp"
+      "img": "assets/creatures/rice-fish.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "White Cloud Minnow",
@@ -4342,7 +4720,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 40,
-      "img": "assets/creatures/white-cloud-minnow.webp"
+      "img": "assets/creatures/white-cloud-minnow.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Hexia"
     },
     {
       "name": "Golden Wonder Killifish",
@@ -4353,7 +4734,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.5 – 2.5",
       "price": 51,
-      "img": "assets/creatures/golden-wonder-killifish.webp"
+      "img": "assets/creatures/golden-wonder-killifish.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Giant Snakehead",
@@ -4364,7 +4748,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "100 – 190",
       "price": 217,
-      "img": "assets/creatures/giant-snakehead.webp"
+      "img": "assets/creatures/giant-snakehead.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Oscar",
@@ -4375,7 +4762,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 52,
-      "img": "assets/creatures/oscar.webp"
+      "img": "assets/creatures/oscar.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Taffeh"
     },
     {
       "name": "Blackfin Pearlfish",
@@ -4386,7 +4776,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 43,
-      "img": "assets/creatures/blackfin-pearlfish.webp"
+      "img": "assets/creatures/blackfin-pearlfish.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Ropefish",
@@ -4397,7 +4790,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "20 – 40",
       "price": 225,
-      "img": "assets/creatures/ropefish.webp"
+      "img": "assets/creatures/ropefish.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Tiểu đảo Starsea"
     },
     {
       "name": "Kaluga",
@@ -4408,7 +4804,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "100 – 190",
       "price": 0,
-      "img": "assets/creatures/kaluga.webp"
+      "img": "assets/creatures/kaluga.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Fire Eel",
@@ -4419,7 +4818,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "42 – 84",
       "price": 45,
-      "img": "assets/creatures/fire-eel.webp"
+      "img": "assets/creatures/fire-eel.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Chung (Mọi đảo)"
     },
     {
       "name": "Rose Danio",
@@ -4430,7 +4832,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "1.5 – 2.5",
       "price": 48,
-      "img": "assets/creatures/rose-danio.webp"
+      "img": "assets/creatures/rose-danio.webp",
+      "location": "Hồ thấp (Lowland Lake)",
+      "locCat": "lowland_lake",
+      "galaxy": "Hexia"
     },
     {
       "name": "Redmoon Snakehead",
@@ -4441,7 +4846,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "30 – 60",
       "price": 234,
-      "img": "assets/creatures/redmoon-snakehead.webp"
+      "img": "assets/creatures/redmoon-snakehead.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Eel Loach",
@@ -4452,7 +4860,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3 – 5",
       "price": 21,
-      "img": "assets/creatures/eel-loach.webp"
+      "img": "assets/creatures/eel-loach.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "Cherry Salmon",
@@ -4463,7 +4874,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "36 – 72",
       "price": 0,
-      "img": "assets/creatures/cherry-salmon.webp"
+      "img": "assets/creatures/cherry-salmon.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     },
     {
       "name": "River Trout",
@@ -4474,7 +4888,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "36 – 72",
       "price": 221,
-      "img": "assets/creatures/river-trout.webp"
+      "img": "assets/creatures/river-trout.webp",
+      "location": "Nước ngọt (Sông / Hồ)",
+      "locCat": "river",
+      "galaxy": "Nước ngọt"
     }
   ],
   "bugs": [
@@ -4487,7 +4904,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "9 – 18",
       "price": 68,
-      "img": "assets/creatures/sea-cactus.webp"
+      "img": "assets/creatures/sea-cactus.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Langoustine",
@@ -4498,7 +4918,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "14.4 – 21.6",
       "price": 78,
-      "img": "assets/creatures/langoustine.webp"
+      "img": "assets/creatures/langoustine.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Three-Spot Swimming Crab",
@@ -4509,7 +4932,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "9 – 18",
       "price": 78,
-      "img": "assets/creatures/three-spot-swimming-crab.webp"
+      "img": "assets/creatures/three-spot-swimming-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Crystal Crab",
@@ -4520,7 +4946,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "9 – 18",
       "price": 88,
-      "img": "assets/creatures/crystal-crab.webp"
+      "img": "assets/creatures/crystal-crab.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Electric Blue Hermit Crab",
@@ -4531,7 +4960,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 78,
-      "img": "assets/creatures/electric-blue-hermit-crab.webp"
+      "img": "assets/creatures/electric-blue-hermit-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Melo Melo",
@@ -4542,7 +4974,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "14 – 28",
       "price": 286,
-      "img": "assets/creatures/melo-melo.webp"
+      "img": "assets/creatures/melo-melo.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Bubble-Tip Anemone",
@@ -4553,7 +4988,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "9 – 18",
       "price": 32,
-      "img": "assets/creatures/bubble-tip-anemone.webp"
+      "img": "assets/creatures/bubble-tip-anemone.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Purple Reef Lobster",
@@ -4564,7 +5002,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "14.4 – 21.6",
       "price": 225,
-      "img": "assets/creatures/purple-reef-lobster.webp"
+      "img": "assets/creatures/purple-reef-lobster.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Royal Cloak Scallop",
@@ -4575,7 +5016,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "12 – 24",
       "price": 84,
-      "img": "assets/creatures/royal-cloak-scallop.webp"
+      "img": "assets/creatures/royal-cloak-scallop.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Sea Pineapple",
@@ -4586,7 +5030,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "9 – 18",
       "price": 32,
-      "img": "assets/creatures/sea-pineapple.webp"
+      "img": "assets/creatures/sea-pineapple.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Strawberry Crab",
@@ -4597,7 +5044,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "5.2 – 9.2",
       "price": 77,
-      "img": "assets/creatures/strawberry-crab.webp"
+      "img": "assets/creatures/strawberry-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Blue Crab",
@@ -4608,7 +5058,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "9 – 18",
       "price": 30,
-      "img": "assets/creatures/blue-crab.webp"
+      "img": "assets/creatures/blue-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Brown Crab",
@@ -4619,7 +5072,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "9 – 18",
       "price": 78,
-      "img": "assets/creatures/brown-crab.webp"
+      "img": "assets/creatures/brown-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Milky Fiddler Crab",
@@ -4630,7 +5086,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "5.2 – 9.2",
       "price": 75,
-      "img": "assets/creatures/milky-fiddler-crab.webp"
+      "img": "assets/creatures/milky-fiddler-crab.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Red Spiny Lobster",
@@ -4641,7 +5100,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "31 – 62",
       "price": 286,
-      "img": "assets/creatures/red-spiny-lobster.webp"
+      "img": "assets/creatures/red-spiny-lobster.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Green Rock Lobster",
@@ -4652,7 +5114,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "31 – 62",
       "price": 256,
-      "img": "assets/creatures/green-rock-lobster.webp"
+      "img": "assets/creatures/green-rock-lobster.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Spear Lobster",
@@ -4663,7 +5128,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "31 – 62",
       "price": 78,
-      "img": "assets/creatures/spear-lobster.webp"
+      "img": "assets/creatures/spear-lobster.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Argus Spiny Lobster",
@@ -4674,7 +5142,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "31 – 62",
       "price": 296,
-      "img": "assets/creatures/argus-spiny-lobster.webp"
+      "img": "assets/creatures/argus-spiny-lobster.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Keeltail Mantis Shrimp",
@@ -4685,7 +5156,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "13 – 21",
       "price": 84,
-      "img": "assets/creatures/keeltail-mantis-shrimp.webp"
+      "img": "assets/creatures/keeltail-mantis-shrimp.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Whiteleg Shrimp",
@@ -4696,7 +5170,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.8 – 12",
       "price": 32,
-      "img": "assets/creatures/whiteleg-shrimp.webp"
+      "img": "assets/creatures/whiteleg-shrimp.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Calling Fiddler Crab",
@@ -4707,7 +5184,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.2 – 9.2",
       "price": 32,
-      "img": "assets/creatures/calling-fiddler-crab.webp"
+      "img": "assets/creatures/calling-fiddler-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Stained Collector Urchin",
@@ -4718,7 +5198,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10 – 17",
       "price": 27,
-      "img": "assets/creatures/stained-collector-urchin.webp"
+      "img": "assets/creatures/stained-collector-urchin.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Giant Isopod",
@@ -4729,7 +5212,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "28.8 – 45.6",
       "price": 289,
-      "img": "assets/creatures/giant-isopod.webp"
+      "img": "assets/creatures/giant-isopod.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Round Bald Crab",
@@ -4740,7 +5226,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.2 – 9.2",
       "price": 257,
-      "img": "assets/creatures/round-bald-crab.webp"
+      "img": "assets/creatures/round-bald-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Tuberculate Pebble Crab",
@@ -4751,7 +5240,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.2 – 9.2",
       "price": 32,
-      "img": "assets/creatures/tuberculate-pebble-crab.webp"
+      "img": "assets/creatures/tuberculate-pebble-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Razor Clam",
@@ -4762,7 +5254,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "15 – 21",
       "price": 32,
-      "img": "assets/creatures/razor-clam.webp"
+      "img": "assets/creatures/razor-clam.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Green Abalone",
@@ -4773,7 +5268,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4 – 8",
       "price": 88,
-      "img": "assets/creatures/green-abalone.webp"
+      "img": "assets/creatures/green-abalone.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Red Swimming Crab",
@@ -4784,7 +5282,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "9 – 18",
       "price": 78,
-      "img": "assets/creatures/red-swimming-crab.webp"
+      "img": "assets/creatures/red-swimming-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Calico Box Crab",
@@ -4795,7 +5296,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "9 – 18",
       "price": 78,
-      "img": "assets/creatures/calico-box-crab.webp"
+      "img": "assets/creatures/calico-box-crab.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Deep-Sea Clawed Lobster",
@@ -4806,7 +5310,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.8 – 12",
       "price": 77,
-      "img": "assets/creatures/deep-sea-clawed-lobster.webp"
+      "img": "assets/creatures/deep-sea-clawed-lobster.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Regal Thorny Oyster",
@@ -4817,7 +5324,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "12 – 24",
       "price": 66,
-      "img": "assets/creatures/regal-thorny-oyster.webp"
+      "img": "assets/creatures/regal-thorny-oyster.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Blue Lobster",
@@ -4828,7 +5338,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "46 – 66",
       "price": 78,
-      "img": "assets/creatures/blue-lobster.webp"
+      "img": "assets/creatures/blue-lobster.webp",
+      "location": "Bờ biển / Bãi cát",
+      "locCat": "shore",
+      "galaxy": "Bờ biển"
     },
     {
       "name": "Golden Mantis Shrimp",
@@ -4839,7 +5352,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "13 – 21",
       "price": 78,
-      "img": "assets/creatures/golden-mantis-shrimp.webp"
+      "img": "assets/creatures/golden-mantis-shrimp.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Sand Striker",
@@ -4850,7 +5366,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "60 – 80",
       "price": 248,
-      "img": "assets/creatures/sand-striker.webp"
+      "img": "assets/creatures/sand-striker.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Skeleton Panda Sea Squirt",
@@ -4861,7 +5380,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3 – 6",
       "price": 286,
-      "img": "assets/creatures/skeleton-panda-sea-squirt.webp"
+      "img": "assets/creatures/skeleton-panda-sea-squirt.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Common Tiger",
@@ -4872,7 +5394,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 21,
-      "img": "assets/creatures/common-tiger.webp"
+      "img": "assets/creatures/common-tiger.webp",
+      "location": "Bay trên đồng cỏ / Hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Five-Bar Swordtail",
@@ -4883,7 +5408,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "5.4 – 9",
       "price": 43,
-      "img": "assets/creatures/five-bar-swordtail.webp"
+      "img": "assets/creatures/five-bar-swordtail.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Firefly",
@@ -4894,7 +5422,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2.7 – 3.6",
       "price": 21,
-      "img": "assets/creatures/firefly.webp"
+      "img": "assets/creatures/firefly.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Crimson Tip",
@@ -4905,7 +5436,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "4.6 – 7.6",
       "price": 21,
-      "img": "assets/creatures/crimson-tip.webp"
+      "img": "assets/creatures/crimson-tip.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Azure Metallic Hedge Blue",
@@ -4916,7 +5450,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 48,
-      "img": "assets/creatures/azure-metallic-hedge-blue.webp"
+      "img": "assets/creatures/azure-metallic-hedge-blue.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Common Bluebottle",
@@ -4927,7 +5464,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 45,
-      "img": "assets/creatures/common-bluebottle.webp"
+      "img": "assets/creatures/common-bluebottle.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Aurora Swallowtail",
@@ -4938,7 +5478,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 234,
-      "img": "assets/creatures/aurora-swallowtail.webp"
+      "img": "assets/creatures/aurora-swallowtail.webp",
+      "location": "Bay trên không / Hoa",
+      "locCat": "air_flower",
+      "galaxy": "Hexia"
     },
     {
       "name": "Constable Butterfly",
@@ -4949,7 +5492,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3.75 – 6.3",
       "price": 159,
-      "img": "assets/creatures/constable-butterfly.webp"
+      "img": "assets/creatures/constable-butterfly.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Jade Baron",
@@ -4960,7 +5506,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "5.4 – 9",
       "price": 173,
-      "img": "assets/creatures/jade-baron.webp"
+      "img": "assets/creatures/jade-baron.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Redbase Jezebel",
@@ -4971,7 +5520,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 17,
-      "img": "assets/creatures/redbase-jezebel.webp"
+      "img": "assets/creatures/redbase-jezebel.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Sixbar Swordtail",
@@ -4982,7 +5534,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 23,
-      "img": "assets/creatures/sixbar-swordtail.webp"
+      "img": "assets/creatures/sixbar-swordtail.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Empress Butterfly",
@@ -4993,7 +5548,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 234,
-      "img": "assets/creatures/empress-butterfly.webp"
+      "img": "assets/creatures/empress-butterfly.webp",
+      "location": "Vườn hoa / Bụi cỏ",
+      "locCat": "grass_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Helena Morpho",
@@ -5004,7 +5562,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "5.4 – 9",
       "price": 240,
-      "img": "assets/creatures/helena-morpho.webp"
+      "img": "assets/creatures/helena-morpho.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Red False Acraea",
@@ -5015,7 +5576,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 58,
-      "img": "assets/creatures/red-false-acraea.webp"
+      "img": "assets/creatures/red-false-acraea.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Owl Butterfly",
@@ -5026,7 +5590,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 213,
-      "img": "assets/creatures/owl-butterfly.webp"
+      "img": "assets/creatures/owl-butterfly.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Squeaking Silkmoth",
@@ -5037,7 +5604,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "6 – 9.6",
       "price": 45,
-      "img": "assets/creatures/squeaking-silkmoth.webp"
+      "img": "assets/creatures/squeaking-silkmoth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Hummingbird Hawkmoth",
@@ -5048,7 +5618,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10.2 – 18",
       "price": 207,
-      "img": "assets/creatures/hummingbird-hawkmoth.webp"
+      "img": "assets/creatures/hummingbird-hawkmoth.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Red-Necked Longhorn Beetle",
@@ -5059,7 +5632,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2.7 – 3.6",
       "price": 21,
-      "img": "assets/creatures/red-necked-longhorn-beetle.webp"
+      "img": "assets/creatures/red-necked-longhorn-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Blue Riverdamselfly",
@@ -5070,7 +5646,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "3.75 – 7.5",
       "price": 48,
-      "img": "assets/creatures/blue-riverdamselfly.webp"
+      "img": "assets/creatures/blue-riverdamselfly.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Common Flangetail",
@@ -5081,7 +5660,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.25 – 10.5",
       "price": 53,
-      "img": "assets/creatures/common-flangetail.webp"
+      "img": "assets/creatures/common-flangetail.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Common Red Stag Beetle",
@@ -5092,7 +5674,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 48,
-      "img": "assets/creatures/common-red-stag-beetle.webp"
+      "img": "assets/creatures/common-red-stag-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Small Tortoiseshell",
@@ -5103,7 +5688,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "4.6 – 7.6",
       "price": 22,
-      "img": "assets/creatures/small-tortoiseshell.webp"
+      "img": "assets/creatures/small-tortoiseshell.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Giant Helicopter Damselfly",
@@ -5114,7 +5702,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.25 – 10.5",
       "price": 21,
-      "img": "assets/creatures/giant-helicopter-damselfly.webp"
+      "img": "assets/creatures/giant-helicopter-damselfly.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Giant Flower Beetle",
@@ -5125,7 +5716,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 49,
-      "img": "assets/creatures/giant-flower-beetle.webp"
+      "img": "assets/creatures/giant-flower-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Ghostly Silkmoth",
@@ -5136,7 +5730,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10.2 – 18",
       "price": 48,
-      "img": "assets/creatures/ghostly-silkmoth.webp"
+      "img": "assets/creatures/ghostly-silkmoth.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Savagei Stag Beetle",
@@ -5147,7 +5744,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 220,
-      "img": "assets/creatures/savagei-stag-beetle.webp"
+      "img": "assets/creatures/savagei-stag-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Spider Wasp",
@@ -5158,7 +5758,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "1.8 – 2.6",
       "price": 48,
-      "img": "assets/creatures/spider-wasp.webp"
+      "img": "assets/creatures/spider-wasp.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Morgan's Sphinx Moth",
@@ -5169,7 +5772,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "6 – 9.6",
       "price": 21,
-      "img": "assets/creatures/morgans-sphinx-moth.webp"
+      "img": "assets/creatures/morgans-sphinx-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Woolly Aphid",
@@ -5180,7 +5786,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "1.8 – 2.6",
       "price": 16,
-      "img": "assets/creatures/woolly-aphid.webp"
+      "img": "assets/creatures/woolly-aphid.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Snowy Window Firefly",
@@ -5191,7 +5800,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "2.7 – 3.6",
       "price": 55,
-      "img": "assets/creatures/snowy-window-firefly.webp"
+      "img": "assets/creatures/snowy-window-firefly.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Stinky Giant Mountain Ant",
@@ -5202,7 +5814,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "2 – 3.6",
       "price": 259,
-      "img": "assets/creatures/stinky-giant-mountain-ant.webp"
+      "img": "assets/creatures/stinky-giant-mountain-ant.webp",
+      "location": "Vùng núi / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Núi"
     },
     {
       "name": "Great Purple Hairstreak",
@@ -5213,7 +5828,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 234,
-      "img": "assets/creatures/great-purple-hairstreak.webp"
+      "img": "assets/creatures/great-purple-hairstreak.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Pale Grass Blue",
@@ -5224,7 +5842,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 16,
-      "img": "assets/creatures/pale-grass-blue.webp"
+      "img": "assets/creatures/pale-grass-blue.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Golden Emperor Moth",
@@ -5235,7 +5856,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10.2 – 18",
       "price": 45,
-      "img": "assets/creatures/golden-emperor-moth.webp"
+      "img": "assets/creatures/golden-emperor-moth.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Kabuto Beetle",
@@ -5246,7 +5870,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 47,
-      "img": "assets/creatures/kabuto-beetle.webp"
+      "img": "assets/creatures/kabuto-beetle.webp",
+      "location": "Thân cây (Tree Trunk)",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Oleander Hawk Moth",
@@ -5257,7 +5884,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "6 – 9.6",
       "price": 44,
-      "img": "assets/creatures/oleander-hawk-moth.webp"
+      "img": "assets/creatures/oleander-hawk-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Silk Moth",
@@ -5268,7 +5898,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10.2 – 18",
       "price": 18,
-      "img": "assets/creatures/silk-moth.webp"
+      "img": "assets/creatures/silk-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Unicolored Scarab Beetle",
@@ -5279,7 +5912,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring",
       "size": "2.7 – 3.6",
       "price": 21,
-      "img": "assets/creatures/unicolored-scarab-beetle.webp"
+      "img": "assets/creatures/unicolored-scarab-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Indigo Beetle",
@@ -5290,7 +5926,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2.7 – 3.6",
       "price": 16,
-      "img": "assets/creatures/indigo-beetle.webp"
+      "img": "assets/creatures/indigo-beetle.webp",
+      "location": "Thân cây / Bụi cây",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Elephant Hawk Moth",
@@ -5301,7 +5940,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6 – 9.6",
       "price": 43,
-      "img": "assets/creatures/elephant-hawk-moth.webp"
+      "img": "assets/creatures/elephant-hawk-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Milu Stag Beetle",
@@ -5312,7 +5954,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "6.3 – 10.5",
       "price": 52,
-      "img": "assets/creatures/milu-stag-beetle.webp"
+      "img": "assets/creatures/milu-stag-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Jewel Beetle",
@@ -5323,7 +5968,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "2.7 – 3.6",
       "price": 45,
-      "img": "assets/creatures/jewel-beetle.webp"
+      "img": "assets/creatures/jewel-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Moon Moth",
@@ -5334,7 +5982,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "10.2 – 18",
       "price": 199,
-      "img": "assets/creatures/moon-moth.webp"
+      "img": "assets/creatures/moon-moth.webp",
+      "location": "Trong hang (Cave)",
+      "locCat": "cave",
+      "galaxy": "Hang động"
     },
     {
       "name": "Veil Hook Moth",
@@ -5345,7 +5996,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10.2 – 18",
       "price": 190,
-      "img": "assets/creatures/veil-hook-moth.webp"
+      "img": "assets/creatures/veil-hook-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Green Flat-Horned Leaf Beetle",
@@ -5356,7 +6010,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2.7 – 3.6",
       "price": 55,
-      "img": "assets/creatures/green-flat-horned-leaf-beetle.webp"
+      "img": "assets/creatures/green-flat-horned-leaf-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Metallic Wood-Boring Beetle",
@@ -5367,7 +6024,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 49,
-      "img": "assets/creatures/metallic-wood-boring-beetle.webp"
+      "img": "assets/creatures/metallic-wood-boring-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Goliath Beetle",
@@ -5378,7 +6038,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 57,
-      "img": "assets/creatures/goliath-beetle.webp"
+      "img": "assets/creatures/goliath-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Green Tortoise Beetle",
@@ -5389,7 +6052,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2.7 – 3.6",
       "price": 48,
-      "img": "assets/creatures/green-tortoise-beetle.webp"
+      "img": "assets/creatures/green-tortoise-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Rimmed Window Firefly",
@@ -5400,7 +6066,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "2.7 – 3.6",
       "price": 47,
-      "img": "assets/creatures/rimmed-window-firefly.webp"
+      "img": "assets/creatures/rimmed-window-firefly.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Rosalia Longhorn Beetle",
@@ -5411,7 +6080,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "2.7 – 3.6",
       "price": 252,
-      "img": "assets/creatures/rosalia-longhorn-beetle.webp"
+      "img": "assets/creatures/rosalia-longhorn-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Satin Moth",
@@ -5422,7 +6094,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "6 – 9.6",
       "price": 48,
-      "img": "assets/creatures/satin-moth.webp"
+      "img": "assets/creatures/satin-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Giant Hornet",
@@ -5433,7 +6108,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4 – 6",
       "price": 17,
-      "img": "assets/creatures/giant-hornet.webp"
+      "img": "assets/creatures/giant-hornet.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Gold-Spotted Flower Chafer",
@@ -5444,7 +6122,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 48,
-      "img": "assets/creatures/gold-spotted-flower-chafer.webp"
+      "img": "assets/creatures/gold-spotted-flower-chafer.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Ground Beetle",
@@ -5455,7 +6136,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3.4",
       "price": 19,
-      "img": "assets/creatures/ground-beetle.webp"
+      "img": "assets/creatures/ground-beetle.webp",
+      "location": "Đồng cỏ (Grassland)",
+      "locCat": "grass_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Forest Caterpillar Hunter",
@@ -5466,7 +6150,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3.4",
       "price": 231,
-      "img": "assets/creatures/forest-caterpillar-hunter.webp"
+      "img": "assets/creatures/forest-caterpillar-hunter.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Six-Spot Ground Beetle",
@@ -5477,7 +6164,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3.4",
       "price": 21,
-      "img": "assets/creatures/six-spot-ground-beetle.webp"
+      "img": "assets/creatures/six-spot-ground-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Honeypot Ant",
@@ -5488,7 +6178,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.8 – 3",
       "price": 21,
-      "img": "assets/creatures/honeypot-ant.webp"
+      "img": "assets/creatures/honeypot-ant.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Harvester Ant",
@@ -5499,7 +6192,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.8 – 3",
       "price": 18,
-      "img": "assets/creatures/harvester-ant.webp"
+      "img": "assets/creatures/harvester-ant.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "White-Lipped Snail",
@@ -5510,7 +6206,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3",
       "price": 16,
-      "img": "assets/creatures/white-lipped-snail.webp"
+      "img": "assets/creatures/white-lipped-snail.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Leopard Gecko",
@@ -5521,7 +6220,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "15 – 25",
       "price": 237,
-      "img": "assets/creatures/leopard-gecko.webp"
+      "img": "assets/creatures/leopard-gecko.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Bombardier Beetle",
@@ -5532,7 +6234,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3.4",
       "price": 48,
-      "img": "assets/creatures/bombardier-beetle.webp"
+      "img": "assets/creatures/bombardier-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Dark Stag Beetle",
@@ -5543,7 +6248,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "6.3 – 10.5",
       "price": 21,
-      "img": "assets/creatures/dark-stag-beetle.webp"
+      "img": "assets/creatures/dark-stag-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Guava Skipper",
@@ -5554,7 +6262,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "4.6 – 7.6",
       "price": 239,
-      "img": "assets/creatures/guava-skipper.webp"
+      "img": "assets/creatures/guava-skipper.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Dung Beetle",
@@ -5565,7 +6276,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3.4",
       "price": 21,
-      "img": "assets/creatures/dung-beetle.webp"
+      "img": "assets/creatures/dung-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Odorous House Ant",
@@ -5576,7 +6290,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "1.8 – 3",
       "price": 48,
-      "img": "assets/creatures/odorous-house-ant.webp"
+      "img": "assets/creatures/odorous-house-ant.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Metallic Comb-Clawed Beetle",
@@ -5587,7 +6304,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "2 – 3.4",
       "price": 234,
-      "img": "assets/creatures/metallic-comb-clawed-beetle.webp"
+      "img": "assets/creatures/metallic-comb-clawed-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Army Ant",
@@ -5598,7 +6318,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.8 – 3",
       "price": 41,
-      "img": "assets/creatures/army-ant.webp"
+      "img": "assets/creatures/army-ant.webp",
+      "location": "Đồng cỏ (Đảo mùa tuyết)",
+      "locCat": "grass_flower",
+      "galaxy": "Season of Snowfall"
     },
     {
       "name": "Orchid Mantis",
@@ -5609,7 +6332,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "3.2 – 4.8",
       "price": 252,
-      "img": "assets/creatures/orchid-mantis.webp"
+      "img": "assets/creatures/orchid-mantis.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Honey Bee",
@@ -5620,7 +6346,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "1.8 – 2.6",
       "price": 47,
-      "img": "assets/creatures/honey-bee.webp"
+      "img": "assets/creatures/honey-bee.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Coffee Clearwing Moth",
@@ -5631,7 +6360,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "6 – 9.6",
       "price": 58,
-      "img": "assets/creatures/coffee-clearwing-moth.webp"
+      "img": "assets/creatures/coffee-clearwing-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Green-Banded Urania",
@@ -5642,7 +6374,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "10.2 – 18",
       "price": 47,
-      "img": "assets/creatures/green-banded-urania.webp"
+      "img": "assets/creatures/green-banded-urania.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Sunset Moth",
@@ -5653,7 +6388,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "10.2 – 18",
       "price": 42,
-      "img": "assets/creatures/sunset-moth.webp"
+      "img": "assets/creatures/sunset-moth.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Cape Honey Bee",
@@ -5664,7 +6402,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.8 – 2.6",
       "price": 22,
-      "img": "assets/creatures/cape-honey-bee.webp"
+      "img": "assets/creatures/cape-honey-bee.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Bumblebee",
@@ -5675,7 +6416,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "1.8 – 2.6",
       "price": 49,
-      "img": "assets/creatures/bumblebee.webp"
+      "img": "assets/creatures/bumblebee.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Common Mapwing",
@@ -5686,7 +6430,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "4.6 – 7.6",
       "price": 48,
-      "img": "assets/creatures/common-mapwing.webp"
+      "img": "assets/creatures/common-mapwing.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Common Yellow Swallowtail",
@@ -5697,7 +6444,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 9",
       "price": 21,
-      "img": "assets/creatures/common-yellow-swallowtail.webp"
+      "img": "assets/creatures/common-yellow-swallowtail.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Dark Bee",
@@ -5708,7 +6458,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "1.8 – 2.6",
       "price": 21,
-      "img": "assets/creatures/dark-bee.webp"
+      "img": "assets/creatures/dark-bee.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Blushing Snail",
@@ -5719,7 +6472,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3",
       "price": 48,
-      "img": "assets/creatures/blushing-snail.webp"
+      "img": "assets/creatures/blushing-snail.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Yellow-Headed Yellowjacket",
@@ -5730,7 +6486,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "1.8 – 2.6",
       "price": 49,
-      "img": "assets/creatures/yellow-headed-yellowjacket.webp"
+      "img": "assets/creatures/yellow-headed-yellowjacket.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Crimson Marsh Glider",
@@ -5741,7 +6500,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.25 – 10.5",
       "price": 43,
-      "img": "assets/creatures/crimson-marsh-glider.webp"
+      "img": "assets/creatures/crimson-marsh-glider.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Butterfly Dragonfly",
@@ -5752,7 +6514,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "5.25 – 10.5",
       "price": 55,
-      "img": "assets/creatures/butterfly-dragonfly.webp"
+      "img": "assets/creatures/butterfly-dragonfly.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Wandering Glider",
@@ -5763,7 +6528,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.25 – 10.5",
       "price": 21,
-      "img": "assets/creatures/wandering-glider.webp"
+      "img": "assets/creatures/wandering-glider.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Banded Skimmer",
@@ -5774,7 +6542,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Spring, Summer",
       "size": "5.25 – 10.5",
       "price": 51,
-      "img": "assets/creatures/banded-skimmer.webp"
+      "img": "assets/creatures/banded-skimmer.webp",
+      "location": "Ven sông (Trời mưa)",
+      "locCat": "river_edge",
+      "galaxy": "Chung"
     },
     {
       "name": "Scarlet Skimmer",
@@ -5785,7 +6556,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "5.25 – 10.5",
       "price": 21,
-      "img": "assets/creatures/scarlet-skimmer.webp"
+      "img": "assets/creatures/scarlet-skimmer.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Blue Dasher",
@@ -5796,7 +6570,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.25 – 10.5",
       "price": 46,
-      "img": "assets/creatures/blue-dasher.webp"
+      "img": "assets/creatures/blue-dasher.webp",
+      "location": "Bay trên không / Gần hoa",
+      "locCat": "air_flower",
+      "galaxy": "Chung"
     },
     {
       "name": "Jupiter Isopod",
@@ -5807,7 +6584,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "0.18 – 0.3",
       "price": 48,
-      "img": "assets/creatures/jupiter-isopod.webp"
+      "img": "assets/creatures/jupiter-isopod.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Clown Isopod",
@@ -5818,7 +6598,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "0.18 – 0.3",
       "price": 43,
-      "img": "assets/creatures/clown-isopod.webp"
+      "img": "assets/creatures/clown-isopod.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Candy Red Pill Millipede",
@@ -5829,7 +6612,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "4 – 6.8",
       "price": 204,
-      "img": "assets/creatures/candy-red-pill-millipede.webp"
+      "img": "assets/creatures/candy-red-pill-millipede.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Yeti Isopod",
@@ -5840,7 +6626,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter",
       "size": "0.18 – 0.3",
       "price": 53,
-      "img": "assets/creatures/yeti-isopod.webp"
+      "img": "assets/creatures/yeti-isopod.webp",
+      "location": "Bãi đá / Mỏ quặng",
+      "locCat": "shore",
+      "galaxy": "Islets"
     },
     {
       "name": "Giant Land Snail",
@@ -5851,7 +6640,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "11 – 17",
       "price": 16,
-      "img": "assets/creatures/giant-land-snail.webp"
+      "img": "assets/creatures/giant-land-snail.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Mantis",
@@ -5862,7 +6654,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "5.4 – 7.8",
       "price": 23,
-      "img": "assets/creatures/mantis.webp"
+      "img": "assets/creatures/mantis.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Spotless Ladybug",
@@ -5873,7 +6668,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2.7 – 3.6",
       "price": 49,
-      "img": "assets/creatures/spotless-ladybug.webp"
+      "img": "assets/creatures/spotless-ladybug.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "White Scarab Beetle",
@@ -5884,7 +6682,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Summer",
       "size": "2.7 – 3.6",
       "price": 26,
-      "img": "assets/creatures/white-scarab-beetle.webp"
+      "img": "assets/creatures/white-scarab-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Corrugated Leaf Beetle",
@@ -5895,7 +6696,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Winter, Spring",
       "size": "2.7 – 3.6",
       "price": 45,
-      "img": "assets/creatures/corrugated-leaf-beetle.webp"
+      "img": "assets/creatures/corrugated-leaf-beetle.webp",
+      "location": "Thân cây / Bụi cỏ / Mặt đất",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Black Chafer Beetle",
@@ -5906,7 +6710,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "2 – 3.4",
       "price": 23,
-      "img": "assets/creatures/black-chafer-beetle.webp"
+      "img": "assets/creatures/black-chafer-beetle.webp",
+      "location": "Gần ruộng nông sản",
+      "locCat": "tree_ground",
+      "galaxy": "Chung"
     },
     {
       "name": "Blizzard Leopard Gecko",
@@ -5917,7 +6724,10 @@ window.PETIT_PLANET_DATA = {
       "season": "Year-Round",
       "size": "15 – 25",
       "price": 234,
-      "img": "assets/creatures/blizzard-leopard-gecko.webp"
+      "img": "assets/creatures/blizzard-leopard-gecko.webp",
+      "location": "Đảo tuyết (Snowfield Islet)",
+      "locCat": "tree_ground",
+      "galaxy": "Season of Snowfall"
     }
   ]
 };
