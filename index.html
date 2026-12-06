@@ -81,11 +81,71 @@
     <section id="tab-creatures" class="tab-panel">
       <div class="section-intro">
         <h2>Cá &amp; Côn Trùng (Sắp xếp theo giá bán cao nhất)</h2>
-        <p>Tra cứu 270 loài cá, bọ và sinh vật bờ biển kèm khung giờ, thời tiết, mùa và giá bán tối đa.</p>
+        <p>Chọn điều kiện nơi bạn đang đứng trong game để lọc chính xác những loài cá, bọ có thể xuất hiện ngay trước mặt.</p>
+      </div>
+      <div class="smart-finder-card">
+        <div class="smart-finder-grid">
+          <div>
+            <label class="field-label" for="cf-galaxy">Thiên hà / Khu vực</label>
+            <select id="cf-galaxy" class="select-input">
+              <option value="all">Tất cả khu vực</option>
+              <option value="Hexia">Hexia</option>
+              <option value="Taffeh">Taffeh</option>
+              <option value="Tiểu đảo Starsea">Tiểu đảo Starsea / Islets</option>
+              <option value="Season of Snowfall">Đảo mùa tuyết (Snowfall)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="cf-time">Giờ trong game</label>
+            <select id="cf-time" class="select-input">
+              <option value="all">Mọi lúc</option>
+              <option value="Daytime">Ban ngày (Daytime)</option>
+              <option value="Nighttime">Ban đêm (Nighttime)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="cf-weather">Thời tiết</label>
+            <select id="cf-weather" class="select-input">
+              <option value="all">Mọi thời tiết</option>
+              <option value="Any Weather">Nắng / Bình thường</option>
+              <option value="Rainy">Trời mưa (Rainy)</option>
+              <option value="Snowy">Tuyết rơi (Snowy)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="cf-season">Mùa</label>
+            <select id="cf-season" class="select-input">
+              <option value="all">Tất cả mùa</option>
+              <option value="Spring">Xuân (Spring)</option>
+              <option value="Summer">Hạ (Summer)</option>
+              <option value="Winter">Đông (Winter)</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="cf-size">Cỡ bóng cá</label>
+            <select id="cf-size" class="select-input">
+              <option value="all">Mọi cỡ bóng</option>
+              <option value="S">Nhỏ (S: &lt;= 25cm)</option>
+              <option value="M">Vừa (M: 26 – 60cm)</option>
+              <option value="L">Lớn (L: 61 – 120cm)</option>
+              <option value="XL">Rất lớn (XL: &gt; 120cm)</option>
+            </select>
+          </div>
+        </div>
+        <div class="smart-finder-footer">
+          <label class="strict-toggle">
+            <input type="checkbox" id="cf-strict" />
+            <span>Chỉ hiện loài đặc biệt (bỏ qua loài xuất hiện mọi lúc / mọi nơi)</span>
+          </label>
+          <div class="smart-finder-actions">
+            <span id="cf-result-count" class="cf-count"></span>
+            <button type="button" id="cf-reset" class="btn-secondary">Đặt lại bộ lọc</button>
+          </div>
+        </div>
       </div>
       <div class="toolbar">
         <div class="search-box">
-          <input type="text" id="creature-search" placeholder="Tìm tên loài, vị trí, thiên hà, thời tiết hoặc mùa (VD: Hexia, River, Rainy, Night...)" />
+          <input type="text" id="creature-search" placeholder="Tìm nhanh theo tên loài hoặc loại (VD: Trout, Ray, Crab, Butterfly...)" />
         </div>
         <div class="species-chips" id="creature-filter-chips"></div>
         <div class="species-chips" id="creature-loc-chips"></div>

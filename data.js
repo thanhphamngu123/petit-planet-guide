@@ -2,7 +2,7 @@
 window.PETIT_PLANET_DATA = {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.5 (Đầy đủ Vị Trí Cá & Sinh Vật)",
+    "version": "1.6 (Smart Finder & Cỡ Bóng Cá)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -2959,7 +2959,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-threadfin-bream.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Blackspot Tuskfish",
@@ -2973,7 +2975,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blackspot-tuskfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Silver Pomfret",
@@ -2987,7 +2991,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/silver-pomfret.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Longtail Butterfly Ray",
@@ -3001,7 +3007,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/longtail-butterfly-ray.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Regal Tang",
@@ -3015,7 +3023,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/regal-tang.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Blue Blanquillo",
@@ -3029,7 +3039,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-blanquillo.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Moonfish",
@@ -3043,7 +3055,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/moonfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Emperor Angelfish",
@@ -3057,7 +3071,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/emperor-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Large Yellow Croaker",
@@ -3071,7 +3087,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/large-yellow-croaker.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Sardine",
@@ -3085,7 +3103,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sardine.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Pink Square Anthias",
@@ -3099,7 +3119,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/pink-square-anthias.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Ornate Angelfish",
@@ -3113,7 +3135,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/ornate-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Bluelined Angelfish",
@@ -3127,7 +3151,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bluelined-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Bay Salmon",
@@ -3141,7 +3167,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bay-salmon.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Small Yellow Croaker",
@@ -3155,7 +3183,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/small-yellow-croaker.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Blue Trim Parrotfish",
@@ -3169,7 +3199,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-trim-parrotfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Red-Breasted Wrasse",
@@ -3183,7 +3215,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-breasted-wrasse.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Royal Angelfish",
@@ -3197,7 +3231,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/royal-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Leopard Whipray",
@@ -3211,7 +3247,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/leopard-whipray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Blue Tang",
@@ -3225,7 +3263,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-tang.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Anchovy",
@@ -3239,7 +3279,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/anchovy.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red Hind",
@@ -3253,7 +3295,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-hind.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Four-Line Wrasse",
@@ -3267,7 +3311,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/four-line-wrasse.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Yellowfin Tuna",
@@ -3281,7 +3327,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yellowfin-tuna.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Rainbow Parrotfish",
@@ -3295,7 +3343,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rainbow-parrotfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Whiptail Stingray",
@@ -3309,7 +3359,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/whiptail-stingray.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Yellow Boxfish",
@@ -3323,7 +3375,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yellow-boxfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Milkfish",
@@ -3337,7 +3391,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/milkfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Clownfish",
@@ -3351,7 +3407,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/clownfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Barred Spinefoot",
@@ -3365,7 +3423,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/barred-spinefoot.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Giant Bluefin Tuna",
@@ -3379,7 +3439,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-bluefin-tuna.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Fairy Basslet",
@@ -3393,7 +3455,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/fairy-basslet.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Turbot",
@@ -3407,7 +3471,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/turbot.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Gray Angelfish",
@@ -3421,7 +3487,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/gray-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Largetooth Flounder",
@@ -3435,7 +3503,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/largetooth-flounder.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Unicorn Sole",
@@ -3449,7 +3519,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/unicorn-sole.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Orangeback Fairy-Wrasse",
@@ -3463,7 +3535,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/orangeback-fairy-wrasse.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Cod",
@@ -3477,7 +3551,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/cod.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Seagrass Wrasse",
@@ -3491,7 +3567,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/seagrass-wrasse.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Yellowfin Seabream",
@@ -3505,7 +3583,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yellowfin-seabream.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Ocean Sunfish",
@@ -3519,7 +3599,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/ocean-sunfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Tiger Puffer",
@@ -3533,7 +3615,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/tiger-puffer.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Snowflake Moray",
@@ -3547,7 +3631,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/snowflake-moray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Pinktail Triggerfish",
@@ -3561,7 +3647,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/pinktail-triggerfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Brown-Marbled Grouper",
@@ -3575,7 +3663,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/brown-marbled-grouper.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Yellowback Demoiselle",
@@ -3589,7 +3679,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yellowback-demoiselle.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Round Ribbontail Ray",
@@ -3603,7 +3695,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/round-ribbontail-ray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Peacock Flounder",
@@ -3617,7 +3711,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/peacock-flounder.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Bluefin Tuna",
@@ -3631,7 +3727,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bluefin-tuna.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Sheepshead Wrasse",
@@ -3645,7 +3743,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sheepshead-wrasse.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Peppermint Angelfish",
@@ -3659,7 +3759,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/peppermint-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Bluecheek Butterflyfish",
@@ -3673,7 +3775,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bluecheek-butterflyfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Black-Saddled Coral Grouper",
@@ -3687,7 +3791,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/black-saddled-coral-grouper.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Smallscale Toothfish",
@@ -3701,7 +3807,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/smallscale-toothfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Red Stingray",
@@ -3715,7 +3823,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-stingray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Leopard Coral Grouper",
@@ -3729,7 +3839,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/leopard-coral-grouper.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "King Salmon",
@@ -3743,7 +3855,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/king-salmon.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Orangeside Triggerfish",
@@ -3757,7 +3871,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/orangeside-triggerfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Half-And-Half Chromis",
@@ -3771,7 +3887,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/half-and-half-chromis.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Leopard Flounder",
@@ -3785,7 +3903,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/leopard-flounder.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Peacock Sole",
@@ -3799,7 +3919,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/peacock-sole.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Bluespotted Ribbontail Ray",
@@ -3813,7 +3935,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bluespotted-ribbontail-ray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Whitetail Dascyllus",
@@ -3827,7 +3951,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/whitetail-dascyllus.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Golden Pinecone Fish",
@@ -3841,7 +3967,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-pinecone-fish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Spiny Hatchetfish",
@@ -3855,7 +3983,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/spiny-hatchetfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Canary Wrasse",
@@ -3869,7 +3999,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/canary-wrasse.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Leatherjacket Fish",
@@ -3883,7 +4015,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/leatherjacket-fish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Grass Carp",
@@ -3897,7 +4031,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/grass-carp.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Mosquitofish",
@@ -3911,7 +4047,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/mosquitofish.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Bluegill",
@@ -3925,7 +4063,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bluegill.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Black Carp",
@@ -3939,7 +4079,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/black-carp.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Shadow Bass",
@@ -3953,7 +4095,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/shadow-bass.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Sockeye Salmon",
@@ -3967,7 +4111,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sockeye-salmon.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Black Tilapia",
@@ -3981,7 +4127,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/black-tilapia.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red Tilapia",
@@ -3995,7 +4143,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-tilapia.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Phoenix Barb",
@@ -4009,7 +4159,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/phoenix-barb.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Piranha",
@@ -4023,7 +4175,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/piranha.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Orange-Blotched Pacu",
@@ -4037,7 +4191,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/orange-blotched-pacu.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Hooksnout Carp",
@@ -4051,7 +4207,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/hooksnout-carp.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Light's Bitterling",
@@ -4065,7 +4223,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/lights-bitterling.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "River Tonguesole",
@@ -4079,7 +4239,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/river-tonguesole.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Dwarf Snakehead",
@@ -4093,7 +4255,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/dwarf-snakehead.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Red-Striped Perch",
@@ -4107,7 +4271,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-striped-perch.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Spined Loach",
@@ -4121,7 +4287,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/spined-loach.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Electric Yellow Cichlid",
@@ -4135,7 +4303,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/electric-yellow-cichlid.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Hummingbird Tetra",
@@ -4149,7 +4319,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/hummingbird-tetra.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Royal Tetra",
@@ -4163,7 +4335,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/royal-tetra.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Arapaima",
@@ -4177,7 +4351,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/arapaima.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Goldfish",
@@ -4191,7 +4367,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/goldfish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Pond Smelt",
@@ -4205,7 +4383,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/pond-smelt.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Chum Salmon",
@@ -4219,7 +4399,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/chum-salmon.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Noodlefish",
@@ -4233,7 +4415,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/noodlefish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red Garra",
@@ -4247,7 +4431,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-garra.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Silver Arowana",
@@ -4261,7 +4447,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/silver-arowana.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Giant Freshwater Stingray",
@@ -4275,7 +4463,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-freshwater-stingray.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Zebrafish",
@@ -4289,7 +4479,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/zebrafish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Whitespotted Pike",
@@ -4303,7 +4495,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/whitespotted-pike.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Blackspotted Pike",
@@ -4317,7 +4511,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blackspotted-pike.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Silver Pacu",
@@ -4331,7 +4527,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/silver-pacu.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Gold Leopard Dojo Loach",
@@ -4345,7 +4543,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/gold-leopard-dojo-loach.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Spaghetti Eel",
@@ -4359,7 +4559,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/spaghetti-eel.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Sweetfish",
@@ -4373,7 +4575,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sweetfish.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Mint Tetra",
@@ -4387,7 +4591,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/mint-tetra.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Burton's Mouthbrooder",
@@ -4401,7 +4607,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/burtons-mouthbrooder.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Lyretail Killifish",
@@ -4415,7 +4623,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/lyretail-killifish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Redfin Pickerel",
@@ -4429,7 +4639,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/redfin-pickerel.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Shiro Utsuri Koi",
@@ -4443,7 +4655,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/shiro-utsuri-koi.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Argus Snakehead",
@@ -4457,7 +4671,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/argus-snakehead.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Target Puffer",
@@ -4471,7 +4687,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/target-puffer.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Golden Puffer",
@@ -4485,7 +4703,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-puffer.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Neon Tetra",
@@ -4499,7 +4719,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/neon-tetra.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Rainbow Trout",
@@ -4513,7 +4735,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rainbow-trout.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Golden Rainbow Trout",
@@ -4527,7 +4751,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-rainbow-trout.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Speckled Peacock Bass",
@@ -4541,7 +4767,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/speckled-peacock-bass.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Blue Neon Cichlid",
@@ -4555,7 +4783,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-neon-cichlid.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red-Spotted Loach",
@@ -4569,7 +4799,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-spotted-loach.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Yellow Dappled Koi",
@@ -4583,7 +4815,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yellow-dappled-koi.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Alligator Gar",
@@ -4597,7 +4831,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/alligator-gar.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Obscure Pufferfish",
@@ -4611,7 +4847,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/obscure-pufferfish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Rainbow Shiner",
@@ -4625,7 +4863,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rainbow-shiner.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Sharpbelly",
@@ -4639,7 +4879,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sharpbelly.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Taimen",
@@ -4653,7 +4895,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/taimen.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Obscure Snakehead",
@@ -4667,7 +4911,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/obscure-snakehead.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Calico Koi",
@@ -4681,7 +4927,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/calico-koi.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Red-Line Torpedo Barb",
@@ -4695,7 +4943,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-line-torpedo-barb.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Rice Fish",
@@ -4709,7 +4959,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rice-fish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "White Cloud Minnow",
@@ -4723,7 +4975,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/white-cloud-minnow.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Golden Wonder Killifish",
@@ -4737,7 +4991,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-wonder-killifish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Giant Snakehead",
@@ -4751,7 +5007,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-snakehead.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Oscar",
@@ -4765,7 +5023,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/oscar.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Blackfin Pearlfish",
@@ -4779,7 +5039,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blackfin-pearlfish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Ropefish",
@@ -4793,7 +5055,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/ropefish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Kaluga",
@@ -4807,7 +5071,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/kaluga.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Fire Eel",
@@ -4821,7 +5087,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/fire-eel.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Rose Danio",
@@ -4835,7 +5103,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rose-danio.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Redmoon Snakehead",
@@ -4849,7 +5119,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/redmoon-snakehead.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Eel Loach",
@@ -4863,7 +5135,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/eel-loach.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Cherry Salmon",
@@ -4877,7 +5151,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/cherry-salmon.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "River Trout",
@@ -4891,7 +5167,9 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/river-trout.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     }
   ],
   "bugs": [

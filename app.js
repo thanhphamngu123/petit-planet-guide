@@ -572,6 +572,39 @@
   let creatureFilter = 'all';
   let creatureLocFilter = 'all';
 
+  function matchesGalaxy(c, selGalaxy, strict) {
+    if (selGalaxy === 'all') return true;
+    const g = (c.galaxy || '').toLowerCase();
+    const isCommon = g.includes('chung') || g === 'biển' || g === 'bờ biển' || g === 'nước ngọt' || g === 'hang động' || g === 'núi';
+    if (selGalaxy === 'Tiểu đảo Starsea') {
+      return g.includes('starsea') || g.includes('islet') || (!strict && isCommon);
+    }
+    if (selGalaxy === 'Season of Snowfall') {
+      return g.includes('snowfall') || (!strict && isCommon);
+    }
+    if (g.includes(selGalaxy.toLowerCase())) return true;
+    return !strict && isCommon;
+  }
+
+  function matchesTime(c, selTime, strict) {
+    if (selTime === 'all') return true;
+    if (c.time === selTime) return true;
+    return !strict && c.time === 'Any time';
+  }
+
+  function matchesWeather(c, selWeather, strict) {
+    if (selWeather === 'all') return true;
+    if (selWeather === 'Any Weather') return c.weather === 'Any Weather';
+    if (c.weather === selWeather) return true;
+    return !strict && c.weather === 'Any Weather';
+  }
+
+  function matchesSeason(c, selSeason, strict) {
+    if (selSeason === 'all') return true;
+    if (c.season.includes(selSeason)) return true;
+    return !strict && c.season === 'Year-Round';
+  }
+
   function renderCreatures() {
     const chipsEl = document.getElementById('creature-filter-chips');
     const locChipsEl = document.getElementById('creature-loc-chips');
@@ -583,8 +616,6 @@
       { id: 'all', label: `Tất cả (${all.length})` },
       { id: 'fish', label: `Cá (${(APP_DATA.fish || []).length})` },
       { id: 'bug', label: `Côn Trùng & Bờ Biển (${(APP_DATA.bugs || []).length})` },
-      { id: 'rain', label: 'Trời Mưa (Rainy)' },
-      { id: 'night', label: 'Ban Đêm (Night)' },
       { id: 'high', label: 'Giá Cao (>= 150 Dough)' }
     ];
 
@@ -623,15 +654,25 @@
       });
     }
 
+    const selGalaxy = document.getElementById('cf-galaxy')?.value || 'all';
+    const selTime = document.getElementById('cf-time')?.value || 'all';
+    const selWeather = document.getElementById('cf-weather')?.value || 'all';
+    const selSeason = document.getElementById('cf-season')?.value || 'all';
+    const selSize = document.getElementById('cf-size')?.value || 'all';
+    const strict = document.getElementById('cf-strict')?.checked || false;
+
     const q = (document.getElementById('creature-search')?.value || '').trim().toLowerCase();
     const filtered = all
       .filter((c) => {
         if (creatureFilter === 'fish' && c.group !== 'fish') return false;
         if (creatureFilter === 'bug' && c.group !== 'bug') return false;
-        if (creatureFilter === 'rain' && !c.weather.toLowerCase().includes('rain')) return false;
-        if (creatureFilter === 'night' && !c.time.toLowerCase().includes('night')) return false;
         if (creatureFilter === 'high' && (c.price || 0) < 150) return false;
         if (creatureLocFilter !== 'all' && c.locCat !== creatureLocFilter) return false;
+        if (!matchesGalaxy(c, selGalaxy, strict)) return false;
+        if (!matchesTime(c, selTime, strict)) return false;
+        if (!matchesWeather(c, selWeather, strict)) return false;
+        if (!matchesSeason(c, selSeason, strict)) return false;
+        if (selSize !== 'all' && c.sizeTier !== selSize) return false;
         if (!q) return true;
         return (
           c.name.toLowerCase().includes(q) ||
@@ -645,8 +686,11 @@
       })
       .sort((a, b) => (b.price || 0) - (a.price || 0));
 
+    const countEl = document.getElementById('cf-result-count');
+    if (countEl) countEl.textContent = `Tìm thấy ${filtered.length} loài`;
+
     if (!filtered.length) {
-      gridEl.innerHTML = `<div class="species-card"><p style="color:var(--text-muted);">Không tìm thấy sinh vật phù hợp.</p></div>`;
+      gridEl.innerHTML = `<div class="species-card"><p style="color:var(--text-muted);">Không tìm thấy sinh vật phù hợp với điều kiện đã chọn.</p></div>`;
       return;
     }
 
@@ -663,6 +707,7 @@
           </div>
           <div class="entry-tags">
             <span class="entry-tag highlight">Giá max: ${c.price} Dough</span>
+            ${c.sizeLabel ? `<span class="entry-tag rare">${c.sizeLabel}</span>` : ''}
             ${c.location ? `<span class="entry-tag effect">${c.location}</span>` : ''}
             ${c.galaxy && c.galaxy !== 'Chung' ? `<span class="entry-tag">${c.galaxy}</span>` : ''}
             ${c.weather !== 'Any Weather' ? `<span class="entry-tag rare">${c.weather}</span>` : ''}
@@ -706,6 +751,22 @@
     document.getElementById('flower-search').addEventListener('input', renderFlowerList);
     document.getElementById('recipe-search')?.addEventListener('input', renderRecipes);
     document.getElementById('creature-search')?.addEventListener('input', renderCreatures);
+    ['cf-galaxy', 'cf-time', 'cf-weather', 'cf-season', 'cf-size', 'cf-strict'].forEach((id) => {
+      document.getElementById(id)?.addEventListener('change', renderCreatures);
+    });
+    document.getElementById('cf-reset')?.addEventListener('click', () => {
+      ['cf-galaxy', 'cf-time', 'cf-weather', 'cf-season', 'cf-size'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.value = 'all';
+      });
+      const strictEl = document.getElementById('cf-strict');
+      if (strictEl) strictEl.checked = false;
+      const searchEl = document.getElementById('creature-search');
+      if (searchEl) searchEl.value = '';
+      creatureFilter = 'all';
+      creatureLocFilter = 'all';
+      renderCreatures();
+    });
   }
 
   boot();

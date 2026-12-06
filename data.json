@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.5 (Đầy đủ Vị Trí Cá & Sinh Vật)",
+    "version": "1.6 (Smart Finder & Cỡ Bóng Cá)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -2958,7 +2958,9 @@
       "img": "assets/creatures/golden-threadfin-bream.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Blackspot Tuskfish",
@@ -2972,7 +2974,9 @@
       "img": "assets/creatures/blackspot-tuskfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Silver Pomfret",
@@ -2986,7 +2990,9 @@
       "img": "assets/creatures/silver-pomfret.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Longtail Butterfly Ray",
@@ -3000,7 +3006,9 @@
       "img": "assets/creatures/longtail-butterfly-ray.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Regal Tang",
@@ -3014,7 +3022,9 @@
       "img": "assets/creatures/regal-tang.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Blue Blanquillo",
@@ -3028,7 +3038,9 @@
       "img": "assets/creatures/blue-blanquillo.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Moonfish",
@@ -3042,7 +3054,9 @@
       "img": "assets/creatures/moonfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Emperor Angelfish",
@@ -3056,7 +3070,9 @@
       "img": "assets/creatures/emperor-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Large Yellow Croaker",
@@ -3070,7 +3086,9 @@
       "img": "assets/creatures/large-yellow-croaker.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Sardine",
@@ -3084,7 +3102,9 @@
       "img": "assets/creatures/sardine.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Pink Square Anthias",
@@ -3098,7 +3118,9 @@
       "img": "assets/creatures/pink-square-anthias.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Ornate Angelfish",
@@ -3112,7 +3134,9 @@
       "img": "assets/creatures/ornate-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Bluelined Angelfish",
@@ -3126,7 +3150,9 @@
       "img": "assets/creatures/bluelined-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Bay Salmon",
@@ -3140,7 +3166,9 @@
       "img": "assets/creatures/bay-salmon.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Small Yellow Croaker",
@@ -3154,7 +3182,9 @@
       "img": "assets/creatures/small-yellow-croaker.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Blue Trim Parrotfish",
@@ -3168,7 +3198,9 @@
       "img": "assets/creatures/blue-trim-parrotfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Red-Breasted Wrasse",
@@ -3182,7 +3214,9 @@
       "img": "assets/creatures/red-breasted-wrasse.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Royal Angelfish",
@@ -3196,7 +3230,9 @@
       "img": "assets/creatures/royal-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Leopard Whipray",
@@ -3210,7 +3246,9 @@
       "img": "assets/creatures/leopard-whipray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Blue Tang",
@@ -3224,7 +3262,9 @@
       "img": "assets/creatures/blue-tang.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Anchovy",
@@ -3238,7 +3278,9 @@
       "img": "assets/creatures/anchovy.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red Hind",
@@ -3252,7 +3294,9 @@
       "img": "assets/creatures/red-hind.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Four-Line Wrasse",
@@ -3266,7 +3310,9 @@
       "img": "assets/creatures/four-line-wrasse.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Yellowfin Tuna",
@@ -3280,7 +3326,9 @@
       "img": "assets/creatures/yellowfin-tuna.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Rainbow Parrotfish",
@@ -3294,7 +3342,9 @@
       "img": "assets/creatures/rainbow-parrotfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Whiptail Stingray",
@@ -3308,7 +3358,9 @@
       "img": "assets/creatures/whiptail-stingray.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Yellow Boxfish",
@@ -3322,7 +3374,9 @@
       "img": "assets/creatures/yellow-boxfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Milkfish",
@@ -3336,7 +3390,9 @@
       "img": "assets/creatures/milkfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Clownfish",
@@ -3350,7 +3406,9 @@
       "img": "assets/creatures/clownfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Barred Spinefoot",
@@ -3364,7 +3422,9 @@
       "img": "assets/creatures/barred-spinefoot.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Giant Bluefin Tuna",
@@ -3378,7 +3438,9 @@
       "img": "assets/creatures/giant-bluefin-tuna.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Fairy Basslet",
@@ -3392,7 +3454,9 @@
       "img": "assets/creatures/fairy-basslet.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Turbot",
@@ -3406,7 +3470,9 @@
       "img": "assets/creatures/turbot.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Gray Angelfish",
@@ -3420,7 +3486,9 @@
       "img": "assets/creatures/gray-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Largetooth Flounder",
@@ -3434,7 +3502,9 @@
       "img": "assets/creatures/largetooth-flounder.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Unicorn Sole",
@@ -3448,7 +3518,9 @@
       "img": "assets/creatures/unicorn-sole.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Orangeback Fairy-Wrasse",
@@ -3462,7 +3534,9 @@
       "img": "assets/creatures/orangeback-fairy-wrasse.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Cod",
@@ -3476,7 +3550,9 @@
       "img": "assets/creatures/cod.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Seagrass Wrasse",
@@ -3490,7 +3566,9 @@
       "img": "assets/creatures/seagrass-wrasse.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Yellowfin Seabream",
@@ -3504,7 +3582,9 @@
       "img": "assets/creatures/yellowfin-seabream.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Ocean Sunfish",
@@ -3518,7 +3598,9 @@
       "img": "assets/creatures/ocean-sunfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Tiger Puffer",
@@ -3532,7 +3614,9 @@
       "img": "assets/creatures/tiger-puffer.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Snowflake Moray",
@@ -3546,7 +3630,9 @@
       "img": "assets/creatures/snowflake-moray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Pinktail Triggerfish",
@@ -3560,7 +3646,9 @@
       "img": "assets/creatures/pinktail-triggerfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Brown-Marbled Grouper",
@@ -3574,7 +3662,9 @@
       "img": "assets/creatures/brown-marbled-grouper.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Yellowback Demoiselle",
@@ -3588,7 +3678,9 @@
       "img": "assets/creatures/yellowback-demoiselle.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Round Ribbontail Ray",
@@ -3602,7 +3694,9 @@
       "img": "assets/creatures/round-ribbontail-ray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Peacock Flounder",
@@ -3616,7 +3710,9 @@
       "img": "assets/creatures/peacock-flounder.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Bluefin Tuna",
@@ -3630,7 +3726,9 @@
       "img": "assets/creatures/bluefin-tuna.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Sheepshead Wrasse",
@@ -3644,7 +3742,9 @@
       "img": "assets/creatures/sheepshead-wrasse.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Peppermint Angelfish",
@@ -3658,7 +3758,9 @@
       "img": "assets/creatures/peppermint-angelfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Bluecheek Butterflyfish",
@@ -3672,7 +3774,9 @@
       "img": "assets/creatures/bluecheek-butterflyfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Black-Saddled Coral Grouper",
@@ -3686,7 +3790,9 @@
       "img": "assets/creatures/black-saddled-coral-grouper.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Smallscale Toothfish",
@@ -3700,7 +3806,9 @@
       "img": "assets/creatures/smallscale-toothfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Red Stingray",
@@ -3714,7 +3822,9 @@
       "img": "assets/creatures/red-stingray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Leopard Coral Grouper",
@@ -3728,7 +3838,9 @@
       "img": "assets/creatures/leopard-coral-grouper.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "King Salmon",
@@ -3742,7 +3854,9 @@
       "img": "assets/creatures/king-salmon.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Orangeside Triggerfish",
@@ -3756,7 +3870,9 @@
       "img": "assets/creatures/orangeside-triggerfish.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Half-And-Half Chromis",
@@ -3770,7 +3886,9 @@
       "img": "assets/creatures/half-and-half-chromis.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Leopard Flounder",
@@ -3784,7 +3902,9 @@
       "img": "assets/creatures/leopard-flounder.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Peacock Sole",
@@ -3798,7 +3918,9 @@
       "img": "assets/creatures/peacock-sole.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Bluespotted Ribbontail Ray",
@@ -3812,7 +3934,9 @@
       "img": "assets/creatures/bluespotted-ribbontail-ray.webp",
       "location": "Biển (Saltwater)",
       "locCat": "sea",
-      "galaxy": "Biển"
+      "galaxy": "Biển",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Whitetail Dascyllus",
@@ -3826,7 +3950,9 @@
       "img": "assets/creatures/whitetail-dascyllus.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Golden Pinecone Fish",
@@ -3840,7 +3966,9 @@
       "img": "assets/creatures/golden-pinecone-fish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Spiny Hatchetfish",
@@ -3854,7 +3982,9 @@
       "img": "assets/creatures/spiny-hatchetfish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Canary Wrasse",
@@ -3868,7 +3998,9 @@
       "img": "assets/creatures/canary-wrasse.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Leatherjacket Fish",
@@ -3882,7 +4014,9 @@
       "img": "assets/creatures/leatherjacket-fish.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Grass Carp",
@@ -3896,7 +4030,9 @@
       "img": "assets/creatures/grass-carp.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Mosquitofish",
@@ -3910,7 +4046,9 @@
       "img": "assets/creatures/mosquitofish.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Bluegill",
@@ -3924,7 +4062,9 @@
       "img": "assets/creatures/bluegill.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Black Carp",
@@ -3938,7 +4078,9 @@
       "img": "assets/creatures/black-carp.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Shadow Bass",
@@ -3952,7 +4094,9 @@
       "img": "assets/creatures/shadow-bass.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Sockeye Salmon",
@@ -3966,7 +4110,9 @@
       "img": "assets/creatures/sockeye-salmon.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Black Tilapia",
@@ -3980,7 +4126,9 @@
       "img": "assets/creatures/black-tilapia.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red Tilapia",
@@ -3994,7 +4142,9 @@
       "img": "assets/creatures/red-tilapia.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Phoenix Barb",
@@ -4008,7 +4158,9 @@
       "img": "assets/creatures/phoenix-barb.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Piranha",
@@ -4022,7 +4174,9 @@
       "img": "assets/creatures/piranha.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Orange-Blotched Pacu",
@@ -4036,7 +4190,9 @@
       "img": "assets/creatures/orange-blotched-pacu.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Hooksnout Carp",
@@ -4050,7 +4206,9 @@
       "img": "assets/creatures/hooksnout-carp.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Light's Bitterling",
@@ -4064,7 +4222,9 @@
       "img": "assets/creatures/lights-bitterling.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "River Tonguesole",
@@ -4078,7 +4238,9 @@
       "img": "assets/creatures/river-tonguesole.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Dwarf Snakehead",
@@ -4092,7 +4254,9 @@
       "img": "assets/creatures/dwarf-snakehead.webp",
       "location": "Biển (Coastal)",
       "locCat": "sea",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Red-Striped Perch",
@@ -4106,7 +4270,9 @@
       "img": "assets/creatures/red-striped-perch.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Spined Loach",
@@ -4120,7 +4286,9 @@
       "img": "assets/creatures/spined-loach.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Electric Yellow Cichlid",
@@ -4134,7 +4302,9 @@
       "img": "assets/creatures/electric-yellow-cichlid.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Hummingbird Tetra",
@@ -4148,7 +4318,9 @@
       "img": "assets/creatures/hummingbird-tetra.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Royal Tetra",
@@ -4162,7 +4334,9 @@
       "img": "assets/creatures/royal-tetra.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Arapaima",
@@ -4176,7 +4350,9 @@
       "img": "assets/creatures/arapaima.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Goldfish",
@@ -4190,7 +4366,9 @@
       "img": "assets/creatures/goldfish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Pond Smelt",
@@ -4204,7 +4382,9 @@
       "img": "assets/creatures/pond-smelt.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Chum Salmon",
@@ -4218,7 +4398,9 @@
       "img": "assets/creatures/chum-salmon.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Noodlefish",
@@ -4232,7 +4414,9 @@
       "img": "assets/creatures/noodlefish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red Garra",
@@ -4246,7 +4430,9 @@
       "img": "assets/creatures/red-garra.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Silver Arowana",
@@ -4260,7 +4446,9 @@
       "img": "assets/creatures/silver-arowana.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Giant Freshwater Stingray",
@@ -4274,7 +4462,9 @@
       "img": "assets/creatures/giant-freshwater-stingray.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Zebrafish",
@@ -4288,7 +4478,9 @@
       "img": "assets/creatures/zebrafish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Whitespotted Pike",
@@ -4302,7 +4494,9 @@
       "img": "assets/creatures/whitespotted-pike.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Blackspotted Pike",
@@ -4316,7 +4510,9 @@
       "img": "assets/creatures/blackspotted-pike.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Silver Pacu",
@@ -4330,7 +4526,9 @@
       "img": "assets/creatures/silver-pacu.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Gold Leopard Dojo Loach",
@@ -4344,7 +4542,9 @@
       "img": "assets/creatures/gold-leopard-dojo-loach.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Spaghetti Eel",
@@ -4358,7 +4558,9 @@
       "img": "assets/creatures/spaghetti-eel.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Sweetfish",
@@ -4372,7 +4574,9 @@
       "img": "assets/creatures/sweetfish.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Mint Tetra",
@@ -4386,7 +4590,9 @@
       "img": "assets/creatures/mint-tetra.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Burton's Mouthbrooder",
@@ -4400,7 +4606,9 @@
       "img": "assets/creatures/burtons-mouthbrooder.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Lyretail Killifish",
@@ -4414,7 +4622,9 @@
       "img": "assets/creatures/lyretail-killifish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Redfin Pickerel",
@@ -4428,7 +4638,9 @@
       "img": "assets/creatures/redfin-pickerel.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Shiro Utsuri Koi",
@@ -4442,7 +4654,9 @@
       "img": "assets/creatures/shiro-utsuri-koi.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Argus Snakehead",
@@ -4456,7 +4670,9 @@
       "img": "assets/creatures/argus-snakehead.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Target Puffer",
@@ -4470,7 +4686,9 @@
       "img": "assets/creatures/target-puffer.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Golden Puffer",
@@ -4484,7 +4702,9 @@
       "img": "assets/creatures/golden-puffer.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Neon Tetra",
@@ -4498,7 +4718,9 @@
       "img": "assets/creatures/neon-tetra.webp",
       "location": "Sông (River)",
       "locCat": "river",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Rainbow Trout",
@@ -4512,7 +4734,9 @@
       "img": "assets/creatures/rainbow-trout.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Golden Rainbow Trout",
@@ -4526,7 +4750,9 @@
       "img": "assets/creatures/golden-rainbow-trout.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Speckled Peacock Bass",
@@ -4540,7 +4766,9 @@
       "img": "assets/creatures/speckled-peacock-bass.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Blue Neon Cichlid",
@@ -4554,7 +4782,9 @@
       "img": "assets/creatures/blue-neon-cichlid.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Red-Spotted Loach",
@@ -4568,7 +4798,9 @@
       "img": "assets/creatures/red-spotted-loach.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Yellow Dappled Koi",
@@ -4582,7 +4814,9 @@
       "img": "assets/creatures/yellow-dappled-koi.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Alligator Gar",
@@ -4596,7 +4830,9 @@
       "img": "assets/creatures/alligator-gar.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Obscure Pufferfish",
@@ -4610,7 +4846,9 @@
       "img": "assets/creatures/obscure-pufferfish.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Rainbow Shiner",
@@ -4624,7 +4862,9 @@
       "img": "assets/creatures/rainbow-shiner.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Sharpbelly",
@@ -4638,7 +4878,9 @@
       "img": "assets/creatures/sharpbelly.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Taimen",
@@ -4652,7 +4894,9 @@
       "img": "assets/creatures/taimen.webp",
       "location": "Hồ trên núi (Mountain Lake)",
       "locCat": "mountain_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Obscure Snakehead",
@@ -4666,7 +4910,9 @@
       "img": "assets/creatures/obscure-snakehead.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Calico Koi",
@@ -4680,7 +4926,9 @@
       "img": "assets/creatures/calico-koi.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Red-Line Torpedo Barb",
@@ -4694,7 +4942,9 @@
       "img": "assets/creatures/red-line-torpedo-barb.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Rice Fish",
@@ -4708,7 +4958,9 @@
       "img": "assets/creatures/rice-fish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "White Cloud Minnow",
@@ -4722,7 +4974,9 @@
       "img": "assets/creatures/white-cloud-minnow.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Golden Wonder Killifish",
@@ -4736,7 +4990,9 @@
       "img": "assets/creatures/golden-wonder-killifish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Giant Snakehead",
@@ -4750,7 +5006,9 @@
       "img": "assets/creatures/giant-snakehead.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Oscar",
@@ -4764,7 +5022,9 @@
       "img": "assets/creatures/oscar.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Taffeh"
+      "galaxy": "Taffeh",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Blackfin Pearlfish",
@@ -4778,7 +5038,9 @@
       "img": "assets/creatures/blackfin-pearlfish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Ropefish",
@@ -4792,7 +5054,9 @@
       "img": "assets/creatures/ropefish.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Tiểu đảo Starsea"
+      "galaxy": "Tiểu đảo Starsea",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Kaluga",
@@ -4806,7 +5070,9 @@
       "img": "assets/creatures/kaluga.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "XL",
+      "sizeLabel": "Bóng Rất Lớn (XL)"
     },
     {
       "name": "Fire Eel",
@@ -4820,7 +5086,9 @@
       "img": "assets/creatures/fire-eel.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Chung (Mọi đảo)"
+      "galaxy": "Chung (Mọi đảo)",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "Rose Danio",
@@ -4834,7 +5102,9 @@
       "img": "assets/creatures/rose-danio.webp",
       "location": "Hồ thấp (Lowland Lake)",
       "locCat": "lowland_lake",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Redmoon Snakehead",
@@ -4848,7 +5118,9 @@
       "img": "assets/creatures/redmoon-snakehead.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "M",
+      "sizeLabel": "Bóng Vừa (M)"
     },
     {
       "name": "Eel Loach",
@@ -4862,7 +5134,9 @@
       "img": "assets/creatures/eel-loach.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "S",
+      "sizeLabel": "Bóng Nhỏ (S)"
     },
     {
       "name": "Cherry Salmon",
@@ -4876,7 +5150,9 @@
       "img": "assets/creatures/cherry-salmon.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     },
     {
       "name": "River Trout",
@@ -4890,7 +5166,9 @@
       "img": "assets/creatures/river-trout.webp",
       "location": "Nước ngọt (Sông / Hồ)",
       "locCat": "river",
-      "galaxy": "Nước ngọt"
+      "galaxy": "Nước ngọt",
+      "sizeTier": "L",
+      "sizeLabel": "Bóng Lớn (L)"
     }
   ],
   "bugs": [
