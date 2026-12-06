@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.3 (Hoa, Nông Sản, Nấu Ăn, Cá & Côn Trùng)",
+    "version": "1.4 (Đã đối chiếu chéo Wiki & Dex)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -147,7 +147,8 @@
               "red",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "cream",
@@ -156,7 +157,8 @@
               "green",
               "green"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "pastel_pink",
@@ -165,7 +167,8 @@
               "tangerine",
               "cream"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -235,7 +238,8 @@
               "white",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "mauve",
@@ -244,7 +248,8 @@
               "teal",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -253,7 +258,8 @@
               "mauve",
               "mauve"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -323,7 +329,8 @@
               "white",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "russet",
@@ -332,7 +339,8 @@
               "red",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "sunset",
@@ -341,7 +349,8 @@
               "russet",
               "russet"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -411,7 +420,8 @@
               "pink",
               "blue"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "cream",
@@ -420,7 +430,8 @@
               "teal",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -429,7 +440,8 @@
               "mauve",
               "mauve"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -499,7 +511,8 @@
               "white",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "lime",
@@ -508,7 +521,8 @@
               "teal",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "violet",
@@ -517,7 +531,8 @@
               "champagne",
               "lime"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -587,7 +602,8 @@
               "orange",
               "orange"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -596,7 +612,8 @@
               "white",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "lime",
@@ -605,7 +622,8 @@
               "canary",
               "canary"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -674,7 +692,7 @@
           "tier": "Stellar",
           "price": 30,
           "img": "assets/crops/champagne-canna.webp",
-          "note": "Wiki đang đánh dấu 'Pending in-game' (chưa xác nhận chính thức cặp lai tại bản 1.0)."
+          "note": "Wiki ghi Pending; PetitPlanetDex ghi Jade Gold + Blush."
         }
       },
       "recipes": [
@@ -685,7 +703,8 @@
               "orange",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "saffron",
@@ -694,7 +713,8 @@
               "yellow",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "jade_gold",
@@ -703,7 +723,19 @@
               "saffron",
               "saffron"
             ]
-          ]
+          ],
+          "status": "verified"
+        },
+        {
+          "result": "champagne",
+          "parents": [
+            [
+              "jade_gold",
+              "blush"
+            ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi Pending; PetitPlanetDex ghi Jade Gold + Blush (chưa xác nhận 100%)."
         }
       ]
     },
@@ -782,7 +814,8 @@
               "yellow",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "rose_pink",
@@ -790,8 +823,14 @@
             [
               "white",
               "white"
+            ],
+            [
+              "yellow",
+              "coral"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi White + White; Dex ghi Yellow + Coral (2 nguồn đảo Coral & Rose Pink)."
         },
         {
           "result": "coral",
@@ -799,8 +838,14 @@
             [
               "yellow",
               "rose_pink"
+            ],
+            [
+              "white",
+              "white"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi Yellow + Rose Pink; Dex ghi White + White (2 nguồn đảo Coral & Rose Pink)."
         },
         {
           "result": "starlace",
@@ -808,8 +853,14 @@
             [
               "sky_blue",
               "coral"
+            ],
+            [
+              "sky_blue",
+              "rose_pink"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi Sky Blue + Coral; Dex ghi Sky Blue + Rose Pink."
         }
       ]
     },
@@ -897,7 +948,8 @@
               "violet",
               "pink"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "primrose",
@@ -906,7 +958,8 @@
               "pink",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "twilight",
@@ -915,7 +968,8 @@
               "violet",
               "fuchsia"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -924,7 +978,8 @@
               "twilight",
               "twilight"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "nightstar",
@@ -933,7 +988,8 @@
               "twilight",
               "primrose"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1012,7 +1068,8 @@
               "white",
               "blue"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -1021,7 +1078,8 @@
               "white",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "baby_blue",
@@ -1030,7 +1088,8 @@
               "white",
               "blue_and_white"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -1039,7 +1098,8 @@
               "purple",
               "blush"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1118,7 +1178,8 @@
               "yellow",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "pastel_pink",
@@ -1127,7 +1188,8 @@
               "yellow",
               "orange"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "amethyst",
@@ -1136,7 +1198,8 @@
               "pastel_pink",
               "pastel_pink"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -1145,7 +1208,8 @@
               "cream",
               "pastel_pink"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1233,7 +1297,8 @@
               "white",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "tangerine",
@@ -1242,7 +1307,8 @@
               "yellow",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -1251,7 +1317,8 @@
               "white",
               "fuchsia"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "pink_sunset",
@@ -1260,7 +1327,8 @@
               "blush",
               "blush"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "sunset",
@@ -1269,7 +1337,8 @@
               "yellow",
               "blush"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1348,7 +1417,8 @@
               "white",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "cream",
@@ -1357,7 +1427,8 @@
               "white",
               "orange"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "sky_blue",
@@ -1366,7 +1437,9 @@
               "white",
               "cream"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi White + Cream; Dex chưa có dữ liệu cặp bố mẹ."
         },
         {
           "result": "frostwhite",
@@ -1375,7 +1448,8 @@
               "white",
               "sky_blue"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     }

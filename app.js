@@ -117,6 +117,12 @@
             const iconHtml = c.img
               ? `<img class="flower-icon" src="${c.img}" alt="${c.viName}" loading="lazy" />`
               : `<span class="swatch" style="background:${c.hex};"></span>`;
+            const rec = !c.base ? sp.recipes.find((r) => r.result === cid) : null;
+            const verifyHtml = rec
+              ? rec.status === 'pending'
+                ? `<span class="verify-badge verify-pending">Cần kiểm chứng</span>`
+                : `<span class="verify-badge verify-ok">Đã xác nhận</span>`
+              : '';
             return `
               <button class="color-item ${isSel ? 'selected' : ''}" data-species="${sp.id}" data-color="${cid}">
                 ${iconHtml}
@@ -124,6 +130,7 @@
                   <span class="color-name">${c.viName}</span>
                   <span class="color-sub">${c.name}</span>
                   <span class="tier-tag ${tier.cls}">${tier.label}</span>
+                  ${verifyHtml}
                 </span>
               </button>`;
           })
@@ -242,10 +249,16 @@
           )
           .join('<div style="font-size:11px;color:var(--text-muted);margin:4px 0;">hoặc</div>');
 
+        const statusBadge =
+          step.status === 'pending'
+            ? `<span class="verify-badge verify-pending" style="margin-left:8px;">Cần kiểm chứng</span>`
+            : `<span class="verify-badge verify-ok" style="margin-left:8px;">Đã xác nhận (Đa nguồn)</span>`;
+
         return `
           <div class="recipe-step">
-            <div class="recipe-step-label">Bước ${idx + 1}</div>
+            <div class="recipe-step-label">Bước ${idx + 1} ${statusBadge}</div>
             ${formulas}
+            ${step.note ? `<div class="recipe-note">Lưu ý: ${step.note}</div>` : ''}
           </div>`;
       })
       .join('');

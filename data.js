@@ -2,7 +2,7 @@
 window.PETIT_PLANET_DATA = {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.3 (Hoa, Nông Sản, Nấu Ăn, Cá & Côn Trùng)",
+    "version": "1.4 (Đã đối chiếu chéo Wiki & Dex)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -148,7 +148,8 @@ window.PETIT_PLANET_DATA = {
               "red",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "cream",
@@ -157,7 +158,8 @@ window.PETIT_PLANET_DATA = {
               "green",
               "green"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "pastel_pink",
@@ -166,7 +168,8 @@ window.PETIT_PLANET_DATA = {
               "tangerine",
               "cream"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -236,7 +239,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "mauve",
@@ -245,7 +249,8 @@ window.PETIT_PLANET_DATA = {
               "teal",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -254,7 +259,8 @@ window.PETIT_PLANET_DATA = {
               "mauve",
               "mauve"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -324,7 +330,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "russet",
@@ -333,7 +340,8 @@ window.PETIT_PLANET_DATA = {
               "red",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "sunset",
@@ -342,7 +350,8 @@ window.PETIT_PLANET_DATA = {
               "russet",
               "russet"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -412,7 +421,8 @@ window.PETIT_PLANET_DATA = {
               "pink",
               "blue"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "cream",
@@ -421,7 +431,8 @@ window.PETIT_PLANET_DATA = {
               "teal",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -430,7 +441,8 @@ window.PETIT_PLANET_DATA = {
               "mauve",
               "mauve"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -500,7 +512,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "lime",
@@ -509,7 +522,8 @@ window.PETIT_PLANET_DATA = {
               "teal",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "violet",
@@ -518,7 +532,8 @@ window.PETIT_PLANET_DATA = {
               "champagne",
               "lime"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -588,7 +603,8 @@ window.PETIT_PLANET_DATA = {
               "orange",
               "orange"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -597,7 +613,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "lime",
@@ -606,7 +623,8 @@ window.PETIT_PLANET_DATA = {
               "canary",
               "canary"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -675,7 +693,7 @@ window.PETIT_PLANET_DATA = {
           "tier": "Stellar",
           "price": 30,
           "img": "assets/crops/champagne-canna.webp",
-          "note": "Wiki đang đánh dấu 'Pending in-game' (chưa xác nhận chính thức cặp lai tại bản 1.0)."
+          "note": "Wiki ghi Pending; PetitPlanetDex ghi Jade Gold + Blush."
         }
       },
       "recipes": [
@@ -686,7 +704,8 @@ window.PETIT_PLANET_DATA = {
               "orange",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "saffron",
@@ -695,7 +714,8 @@ window.PETIT_PLANET_DATA = {
               "yellow",
               "yellow"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "jade_gold",
@@ -704,7 +724,19 @@ window.PETIT_PLANET_DATA = {
               "saffron",
               "saffron"
             ]
-          ]
+          ],
+          "status": "verified"
+        },
+        {
+          "result": "champagne",
+          "parents": [
+            [
+              "jade_gold",
+              "blush"
+            ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi Pending; PetitPlanetDex ghi Jade Gold + Blush (chưa xác nhận 100%)."
         }
       ]
     },
@@ -783,7 +815,8 @@ window.PETIT_PLANET_DATA = {
               "yellow",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "rose_pink",
@@ -791,8 +824,14 @@ window.PETIT_PLANET_DATA = {
             [
               "white",
               "white"
+            ],
+            [
+              "yellow",
+              "coral"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi White + White; Dex ghi Yellow + Coral (2 nguồn đảo Coral & Rose Pink)."
         },
         {
           "result": "coral",
@@ -800,8 +839,14 @@ window.PETIT_PLANET_DATA = {
             [
               "yellow",
               "rose_pink"
+            ],
+            [
+              "white",
+              "white"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi Yellow + Rose Pink; Dex ghi White + White (2 nguồn đảo Coral & Rose Pink)."
         },
         {
           "result": "starlace",
@@ -809,8 +854,14 @@ window.PETIT_PLANET_DATA = {
             [
               "sky_blue",
               "coral"
+            ],
+            [
+              "sky_blue",
+              "rose_pink"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi Sky Blue + Coral; Dex ghi Sky Blue + Rose Pink."
         }
       ]
     },
@@ -898,7 +949,8 @@ window.PETIT_PLANET_DATA = {
               "violet",
               "pink"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "primrose",
@@ -907,7 +959,8 @@ window.PETIT_PLANET_DATA = {
               "pink",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "twilight",
@@ -916,7 +969,8 @@ window.PETIT_PLANET_DATA = {
               "violet",
               "fuchsia"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -925,7 +979,8 @@ window.PETIT_PLANET_DATA = {
               "twilight",
               "twilight"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "nightstar",
@@ -934,7 +989,8 @@ window.PETIT_PLANET_DATA = {
               "twilight",
               "primrose"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1013,7 +1069,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "blue"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -1022,7 +1079,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "baby_blue",
@@ -1031,7 +1089,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "blue_and_white"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "black_velvet",
@@ -1040,7 +1099,8 @@ window.PETIT_PLANET_DATA = {
               "purple",
               "blush"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1119,7 +1179,8 @@ window.PETIT_PLANET_DATA = {
               "yellow",
               "teal"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "pastel_pink",
@@ -1128,7 +1189,8 @@ window.PETIT_PLANET_DATA = {
               "yellow",
               "orange"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "amethyst",
@@ -1137,7 +1199,8 @@ window.PETIT_PLANET_DATA = {
               "pastel_pink",
               "pastel_pink"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -1146,7 +1209,8 @@ window.PETIT_PLANET_DATA = {
               "cream",
               "pastel_pink"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1234,7 +1298,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "tangerine",
@@ -1243,7 +1308,8 @@ window.PETIT_PLANET_DATA = {
               "yellow",
               "purple"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "blush",
@@ -1252,7 +1318,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "fuchsia"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "pink_sunset",
@@ -1261,7 +1328,8 @@ window.PETIT_PLANET_DATA = {
               "blush",
               "blush"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "sunset",
@@ -1270,7 +1338,8 @@ window.PETIT_PLANET_DATA = {
               "yellow",
               "blush"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     },
@@ -1349,7 +1418,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "red"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "cream",
@@ -1358,7 +1428,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "orange"
             ]
-          ]
+          ],
+          "status": "verified"
         },
         {
           "result": "sky_blue",
@@ -1367,7 +1438,9 @@ window.PETIT_PLANET_DATA = {
               "white",
               "cream"
             ]
-          ]
+          ],
+          "status": "pending",
+          "note": "Wiki ghi White + Cream; Dex chưa có dữ liệu cặp bố mẹ."
         },
         {
           "result": "frostwhite",
@@ -1376,7 +1449,8 @@ window.PETIT_PLANET_DATA = {
               "white",
               "sky_blue"
             ]
-          ]
+          ],
+          "status": "verified"
         }
       ]
     }
