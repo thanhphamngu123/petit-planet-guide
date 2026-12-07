@@ -722,6 +722,20 @@
   }
 
   function renderMechanics() {
+    const doughEl = document.getElementById('dough-container');
+    if (doughEl && APP_DATA.doughGuide) {
+      doughEl.innerHTML = APP_DATA.doughGuide
+        .map(
+          (d) => `
+          <article class="mech-card">
+            <span class="crop-badge" style="background:rgba(251,191,36,0.22);color:#fde047;">${d.step}</span>
+            <h3>${d.title}</h3>
+            <p>${d.desc}</p>
+          </article>`
+        )
+        .join('');
+    }
+
     const el = document.getElementById('mechanics-container');
     el.innerHTML = APP_DATA.mechanics
       .map(

@@ -7007,5 +7007,32 @@ window.PETIT_PLANET_DATA = {
       "locCat": "tree_ground",
       "galaxy": "Season of Snowfall"
     }
+  ],
+  "doughGuide": [
+    {
+      "step": "Bước 1 (0–3 phút)",
+      "title": "Check bảng giá Greenmarket & Đồ nội thất của Glenn",
+      "desc": "Vừa vào game hãy mở ngay bảng Greenmarket xem hôm nay nông sản nào được thu mua giá cao (Fresh bonus). Nếu giá ở đảo mình thấp, ghé đảo bạn bè (kể cả khi họ offline) để tìm bảng giá cao rồi bán ké. Đồng thời xem hôm nay Glenn ưu tiên mua món nội thất DIY nào để chế tạo bán lấy thưởng."
+    },
+    {
+      "step": "Bước 2 (3–8 phút)",
+      "title": "Quét vòng bờ biển nhặt Vỏ sò, San hô & Vợt sinh vật bờ",
+      "desc": "Chạy dọc hết vòng bờ biển trên đảo để nhặt Broken Shells (vỏ sò) và san hô — chúng mọc lại sau mỗi vài phút và KHÔNG tốn Stamina. Kết hợp vợt luôn Cua, Tôm hùm (Argus Spiny Lobster ~296 Dough, Giant Isopod ~289 Dough) nếu gặp. Một lượt gom đầy túi có thể bán được 1.000+ Dough rất nhanh."
+    },
+    {
+      "step": "Bước 3 (Liên tục)",
+      "title": "Trả toàn bộ đơn StarDash (Lãi cao nhất)",
+      "desc": "Mở app StarDash kiểm tra đơn hàng của hàng xóm (thưởng ~150+ Dough/đơn ở cấp đầu). Ưu tiên làm các món dễ từ nguyên liệu nhặt được như Blissful Floral & Fruit Tea (Fruit/Flower + Flower ở Cooking Pot, vốn 0 đồng) hoặc Aromatic Fruit Tea (Fruit + Fruit)."
+    },
+    {
+      "step": "Bước 4 (Tối ưu câu cá)",
+      "title": "Bán thẳng cá xịn — Dùng cá rẻ nấu Catch of the Day Soup",
+      "desc": "Các loài cá bóng Lớn/Rất Lớn giá cao (Bluefin Tuna 286, Taimen 286, Blackspot Tuskfish 256, Sheepshead Wrasse 250 Dough...) hoặc cá nhiều sao/Tím/Vàng thì bán thẳng cho Glenn. Cá thường giá rẻ (Bay Salmon, Grass Carp) giữ lại nấu Catch of the Day Soup (Fish + Fish ở Cooking Pot, +40 Stamina) vừa lấy XP nấu ăn tăng giá bán món, vừa hồi Stamina để cày tiếp."
+    },
+    {
+      "step": "Bước 5 (Mỗi ngày)",
+      "title": "Nhặt Sao trôi dạt, bắt Sao băng & làm nhiệm vụ Hàng Xóm",
+      "desc": "Chú ý các ngôi sao 7 cánh (Drifting Stars) rơi trên đất và cầm vợt bắt Sao băng (Shooting Stars) khi thấy bay ngang để lấy thêm Dough thưởng. Tặng quà cho hàng xóm mỗi ngày để mở nhiệm vụ cốt truyện riêng — hoàn thành thưởng một cục Dough lớn."
+    }
   ]
 };
