@@ -2,7 +2,7 @@
 window.PETIT_PLANET_DATA = {
   "meta": {
     "game": "Petit Planet",
-    "version": "1.6 (Smart Finder & Cỡ Bóng Cá)",
+    "version": "1.7 (Đồng bộ Việt hóa & Hàng Xóm từ Miracle Parade)",
     "source": "petitplanetwiki.net",
     "lastUpdated": "2026-12-05",
     "note": "Dữ liệu đầy đủ 13 loài hoa & cây đột biến đối chiếu trực tiếp từ petitplanetwiki.net/crops/."
@@ -1753,7 +1753,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 30,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/aromatic-fruit-tea.webp"
+      "img": "assets/recipes/aromatic-fruit-tea.webp",
+      "viName": "Trà Trái Cây Thơm Phức"
     },
     {
       "name": "Baked Rice Pudding",
@@ -1763,7 +1764,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 35,
       "effect": "Mighty Strike I",
       "lovedBy": "",
-      "img": "assets/recipes/baked-rice-pudding.webp"
+      "img": "assets/recipes/baked-rice-pudding.webp",
+      "viName": "Pudding Gạo Nướng"
     },
     {
       "name": "Berry Rice Delight",
@@ -1783,7 +1785,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 30,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/blissful-floral-and-fruit-tea.webp"
+      "img": "assets/recipes/blissful-floral-and-fruit-tea.webp",
+      "viName": "Trà Hoa & Quả An Nhiên"
     },
     {
       "name": "Carrot & Meat Stew",
@@ -1793,7 +1796,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "Mighty Strike I",
       "lovedBy": "",
-      "img": "assets/recipes/carrot-and-meat-stew.webp"
+      "img": "assets/recipes/carrot-and-meat-stew.webp",
+      "viName": "Thịt Hầm Cà Rốt"
     },
     {
       "name": "Catch of the Day Soup",
@@ -1803,7 +1807,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/catch-of-the-day-soup.webp"
+      "img": "assets/recipes/catch-of-the-day-soup.webp",
+      "viName": "Súp Cá Theo Mùa"
     },
     {
       "name": "Cloud-Froth Wheat Milk",
@@ -1813,7 +1818,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "Quick Tilling I",
       "lovedBy": "",
-      "img": "assets/recipes/cloud-froth-wheat-milk.webp"
+      "img": "assets/recipes/cloud-froth-wheat-milk.webp",
+      "viName": "Sữa Lúa Mạch Bọt Mịn"
     },
     {
       "name": "Country-Style Congee",
@@ -1823,7 +1829,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/country-style-congee.webp"
+      "img": "assets/recipes/country-style-congee.webp",
+      "viName": "Cháo Đồng Quê"
     },
     {
       "name": "Crab & Clam Stir-Fry",
@@ -1833,7 +1840,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/crab-and-clam-stir-fry.webp"
+      "img": "assets/recipes/crab-and-clam-stir-fry.webp",
+      "viName": "Cua Xào Sò"
     },
     {
       "name": "Dazzling Juice",
@@ -1843,7 +1851,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 30,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/dazzling-juice.webp"
+      "img": "assets/recipes/dazzling-juice.webp",
+      "viName": "Nước Ép Rực Rỡ"
     },
     {
       "name": "Dreamy Blend",
@@ -1853,7 +1862,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 100,
       "effect": "Power Spread II",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-blend.webp"
+      "img": "assets/recipes/dreamy-blend.webp",
+      "viName": "Đồ Uống Thập Cẩm Mộng Ảo"
     },
     {
       "name": "Dreamy Claypot Medley",
@@ -1863,7 +1873,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 110,
       "effect": "Lightfoot II",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-claypot-medley.webp"
+      "img": "assets/recipes/dreamy-claypot-medley.webp",
+      "viName": "Thố Hầm Thập Cẩm Mộng Ảo"
     },
     {
       "name": "Dreamy Mixed Grill",
@@ -1873,7 +1884,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 110,
       "effect": "Quick Tilling II",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-mixed-grill.webp"
+      "img": "assets/recipes/dreamy-mixed-grill.webp",
+      "viName": "Xiên Nướng Thập Cẩm Mộng Ảo"
     },
     {
       "name": "Fish Baked Clay Pot Rice",
@@ -1883,7 +1895,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/fish-baked-clay-pot-rice.webp"
+      "img": "assets/recipes/fish-baked-clay-pot-rice.webp",
+      "viName": "Cơm Niêu Cá Nướng"
     },
     {
       "name": "Forager's Salad",
@@ -1893,7 +1906,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 35,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/foragers-salad.webp"
+      "img": "assets/recipes/foragers-salad.webp",
+      "viName": "Salad Tự Nhiên"
     },
     {
       "name": "Four Seasons Soup",
@@ -1903,7 +1917,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "Quick Tilling I",
       "lovedBy": "",
-      "img": "assets/recipes/four-seasons-soup.webp"
+      "img": "assets/recipes/four-seasons-soup.webp",
+      "viName": "Canh Rau Quả Bốn Mùa"
     },
     {
       "name": "Fruit & Veggie Juice",
@@ -1913,7 +1928,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 35,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/fruit-and-veggie-juice.webp"
+      "img": "assets/recipes/fruit-and-veggie-juice.webp",
+      "viName": "Nước Ép Rau Quả Xanh"
     },
     {
       "name": "Fruit-Crusted Baked Fish",
@@ -1923,7 +1939,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/fruit-crusted-baked-fish.webp"
+      "img": "assets/recipes/fruit-crusted-baked-fish.webp",
+      "viName": "Cá Nướng Phủ Trái Cây Giòn"
     },
     {
       "name": "Fruit-Infused Fish Stew",
@@ -1933,7 +1950,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Angler's Strength I",
       "lovedBy": "",
-      "img": "assets/recipes/fruit-infused-fish-stew.webp"
+      "img": "assets/recipes/fruit-infused-fish-stew.webp",
+      "viName": "Cá Hầm Củ Quả"
     },
     {
       "name": "Fruity Seafood Laksa",
@@ -1943,7 +1961,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": ""
+      "img": "",
+      "viName": "Laksa Hải Sản Trái Cây Tươi"
     },
     {
       "name": "Full Sail Shrimp & Fish Soup",
@@ -1953,7 +1972,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/full-sail-shrimp-and-fish-soup.webp"
+      "img": "assets/recipes/full-sail-shrimp-and-fish-soup.webp",
+      "viName": "Súp Tôm Cá Đẹp Trai"
     },
     {
       "name": "Grain Porridge",
@@ -1963,7 +1983,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "Mighty Strike I",
       "lovedBy": "",
-      "img": "assets/recipes/grain-porridge.webp"
+      "img": "assets/recipes/grain-porridge.webp",
+      "viName": "Cháo Ngũ Cốc"
     },
     {
       "name": "Grilled Fish & Veggies",
@@ -1973,7 +1994,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/grilled-fish-and-veggies.webp"
+      "img": "assets/recipes/grilled-fish-and-veggies.webp",
+      "viName": "Cá Nướng Rau Củ"
     },
     {
       "name": "Homestyle Blend",
@@ -1983,7 +2005,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/homestyle-blend.webp"
+      "img": "assets/recipes/homestyle-blend.webp",
+      "viName": "Đồ Uống Thập Cẩm Gia Đình"
     },
     {
       "name": "Homestyle Claypot Medley",
@@ -1993,7 +2016,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/homestyle-claypot-medley.webp"
+      "img": "assets/recipes/homestyle-claypot-medley.webp",
+      "viName": "Thố Hầm Thập Cẩm Gia Đình"
     },
     {
       "name": "Homestyle Mixed Grill",
@@ -2003,7 +2027,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/homestyle-mixed-grill.webp"
+      "img": "assets/recipes/homestyle-mixed-grill.webp",
+      "viName": "Xiên Nướng Thập Cẩm Gia Đình"
     },
     {
       "name": "Mushroom & Fish Broth",
@@ -2013,7 +2038,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/mushroom-and-fish-broth.webp"
+      "img": "assets/recipes/mushroom-and-fish-broth.webp",
+      "viName": "Canh Cá Nấm"
     },
     {
       "name": "Mushroom Soup",
@@ -2023,7 +2049,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 30,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/mushroom-soup.webp"
+      "img": "assets/recipes/mushroom-soup.webp",
+      "viName": "Canh Nấm"
     },
     {
       "name": "Mushroom, Fruit & Veggie Skewers",
@@ -2033,7 +2060,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/mushroom-fruit-and-veggie-skewers.webp"
+      "img": "assets/recipes/mushroom-fruit-and-veggie-skewers.webp",
+      "viName": "Xiên Nướng Nấm Rau Củ Quả"
     },
     {
       "name": "Pineapple Grilled Fish Skewers",
@@ -2053,7 +2081,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 60,
       "effect": "Mighty Strike I",
       "lovedBy": "",
-      "img": "assets/recipes/rare-blend.webp"
+      "img": "assets/recipes/rare-blend.webp",
+      "viName": "Đồ Uống Thập Cẩm Hiếm"
     },
     {
       "name": "Rare Claypot Medley",
@@ -2063,7 +2092,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Angler's Strength I",
       "lovedBy": "",
-      "img": "assets/recipes/rare-claypot-medley.webp"
+      "img": "assets/recipes/rare-claypot-medley.webp",
+      "viName": "Thố Hầm Thập Cẩm Hiếm"
     },
     {
       "name": "Rare Mixed Grill",
@@ -2073,7 +2103,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Angler's Strength I",
       "lovedBy": "",
-      "img": "assets/recipes/rare-mixed-grill.webp"
+      "img": "assets/recipes/rare-mixed-grill.webp",
+      "viName": "Xiên Nướng Thập Cẩm Hiếm"
     },
     {
       "name": "Sea Urchin Lobster Bisque",
@@ -2083,7 +2114,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/sea-urchin-lobster-bisque.webp"
+      "img": "assets/recipes/sea-urchin-lobster-bisque.webp",
+      "viName": "Súp Nhum Biển Tôm Hùm"
     },
     {
       "name": "Seafood Clay Pot Rice",
@@ -2093,7 +2125,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Lightfoot I",
       "lovedBy": "",
-      "img": "assets/recipes/seafood-clay-pot-rice.webp"
+      "img": "assets/recipes/seafood-clay-pot-rice.webp",
+      "viName": "Cơm Hải Sản Đút Lò"
     },
     {
       "name": "Seafood Combo Noodle Soup",
@@ -2103,7 +2136,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Lightfoot I",
       "lovedBy": "",
-      "img": "assets/recipes/seafood-combo-noodle-soup.webp"
+      "img": "assets/recipes/seafood-combo-noodle-soup.webp",
+      "viName": "Mì Nước Hải Sản Thập Cẩm"
     },
     {
       "name": "Seafood Congee",
@@ -2113,7 +2147,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/seafood-congee.webp"
+      "img": "assets/recipes/seafood-congee.webp",
+      "viName": "Cháo Hải Sản"
     },
     {
       "name": "Shellfish Congee",
@@ -2123,7 +2158,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/shellfish-congee.webp"
+      "img": "assets/recipes/shellfish-congee.webp",
+      "viName": "Cháo Sò Ốc"
     },
     {
       "name": "Sizzling Mixed Fruit Skewers",
@@ -2133,7 +2169,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 30,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/sizzling-mixed-fruit-skewers.webp"
+      "img": "assets/recipes/sizzling-mixed-fruit-skewers.webp",
+      "viName": "Xiên Nướng Sốt Đậm Vị Hoa Quả"
     },
     {
       "name": "Spring Noodle Soup",
@@ -2143,7 +2180,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/spring-noodle-soup.webp"
+      "img": "assets/recipes/spring-noodle-soup.webp",
+      "viName": "Mì Nước Nắng Ấm"
     },
     {
       "name": "Steamed Seafood",
@@ -2153,7 +2191,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/steamed-seafood.webp"
+      "img": "assets/recipes/steamed-seafood.webp",
+      "viName": "Hải Sản Hấp"
     },
     {
       "name": "Tomato Braised Fish",
@@ -2163,7 +2202,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/tomato-braised-fish.webp"
+      "img": "assets/recipes/tomato-braised-fish.webp",
+      "viName": "Cá Om Cà Chua"
     },
     {
       "name": "Tomato Lobster Bisque",
@@ -2173,7 +2213,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/tomato-lobster-bisque.webp"
+      "img": "assets/recipes/tomato-lobster-bisque.webp",
+      "viName": "Súp Tôm Hùm Cà Chua"
     },
     {
       "name": "Veggie Rice Yogurt",
@@ -2183,7 +2224,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 35,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/veggie-rice-yogurt.webp"
+      "img": "assets/recipes/veggie-rice-yogurt.webp",
+      "viName": "Sữa Chua Gạo Rau Xanh"
     },
     {
       "name": "Veggie Soba",
@@ -2193,7 +2235,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/veggie-soba.webp"
+      "img": "assets/recipes/veggie-soba.webp",
+      "viName": "Mì Soba Rau Củ"
     },
     {
       "name": "Veggie Stir-Fry",
@@ -2203,7 +2246,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/veggie-stir-fry.webp"
+      "img": "assets/recipes/veggie-stir-fry.webp",
+      "viName": "Rau Xào"
     },
     {
       "name": "Wheat Cake",
@@ -2213,7 +2257,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 35,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/wheat-cake.webp"
+      "img": "assets/recipes/wheat-cake.webp",
+      "viName": "Bánh Lúa Mì Nướng"
     },
     {
       "name": "Bamboo Apple Slushie",
@@ -2223,7 +2268,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 60,
       "effect": "Mighty Strike I",
       "lovedBy": "Yunguo",
-      "img": "assets/recipes/bamboo-apple-slushie.webp"
+      "img": "assets/recipes/bamboo-apple-slushie.webp",
+      "viName": "Đá Xay Táo Tre"
     },
     {
       "name": "BBQ Meatshrooms",
@@ -2233,7 +2279,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Mighty Strike II",
       "lovedBy": "Rebella",
-      "img": "assets/recipes/bbq-meatshrooms.webp"
+      "img": "assets/recipes/bbq-meatshrooms.webp",
+      "viName": "Nấm Thịt Nướng BBQ"
     },
     {
       "name": "Blueberry Peach Bun",
@@ -2243,7 +2290,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/blueberry-peach-bun.webp"
+      "img": "assets/recipes/blueberry-peach-bun.webp",
+      "viName": "Bánh Bao Đào Việt Quất"
     },
     {
       "name": "Campfire-Grilled Fish",
@@ -2253,7 +2301,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Angler's Strength II",
       "lovedBy": "",
-      "img": "assets/recipes/campfire-grilled-fish.webp"
+      "img": "assets/recipes/campfire-grilled-fish.webp",
+      "viName": "Cá Nướng Lửa Trại"
     },
     {
       "name": "Carapulcra Stew",
@@ -2263,7 +2312,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Quick Tilling II",
       "lovedBy": "Harpeno",
-      "img": "assets/recipes/carapulcra-stew.webp"
+      "img": "assets/recipes/carapulcra-stew.webp",
+      "viName": "Carapulcra Hầm"
     },
     {
       "name": "Caterpillar Fungus Herbal Remedy",
@@ -2273,7 +2323,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Power Spread I",
       "lovedBy": "Dorjelang",
-      "img": "assets/recipes/caterpillar-fungus-herbal-remedy.webp"
+      "img": "assets/recipes/caterpillar-fungus-herbal-remedy.webp",
+      "viName": "Thang Dược Đông Trùng Hạ Thảo"
     },
     {
       "name": "Citrus Peach Bun",
@@ -2283,7 +2334,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/citrus-peach-bun.webp"
+      "img": "assets/recipes/citrus-peach-bun.webp",
+      "viName": "Bánh Bao Đào Hương Cam"
     },
     {
       "name": "Cloudlet Cookies",
@@ -2293,7 +2345,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "",
       "lovedBy": "Medowlyn",
-      "img": "assets/recipes/cloudlet-cookies.webp"
+      "img": "assets/recipes/cloudlet-cookies.webp",
+      "viName": "Bánh Quy Đám Mây"
     },
     {
       "name": "Crimson Tassel Peach Bun",
@@ -2303,7 +2356,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/crimson-tassel-peach-bun.webp"
+      "img": "assets/recipes/crimson-tassel-peach-bun.webp",
+      "viName": "Bánh Bao Đào Tua Đỏ"
     },
     {
       "name": "Di San Xian",
@@ -2313,7 +2367,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Power Spread I",
       "lovedBy": "Heyu",
-      "img": "assets/recipes/di-san-xian.webp"
+      "img": "assets/recipes/di-san-xian.webp",
+      "viName": "Địa Tam Tiên"
     },
     {
       "name": "Fruit Fiesta Donut",
@@ -2323,7 +2378,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "",
       "lovedBy": "Tika",
-      "img": "assets/recipes/fruit-fiesta-donut.webp"
+      "img": "assets/recipes/fruit-fiesta-donut.webp",
+      "viName": "Donut Bạch Quả"
     },
     {
       "name": "Kabuto Rice Bun",
@@ -2333,7 +2389,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Mighty Strike I",
       "lovedBy": "Isaki",
-      "img": "assets/recipes/kabuto-rice-bun.webp"
+      "img": "assets/recipes/kabuto-rice-bun.webp",
+      "viName": "Bánh Gạo Kabuto"
     },
     {
       "name": "Pandan Peach Bun",
@@ -2343,7 +2400,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Quick Tilling I",
       "lovedBy": "",
-      "img": "assets/recipes/pandan-peach-bun.webp"
+      "img": "assets/recipes/pandan-peach-bun.webp",
+      "viName": "Bánh Bao Đào Lá Dứa"
     },
     {
       "name": "Waffle Fruit Tea",
@@ -2353,7 +2411,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 35,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/waffle-fruit-tea.webp"
+      "img": "assets/recipes/waffle-fruit-tea.webp",
+      "viName": "Trà Trái Cây Bánh Ngọt"
     },
     {
       "name": "Bamboo Infused Fish Soup",
@@ -2383,7 +2442,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 60,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/chilled-fruit-noodles.webp"
+      "img": "assets/recipes/chilled-fruit-noodles.webp",
+      "viName": "Mì Trái Cây Mát Lạnh"
     },
     {
       "name": "Cream Cheese Garlic Bun",
@@ -2393,7 +2453,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "Quick Tilling II",
       "lovedBy": "",
-      "img": "assets/recipes/cream-cheese-garlic-bun.webp"
+      "img": "assets/recipes/cream-cheese-garlic-bun.webp",
+      "viName": "Bánh Mì Sữa Tỏi Nhân Chảy"
     },
     {
       "name": "Crystal-Glazed Fish with Rice",
@@ -2403,7 +2464,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Angler's Strength II",
       "lovedBy": "",
-      "img": "assets/recipes/crystal-glazed-fish-with-rice.webp"
+      "img": "assets/recipes/crystal-glazed-fish-with-rice.webp",
+      "viName": "Cơm Cá Sốt Pha Lê"
     },
     {
       "name": "Dreamy Fish Trio",
@@ -2413,7 +2475,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 130,
       "effect": "Angler's Strength III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-fish-trio.webp"
+      "img": "assets/recipes/dreamy-fish-trio.webp",
+      "viName": "Cá Tam Tiên Vượt Biển Mộng Ảo"
     },
     {
       "name": "Dreamy Garden's Bounty Feast",
@@ -2423,7 +2486,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 120,
       "effect": "Quick Tilling II",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-gardens-bounty-feast.webp"
+      "img": "assets/recipes/dreamy-gardens-bounty-feast.webp",
+      "viName": "Tiệc Rau Gấm Vóc Mộng Ảo"
     },
     {
       "name": "Dreamy Miracle Garlic Lobster",
@@ -2433,7 +2497,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 140,
       "effect": "Lightfoot III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-miracle-garlic-lobster.webp"
+      "img": "assets/recipes/dreamy-miracle-garlic-lobster.webp",
+      "viName": "Tôm Hùm Tỏi Kỳ Tích Mộng Ảo"
     },
     {
       "name": "Dreamy Ruby & Emerald Fish Feast",
@@ -2443,7 +2508,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 140,
       "effect": "Angler's Strength III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-ruby-and-emerald-fish-feast.webp"
+      "img": "assets/recipes/dreamy-ruby-and-emerald-fish-feast.webp",
+      "viName": "Tiệc Cá Cao Cấp Song Sắc Mộng Ảo"
     },
     {
       "name": "Field & Orchard Salad",
@@ -2453,7 +2519,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 60,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/field-and-orchard-salad.webp"
+      "img": "assets/recipes/field-and-orchard-salad.webp",
+      "viName": "Salad Rau Củ"
     },
     {
       "name": "Floral Melon Pie",
@@ -2463,7 +2530,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/floral-melon-pie.webp"
+      "img": "assets/recipes/floral-melon-pie.webp",
+      "viName": "Bánh Pie Dưa Lưới Hương Hoa"
     },
     {
       "name": "Floral Melon Tea",
@@ -2483,7 +2551,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 60,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/fruity-wheat-milk.webp"
+      "img": "assets/recipes/fruity-wheat-milk.webp",
+      "viName": "Sữa Lúa Mạch Trái Cây"
     },
     {
       "name": "Grilled Shrimp & Lobster Fruit Platter",
@@ -2503,7 +2572,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Quick Tilling II",
       "lovedBy": "",
-      "img": "assets/recipes/hearty-fish-and-veggie-ramen.webp"
+      "img": "assets/recipes/hearty-fish-and-veggie-ramen.webp",
+      "viName": "Mì Ramen Cá Rau Củ Lớn"
     },
     {
       "name": "Hexian Fruity Rice Drink",
@@ -2513,7 +2583,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/hexian-fruity-rice-drink.webp"
+      "img": "assets/recipes/hexian-fruity-rice-drink.webp",
+      "viName": "Nước Gạo Trái Cây Hexia"
     },
     {
       "name": "Hexian Rice & Wheat Milk",
@@ -2523,7 +2594,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 45,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/hexian-rice-and-wheat-milk.webp"
+      "img": "assets/recipes/hexian-rice-and-wheat-milk.webp",
+      "viName": "Sữa Gạo Lúa Mạch Hexia"
     },
     {
       "name": "Jumbo Fish Temaki",
@@ -2533,7 +2605,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Quick Tilling II",
       "lovedBy": "",
-      "img": "assets/recipes/jumbo-fish-temaki.webp"
+      "img": "assets/recipes/jumbo-fish-temaki.webp",
+      "viName": "Temaki Cá Nắm Lớn"
     },
     {
       "name": "Prime Veggie Wheat Blend",
@@ -2543,7 +2616,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/prime-veggie-wheat-blend.webp"
+      "img": "assets/recipes/prime-veggie-wheat-blend.webp",
+      "viName": "Thức Uống Lúa Mạch Rau Củ Thượng Hạng"
     },
     {
       "name": "Rare Crab & Spring Bamboo Broth",
@@ -2553,7 +2627,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Mighty Strike I",
       "lovedBy": "",
-      "img": "assets/recipes/rare-crab-and-spring-bamboo-broth.webp"
+      "img": "assets/recipes/rare-crab-and-spring-bamboo-broth.webp",
+      "viName": "Canh Cua Quý Hầm Măng"
     },
     {
       "name": "Rustic Veggie Pizza",
@@ -2583,7 +2658,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Angler's Strength I",
       "lovedBy": "",
-      "img": "assets/recipes/seared-seafood-platter.webp"
+      "img": "assets/recipes/seared-seafood-platter.webp",
+      "viName": "Cá Tôm Sò Nướng"
     },
     {
       "name": "Seaside Skewers",
@@ -2593,7 +2669,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Lightfoot I",
       "lovedBy": "",
-      "img": "assets/recipes/seaside-skewers.webp"
+      "img": "assets/recipes/seaside-skewers.webp",
+      "viName": "Xiên Nướng Phong Cách Bờ Biển"
     },
     {
       "name": "Shrimp & Fish Tempura",
@@ -2603,7 +2680,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Angler's Strength I",
       "lovedBy": "",
-      "img": "assets/recipes/shrimp-and-fish-tempura.webp"
+      "img": "assets/recipes/shrimp-and-fish-tempura.webp",
+      "viName": "Tempura Tôm Cá"
     },
     {
       "name": "Spicy Lobster Soup",
@@ -2613,7 +2691,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 90,
       "effect": "Lightfoot II",
       "lovedBy": "",
-      "img": "assets/recipes/spicy-lobster-soup.webp"
+      "img": "assets/recipes/spicy-lobster-soup.webp",
+      "viName": "Tôm Hùm Cay Vượt Biển"
     },
     {
       "name": "Spicy Smash-atouille Rice",
@@ -2623,7 +2702,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Power Spread I",
       "lovedBy": "",
-      "img": "assets/recipes/spicy-smash-atouille-rice.webp"
+      "img": "assets/recipes/spicy-smash-atouille-rice.webp",
+      "viName": "Cơm Cà Tím Giã Cay"
     },
     {
       "name": "Steamed Rice Cake",
@@ -2633,7 +2713,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/steamed-rice-cake.webp"
+      "img": "assets/recipes/steamed-rice-cake.webp",
+      "viName": "Bánh Gạo Thơm"
     },
     {
       "name": "Strawberry Shortcake",
@@ -2643,7 +2724,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/strawberry-shortcake.webp"
+      "img": "assets/recipes/strawberry-shortcake.webp",
+      "viName": "Bánh Kem Sữa Dâu Tây"
     },
     {
       "name": "Taffean Fruit Blend",
@@ -2653,7 +2735,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 40,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/taffean-fruit-blend.webp"
+      "img": "assets/recipes/taffean-fruit-blend.webp",
+      "viName": "Một Ly Quả Taffeh"
     },
     {
       "name": "Tomato & Shoot Borscht",
@@ -2673,7 +2756,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 70,
       "effect": "Lightfoot I",
       "lovedBy": "",
-      "img": "assets/recipes/urchin-shell-steamed-egg.webp"
+      "img": "assets/recipes/urchin-shell-steamed-egg.webp",
+      "viName": "Trứng Hấp Nhum Biển Nồi Gai"
     },
     {
       "name": "Vibrant Veggie Juice",
@@ -2683,7 +2767,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 50,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/vibrant-veggie-juice.webp"
+      "img": "assets/recipes/vibrant-veggie-juice.webp",
+      "viName": "Nước Ép Rau Củ Cầu Vồng"
     },
     {
       "name": "Dreamy Coast Seafood Feast",
@@ -2693,7 +2778,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 170,
       "effect": "Lightfoot III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-coast-seafood-feast.webp"
+      "img": "assets/recipes/dreamy-coast-seafood-feast.webp",
+      "viName": "Tiệc Tôm Cá Bờ Biển Mộng Ảo"
     },
     {
       "name": "Dreamy Fresh-Catch Sushi",
@@ -2703,7 +2789,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "Angler's Strength III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-fresh-catch-sushi.webp"
+      "img": "assets/recipes/dreamy-fresh-catch-sushi.webp",
+      "viName": "Sushi Cá Tươi Mộng Ảo"
     },
     {
       "name": "Dreamy Golden Fried Rice",
@@ -2713,7 +2800,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 150,
       "effect": "Quick Tilling III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-golden-fried-rice.webp"
+      "img": "assets/recipes/dreamy-golden-fried-rice.webp",
+      "viName": "Cơm Kim Ngọc Mãn Đường Mộng Ảo"
     },
     {
       "name": "Dreamy Seabreeze Lobster Stew",
@@ -2733,7 +2821,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 170,
       "effect": "Lightfoot III",
       "lovedBy": "Dorjelang",
-      "img": "assets/recipes/dreamy-shellfish-and-seafood-platter.webp"
+      "img": "assets/recipes/dreamy-shellfish-and-seafood-platter.webp",
+      "viName": "Hải Sản Hầm Sò Biển Mộng Ảo"
     },
     {
       "name": "Dreamy Stargazy Blueberry Pie",
@@ -2743,7 +2832,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 170,
       "effect": "Mighty Strike III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-stargazy-blueberry-pie.webp"
+      "img": "assets/recipes/dreamy-stargazy-blueberry-pie.webp",
+      "viName": "Bánh Pie Việt Quất Sao Lãng Du Mộng Ảo"
     },
     {
       "name": "Dreamy Strawberry Shortcake",
@@ -2753,7 +2843,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 130,
       "effect": "Mighty Strike III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-strawberry-shortcake.webp"
+      "img": "assets/recipes/dreamy-strawberry-shortcake.webp",
+      "viName": "Bánh Kem Sữa Dâu Tây Mộng Ảo"
     },
     {
       "name": "Dreamy Tomato Noodle Soup",
@@ -2763,7 +2854,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 150,
       "effect": "Quick Tilling III",
       "lovedBy": "",
-      "img": "assets/recipes/dreamy-tomato-noodle-soup.webp"
+      "img": "assets/recipes/dreamy-tomato-noodle-soup.webp",
+      "viName": "Mì Súp Cà Chua Mộng Ảo"
     },
     {
       "name": "Fruity Rice Cake Trio",
@@ -2773,7 +2865,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 100,
       "effect": "Power Spread II",
       "lovedBy": "",
-      "img": "assets/recipes/fruity-rice-cake-trio.webp"
+      "img": "assets/recipes/fruity-rice-cake-trio.webp",
+      "viName": "Bánh Gạo Trái Cây Ba Màu"
     },
     {
       "name": "Granny's Veggie Fried Rice",
@@ -2783,7 +2876,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 160,
       "effect": "Quick Tilling III",
       "lovedBy": "Yunguo",
-      "img": "assets/recipes/grannys-veggie-fried-rice.webp"
+      "img": "assets/recipes/grannys-veggie-fried-rice.webp",
+      "viName": "Cơm Chiên Rau Củ Bà Nấu"
     },
     {
       "name": "Rainbow Fruit Rice Bowl",
@@ -2793,7 +2887,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 110,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/rainbow-fruit-rice-bowl.webp"
+      "img": "assets/recipes/rainbow-fruit-rice-bowl.webp",
+      "viName": "Cơm Trái Cây Cầu Vồng"
     },
     {
       "name": "Rice Cake Noodles with Veggies & Mushrooms",
@@ -2803,7 +2898,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 80,
       "effect": "Mighty Strike I",
       "lovedBy": "",
-      "img": "assets/recipes/rice-cake-noodles-with-veggies-and-mushrooms.webp"
+      "img": "assets/recipes/rice-cake-noodles-with-veggies-and-mushrooms.webp",
+      "viName": "Mì Bánh Gạo Rau Nấm"
     },
     {
       "name": "Seasonal Veggie BBQ Party",
@@ -2813,7 +2909,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 100,
       "effect": "Quick Tilling II",
       "lovedBy": "",
-      "img": "assets/recipes/seasonal-veggie-bbq-party.webp"
+      "img": "assets/recipes/seasonal-veggie-bbq-party.webp",
+      "viName": "Tiệc Xiên Nướng Rau Củ"
     },
     {
       "name": "Tricolor Veggie Rice Bake",
@@ -2823,7 +2920,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 110,
       "effect": "Power Spread II",
       "lovedBy": "",
-      "img": "assets/recipes/tricolor-veggie-rice-bake.webp"
+      "img": "assets/recipes/tricolor-veggie-rice-bake.webp",
+      "viName": "Cơm Đút Lò Rau Củ Ba Màu"
     },
     {
       "name": "Fried Fish & Tomato Pizza",
@@ -2833,7 +2931,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 60,
       "effect": "Angler's Strength I",
       "lovedBy": "",
-      "img": "assets/recipes/fried-fish-and-tomato-pizza.webp"
+      "img": "assets/recipes/fried-fish-and-tomato-pizza.webp",
+      "viName": "Pizza Cá Chiên Cà Chua"
     },
     {
       "name": "Miracle Feast Barrel Punch",
@@ -2843,7 +2942,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-barrel-punch.webp"
+      "img": "assets/recipes/miracle-feast-barrel-punch.webp",
+      "viName": "Thùng Giải Khát Đại Tiệc Kỳ Tích"
     },
     {
       "name": "Miracle Feast Blazing Stir-Fry",
@@ -2853,7 +2953,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-blazing-stir-fry.webp"
+      "img": "assets/recipes/miracle-feast-blazing-stir-fry.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Món Xào Cực Hỏa"
     },
     {
       "name": "Miracle Feast Bountiful Rice",
@@ -2863,7 +2964,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-bountiful-rice.webp"
+      "img": "assets/recipes/miracle-feast-bountiful-rice.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Cơm Phong Niên"
     },
     {
       "name": "Miracle Feast Claypot Soup",
@@ -2873,7 +2975,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-claypot-soup.webp"
+      "img": "assets/recipes/miracle-feast-claypot-soup.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Canh Thố"
     },
     {
       "name": "Miracle Feast Dessert Tower",
@@ -2883,7 +2986,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-dessert-tower.webp"
+      "img": "assets/recipes/miracle-feast-dessert-tower.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Tháp Tráng Miệng"
     },
     {
       "name": "Miracle Feast Golden Fry Bowl",
@@ -2893,7 +2997,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-golden-fry-bowl.webp"
+      "img": "assets/recipes/miracle-feast-golden-fry-bowl.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Tô Xiên Chiên"
     },
     {
       "name": "Miracle Feast Mega Skewer",
@@ -2903,7 +3008,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-mega-skewer.webp"
+      "img": "assets/recipes/miracle-feast-mega-skewer.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Xiên Nướng Lớn"
     },
     {
       "name": "Miracle Feast Stew",
@@ -2913,7 +3019,8 @@ window.PETIT_PLANET_DATA = {
       "strength": 180,
       "effect": "",
       "lovedBy": "",
-      "img": "assets/recipes/miracle-feast-stew.webp"
+      "img": "assets/recipes/miracle-feast-stew.webp",
+      "viName": "Đại Tiệc Kỳ Tích - Nồi Hầm Lớn"
     },
     {
       "name": "Mysterious Baked Treat",
@@ -2961,7 +3068,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Đổng Cờ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Blackspot Tuskfish",
@@ -2977,7 +3087,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Mó Cát",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 197 · ★★ 217 · ★★★ 256"
     },
     {
       "name": "Silver Pomfret",
@@ -2993,7 +3106,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Chim Trắng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Longtail Butterfly Ray",
@@ -3009,7 +3125,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Đuối Bướm Đuôi Hoa",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 177 · ★★ 195 · ★★★ 230",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước, Đảo Đường Đi, Đảo Sóng Tuyết, Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Regal Tang",
@@ -3025,7 +3145,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Nẻ Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 44 · ★★ 48 · ★★★ 57",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước, Đảo Đường Đi, Đảo Sóng Tuyết, Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Blue Blanquillo",
@@ -3041,7 +3165,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Blanquillo Sọc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 31 · ★★ 34 · ★★★ 40",
+      "islets": "Đảo Lửa Đêm, Đảo Sóng Tuyết, Đảo Hũ Nhỏ"
     },
     {
       "name": "Moonfish",
@@ -3057,7 +3185,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Mặt Trăng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 189 · ★★ 208 · ★★★ 246"
     },
     {
       "name": "Emperor Angelfish",
@@ -3073,7 +3204,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Thiên Thần Hoàng Đế",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Large Yellow Croaker",
@@ -3089,7 +3223,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Đù Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước, Đảo Đường Đi, Đảo Sóng Tuyết, Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Sardine",
@@ -3105,7 +3243,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mòi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 15 · ★★ 17 · ★★★ 19"
     },
     {
       "name": "Pink Square Anthias",
@@ -3121,7 +3262,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Hexia",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thia Hồng",
+      "distribution": "Hexia",
+      "starPrice": "★ 45 · ★★ 50 · ★★★ 58"
     },
     {
       "name": "Ornate Angelfish",
@@ -3137,7 +3281,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thần Tiên Xinh Đẹp",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 189 · ★★ 208 · ★★★ 246"
     },
     {
       "name": "Bluelined Angelfish",
@@ -3153,7 +3300,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Hexia",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Thiên Thần Vằn Xanh",
+      "distribution": "Hexia",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Bay Salmon",
@@ -3169,7 +3319,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Chinook",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "Small Yellow Croaker",
@@ -3185,7 +3338,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Lù Đù Vàng Nhỏ",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Blue Trim Parrotfish",
@@ -3201,7 +3357,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Vẹt Chấm Xanh",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước"
     },
     {
       "name": "Red-Breasted Wrasse",
@@ -3217,7 +3377,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bàng Chài Ngực Đỏ",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 40 · ★★ 44 · ★★★ 52",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước"
     },
     {
       "name": "Royal Angelfish",
@@ -3233,7 +3397,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Thiên Thần Hoàng Gia",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước"
     },
     {
       "name": "Leopard Whipray",
@@ -3249,7 +3417,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Đuối Da Báo",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 122 · ★★ 134 · ★★★ 159",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước"
     },
     {
       "name": "Blue Tang",
@@ -3265,7 +3437,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Đuôi Gai Vây Xanh",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 44 · ★★ 48 · ★★★ 57",
+      "islets": "Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Anchovy",
@@ -3281,7 +3457,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Taffeh",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Cơm",
+      "distribution": "Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Red Hind",
@@ -3297,7 +3476,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Taffeh",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Mú Đốm",
+      "distribution": "Taffeh",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Four-Line Wrasse",
@@ -3313,7 +3495,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bàng Chài Bốn Sọc",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Yellowfin Tuna",
@@ -3329,7 +3515,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Ngừ Vây Vàng",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234",
+      "islets": "Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Rainbow Parrotfish",
@@ -3345,7 +3535,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Vẹt Cầu Vồng",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 168 · ★★ 185 · ★★★ 218"
     },
     {
       "name": "Whiptail Stingray",
@@ -3361,7 +3554,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Đuối Đuôi Roi",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234",
+      "islets": "Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Yellow Boxfish",
@@ -3377,7 +3574,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bò Hòm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Milkfish",
@@ -3393,7 +3593,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Măng Sữa",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Clownfish",
@@ -3409,7 +3612,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Hề",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước, Đảo Đường Đi, Đảo Sóng Tuyết, Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Barred Spinefoot",
@@ -3425,7 +3632,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Dìa Hai Sọc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 40 · ★★ 44 · ★★★ 52",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước, Đảo Đường Đi, Đảo Sóng Tuyết, Đảo Bến Cảng, Đảo Hũ Nhỏ"
     },
     {
       "name": "Giant Bluefin Tuna",
@@ -3441,7 +3652,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Ngừ Vây Xanh",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 185 · ★★ 204 · ★★★ 240"
     },
     {
       "name": "Fairy Basslet",
@@ -3457,7 +3671,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thia Hoàng Gia",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234",
+      "islets": "Đảo Lửa Đêm, Đảo Cối Nước"
     },
     {
       "name": "Turbot",
@@ -3473,7 +3691,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bơn Sao",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "Gray Angelfish",
@@ -3489,7 +3710,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Thần Tiên Vân Cung",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 17 · ★★ 19 · ★★★ 22"
     },
     {
       "name": "Largetooth Flounder",
@@ -3505,7 +3729,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bơn Răng To",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "Unicorn Sole",
@@ -3521,7 +3748,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bơn Sọc Sừng",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "Orangeback Fairy-Wrasse",
@@ -3537,7 +3767,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bàng Chài Tiên Ngũ Sắc",
+      "distribution": "Hexia",
+      "starPrice": "★ 206 · ★★ 227 · ★★★ 268"
     },
     {
       "name": "Cod",
@@ -3553,7 +3786,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Tuyết",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 43 · ★★ 47 · ★★★ 56"
     },
     {
       "name": "Seagrass Wrasse",
@@ -3569,7 +3805,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bàng Chài Cỏ Biển",
+      "distribution": "Taffeh",
+      "starPrice": "★ 184 · ★★ 202 · ★★★ 239"
     },
     {
       "name": "Yellowfin Seabream",
@@ -3585,7 +3824,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Tráp Chân Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 15 · ★★ 17 · ★★★ 19"
     },
     {
       "name": "Ocean Sunfish",
@@ -3601,7 +3843,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Thái Dương",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 182 · ★★ 200 · ★★★ 237"
     },
     {
       "name": "Tiger Puffer",
@@ -3617,7 +3862,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Nóc Hổ",
+      "distribution": "Hexia",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "Snowflake Moray",
@@ -3633,7 +3881,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Lịch Hoa To",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 34 · ★★ 37 · ★★★ 44"
     },
     {
       "name": "Pinktail Triggerfish",
@@ -3649,7 +3900,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bò Đuôi Hồng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Brown-Marbled Grouper",
@@ -3665,7 +3920,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Mú Cọp",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 20 · ★★ 22 · ★★★ 26",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Yellowback Demoiselle",
@@ -3681,7 +3940,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thia Xanh Cánh Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Round Ribbontail Ray",
@@ -3697,7 +3959,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Đuối Đốm Đen",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 190 · ★★ 209 · ★★★ 247",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Peacock Flounder",
@@ -3713,7 +3979,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bơn Công",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 166 · ★★ 183 · ★★★ 216",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Bluefin Tuna",
@@ -3729,7 +3999,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Ngừ Lưng Sẫm",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 220 · ★★ 242 · ★★★ 286",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Sheepshead Wrasse",
@@ -3745,7 +4019,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Bàng Chài Đầu Cừu Vàng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 192 · ★★ 211 · ★★★ 250",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Peppermint Angelfish",
@@ -3761,7 +4039,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Hexia",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thiên Thần Bạc Hà Đỏ",
+      "distribution": "Hexia",
+      "starPrice": "★ 190 · ★★ 209 · ★★★ 247"
     },
     {
       "name": "Bluecheek Butterflyfish",
@@ -3777,7 +4058,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Taffeh",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bướm Vàng",
+      "distribution": "Taffeh",
+      "starPrice": "★ 156 · ★★ 172 · ★★★ 203"
     },
     {
       "name": "Black-Saddled Coral Grouper",
@@ -3793,7 +4077,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mú Vân Hoàng Đế",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 162 · ★★ 178 · ★★★ 211"
     },
     {
       "name": "Smallscale Toothfish",
@@ -3809,7 +4096,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Răng Chó Vảy Nhỏ",
+      "distribution": "Taffeh",
+      "starPrice": "★ 34 · ★★ 37 · ★★★ 44"
     },
     {
       "name": "Red Stingray",
@@ -3825,7 +4115,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Đuối Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Leopard Coral Grouper",
@@ -3841,7 +4134,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mú Đỏ Sao Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "King Salmon",
@@ -3857,7 +4153,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Vua",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Orangeside Triggerfish",
@@ -3873,7 +4173,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bò Sườn Vàng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 39 · ★★ 43 · ★★★ 51",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Half-And-Half Chromis",
@@ -3889,7 +4193,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thia Hai Màu",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Leopard Flounder",
@@ -3905,7 +4213,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bơn Báo",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Peacock Sole",
@@ -3921,7 +4233,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Lưỡi Trâu Hoa Báo",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 41 · ★★ 45 · ★★★ 53",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Bluespotted Ribbontail Ray",
@@ -3937,7 +4253,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Biển",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Đuối Đốm Xanh",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Đường Đi, Đảo Sóng Tuyết"
     },
     {
       "name": "Whitetail Dascyllus",
@@ -3953,7 +4273,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Thia Đồng Tiền Sọc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Golden Pinecone Fish",
@@ -3969,7 +4292,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Hexia",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Quả Thông Vàng",
+      "distribution": "Hexia",
+      "starPrice": "★ 30 · ★★ 33 · ★★★ 39"
     },
     {
       "name": "Spiny Hatchetfish",
@@ -3985,7 +4311,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Ánh Nến",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 44 · ★★ 48 · ★★★ 57"
     },
     {
       "name": "Canary Wrasse",
@@ -4001,7 +4330,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mó Chuối",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Leatherjacket Fish",
@@ -4017,7 +4349,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Taffeh",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Bò Da",
+      "distribution": "Taffeh",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Grass Carp",
@@ -4033,7 +4368,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Trắm Cỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "Mosquitofish",
@@ -4049,7 +4387,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Muỗi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 15 · ★★ 17 · ★★★ 19"
     },
     {
       "name": "Bluegill",
@@ -4065,7 +4406,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mặt Trời",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47",
+      "islets": "Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ và 6 đảo khác"
     },
     {
       "name": "Black Carp",
@@ -4081,7 +4426,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Hexia",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Trắm Đen",
+      "distribution": "Hexia",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Shadow Bass",
@@ -4097,7 +4445,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Vược Bóng Tối",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 39 · ★★ 43 · ★★★ 51",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Sóng Tuyết, Đảo Bờ Đêm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Sockeye Salmon",
@@ -4113,7 +4465,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 130 · ★★ 143 · ★★★ 169",
+      "islets": "Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ và 6 đảo khác"
     },
     {
       "name": "Black Tilapia",
@@ -4129,7 +4485,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Rô Phi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "Red Tilapia",
@@ -4145,7 +4504,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Diêu Hồng",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Phoenix Barb",
@@ -4161,7 +4523,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Bỗng",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 41 · ★★ 45 · ★★★ 53",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước"
     },
     {
       "name": "Piranha",
@@ -4177,7 +4543,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Taffeh",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Hổ",
+      "distribution": "Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Orange-Blotched Pacu",
@@ -4193,7 +4562,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Pacu Bạo Chúa",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 183 · ★★ 201 · ★★★ 238",
+      "islets": "Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Thác Cao, Đảo Gai Xương Rồng, Đảo Bình Gốm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Hooksnout Carp",
@@ -4209,7 +4582,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Chép Mõm Móc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Light's Bitterling",
@@ -4225,7 +4601,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bươm Ngũ Sắc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "River Tonguesole",
@@ -4241,7 +4620,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Bơn Nước Ngọt",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 146 · ★★ 161 · ★★★ 190"
     },
     {
       "name": "Dwarf Snakehead",
@@ -4257,7 +4639,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "sea",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Lóc Suối",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 160 · ★★ 176 · ★★★ 208",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước"
     },
     {
       "name": "Red-Striped Perch",
@@ -4273,7 +4659,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Quế Đốm Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước, Đảo Dâu Tuyết, Đảo Suối Tuyết và 10 đảo khác"
     },
     {
       "name": "Spined Loach",
@@ -4289,7 +4679,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Chạch Hoa",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Sóng Tuyết, Đảo Bờ Đêm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Electric Yellow Cichlid",
@@ -4305,7 +4699,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Ali Vàng Đen",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Hummingbird Tetra",
@@ -4321,7 +4718,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Tetra Bảy Màu",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Vườn Trái Cây, Đảo Thác Cao, Đảo Gai Xương Rồng, Đảo Bình Gốm"
     },
     {
       "name": "Royal Tetra",
@@ -4337,7 +4738,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Tetra Độc Dược",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 161 · ★★ 177 · ★★★ 209",
+      "islets": "Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Thác Cao, Đảo Gai Xương Rồng, Đảo Bình Gốm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Arapaima",
@@ -4353,7 +4758,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Hải Tượng Long",
+      "distribution": "Taffeh",
+      "starPrice": "★ 153 · ★★ 168 · ★★★ 199"
     },
     {
       "name": "Goldfish",
@@ -4369,7 +4777,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Diếc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 17 · ★★ 19 · ★★★ 22"
     },
     {
       "name": "Pond Smelt",
@@ -4385,7 +4796,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Smelt Ao",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Chum Salmon",
@@ -4401,7 +4815,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Chum",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "Noodlefish",
@@ -4417,7 +4834,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Ngần",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Red Garra",
@@ -4433,7 +4854,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Garra",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 20 · ★★ 22 · ★★★ 26",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Silver Arowana",
@@ -4449,7 +4874,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Ngân Long",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 152 · ★★ 167 · ★★★ 198",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Giant Freshwater Stingray",
@@ -4465,7 +4894,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Đuối Nước Ngọt Khổng Lồ",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 173 · ★★ 190 · ★★★ 225",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Zebrafish",
@@ -4481,7 +4914,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Ngựa Vằn",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 43 · ★★ 47 · ★★★ 56"
     },
     {
       "name": "Whitespotted Pike",
@@ -4497,7 +4933,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Pike Đốm Trắng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 174 · ★★ 191 · ★★★ 226",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Blackspotted Pike",
@@ -4513,7 +4953,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Pike Đốm Đen",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 191 · ★★ 210 · ★★★ 248",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Silver Pacu",
@@ -4529,7 +4973,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Pacu Bạc",
+      "distribution": "Taffeh",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Gold Leopard Dojo Loach",
@@ -4545,7 +4992,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Chạch Kẹo Đốm",
+      "distribution": "Hexia",
+      "starPrice": "★ 39 · ★★ 43 · ★★★ 51"
     },
     {
       "name": "Spaghetti Eel",
@@ -4561,7 +5011,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Lươn Spaghetti Đầu To",
+      "distribution": "Đặc Sản Đảo Sao",
+      "starPrice": "★ 185 · ★★ 204 · ★★★ 240"
     },
     {
       "name": "Sweetfish",
@@ -4577,7 +5030,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Hương",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Mint Tetra",
@@ -4593,7 +5049,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mint Tetra",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 45 · ★★ 50 · ★★★ 58",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Burton's Mouthbrooder",
@@ -4609,7 +5069,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Burton Ấp Miệng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Lyretail Killifish",
@@ -4625,7 +5089,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Killi Đuôi Lia",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Redfin Pickerel",
@@ -4641,7 +5109,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Chó Vây Đỏ",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 42 · ★★ 46 · ★★★ 55",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Shiro Utsuri Koi",
@@ -4657,7 +5129,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Koi Shiro Utsuri",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Argus Snakehead",
@@ -4673,7 +5149,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Chuối Hoa",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 40 · ★★ 44 · ★★★ 52",
+      "islets": "Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Hồ Nhỏ, Đảo Suối Thông, Đảo Sóng Tuyết, Đảo Trạm Tuyết"
     },
     {
       "name": "Target Puffer",
@@ -4689,7 +5169,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Nóc Lùn",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Golden Puffer",
@@ -4705,7 +5188,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Nóc Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Neon Tetra",
@@ -4721,7 +5207,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Taffeh",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Neon",
+      "distribution": "Taffeh",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Rainbow Trout",
@@ -4737,7 +5226,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Vân",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Golden Rainbow Trout",
@@ -4753,7 +5245,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Vân Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234"
     },
     {
       "name": "Speckled Peacock Bass",
@@ -4769,7 +5264,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hoàng Bảo Yến",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Thác Cao, Đảo Gai Xương Rồng, Đảo Bình Gốm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Blue Neon Cichlid",
@@ -4785,7 +5284,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Cichlid Công Xanh Neon",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 141 · ★★ 155 · ★★★ 183",
+      "islets": "Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Thác Cao, Đảo Gai Xương Rồng, Đảo Bình Gốm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Red-Spotted Loach",
@@ -4801,7 +5304,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Chạch Kim Cương Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Yellow Dappled Koi",
@@ -4817,7 +5323,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Koi Asagi Vằn Cam",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 34 · ★★ 37 · ★★★ 44"
     },
     {
       "name": "Alligator Gar",
@@ -4833,7 +5342,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Hỏa Tiễn Mõm Sấu",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 152 · ★★ 167 · ★★★ 198"
     },
     {
       "name": "Obscure Pufferfish",
@@ -4849,7 +5361,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Nóc Vân Đậm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Rainbow Shiner",
@@ -4865,7 +5380,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Bảo Liên Đăng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 40 · ★★ 44 · ★★★ 52"
     },
     {
       "name": "Sharpbelly",
@@ -4881,7 +5399,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Mương",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Taimen",
@@ -4897,7 +5418,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "mountain_lake",
       "galaxy": "Hexia",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Taimen",
+      "distribution": "Hexia",
+      "starPrice": "★ 220 · ★★ 242 · ★★★ 286"
     },
     {
       "name": "Obscure Snakehead",
@@ -4913,7 +5437,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Lóc Châu Phi",
+      "distribution": "Taffeh",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234"
     },
     {
       "name": "Calico Koi",
@@ -4929,7 +5456,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Koi Calico",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước"
     },
     {
       "name": "Red-Line Torpedo Barb",
@@ -4945,7 +5476,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Hexia",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Tên Lửa",
+      "distribution": "Hexia",
+      "starPrice": "★ 43 · ★★ 47 · ★★★ 56"
     },
     {
       "name": "Rice Fish",
@@ -4961,7 +5495,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Gạo Nhật Bản",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước, Đảo Dâu Tuyết, Đảo Suối Tuyết và 10 đảo khác"
     },
     {
       "name": "White Cloud Minnow",
@@ -4977,7 +5515,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Hexia",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Kim Tơ",
+      "distribution": "Hexia",
+      "starPrice": "★ 31 · ★★ 34 · ★★★ 40"
     },
     {
       "name": "Golden Wonder Killifish",
@@ -4993,7 +5534,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Killi Vàng",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 39 · ★★ 43 · ★★★ 51",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước"
     },
     {
       "name": "Giant Snakehead",
@@ -5009,7 +5554,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Lóc Bông",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 167 · ★★ 184 · ★★★ 217",
+      "islets": "Đảo Đêm Rừng Tre, Đảo Vườn Tỏi, Đảo Giữa Hồ, Đảo Cối Nước"
     },
     {
       "name": "Oscar",
@@ -5025,7 +5574,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Taffeh",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Tai Tượng Da Beo",
+      "distribution": "Taffeh",
+      "starPrice": "★ 40 · ★★ 44 · ★★★ 52"
     },
     {
       "name": "Blackfin Pearlfish",
@@ -5041,7 +5593,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Ngọc Trai Đen",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43",
+      "islets": "Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Thác Cao, Đảo Gai Xương Rồng, Đảo Bình Gốm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Ropefish",
@@ -5057,7 +5613,11 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Tiểu đảo Starsea",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Rắn Cỏ",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 173 · ★★ 190 · ★★★ 225",
+      "islets": "Đảo Bờ Đêm, Đảo Hũ Nhỏ"
     },
     {
       "name": "Kaluga",
@@ -5073,7 +5633,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "XL",
-      "sizeLabel": "Bóng Rất Lớn (XL)"
+      "sizeLabel": "Bóng Rất Lớn (XL)",
+      "viName": "Cá Tầm Kaluga",
+      "distribution": "Hexia",
+      "starPrice": "★ 197 · ★★ 217 · ★★★ 256"
     },
     {
       "name": "Fire Eel",
@@ -5089,7 +5652,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Chung (Mọi đảo)",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Chạch Lửa",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45"
     },
     {
       "name": "Rose Danio",
@@ -5105,7 +5671,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "lowland_lake",
       "galaxy": "Hexia",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Sọc Ngựa Hồng",
+      "distribution": "Hexia",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Redmoon Snakehead",
@@ -5121,7 +5690,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "M",
-      "sizeLabel": "Bóng Vừa (M)"
+      "sizeLabel": "Bóng Vừa (M)",
+      "viName": "Cá Lóc Mặt Trăng Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234"
     },
     {
       "name": "Eel Loach",
@@ -5137,7 +5709,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "S",
-      "sizeLabel": "Bóng Nhỏ (S)"
+      "sizeLabel": "Bóng Nhỏ (S)",
+      "viName": "Cá Chạch Rắn",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Cherry Salmon",
@@ -5153,7 +5728,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Masu Anh Đào",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "River Trout",
@@ -5169,7 +5747,10 @@ window.PETIT_PLANET_DATA = {
       "locCat": "river",
       "galaxy": "Nước ngọt",
       "sizeTier": "L",
-      "sizeLabel": "Bóng Lớn (L)"
+      "sizeLabel": "Bóng Lớn (L)",
+      "viName": "Cá Hồi Nước Ngọt",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 170 · ★★ 187 · ★★★ 221"
     }
   ],
   "bugs": [
@@ -5185,7 +5766,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sea-cactus.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Xương Rồng Biển",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 52 · ★★ 57 · ★★★ 68"
     },
     {
       "name": "Langoustine",
@@ -5199,7 +5783,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/langoustine.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Tôm Càng Biển",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78"
     },
     {
       "name": "Three-Spot Swimming Crab",
@@ -5213,7 +5800,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/three-spot-swimming-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Ghẹ Ba Chấm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78"
     },
     {
       "name": "Crystal Crab",
@@ -5227,7 +5817,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/crystal-crab.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Cua Pha Lê",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 68 · ★★ 75 · ★★★ 88",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Electric Blue Hermit Crab",
@@ -5241,7 +5835,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/electric-blue-hermit-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Ốc Mượn Hồn Xanh Điện",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Melo Melo",
@@ -5255,7 +5853,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/melo-melo.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ốc Giác",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 220 · ★★ 242 · ★★★ 286"
     },
     {
       "name": "Bubble-Tip Anemone",
@@ -5269,7 +5870,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bubble-tip-anemone.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Hải Quỳ Bong Bóng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 25 · ★★ 28 · ★★★ 32"
     },
     {
       "name": "Purple Reef Lobster",
@@ -5283,7 +5887,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/purple-reef-lobster.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Tôm Hùm Rạn San Hô Tím",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 173 · ★★ 190 · ★★★ 225"
     },
     {
       "name": "Royal Cloak Scallop",
@@ -5297,7 +5904,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/royal-cloak-scallop.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Sò Điệp Sơn Dầu",
+      "distribution": "Taffeh",
+      "starPrice": "★ 65 · ★★ 72 · ★★★ 84"
     },
     {
       "name": "Sea Pineapple",
@@ -5311,7 +5921,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sea-pineapple.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Dứa Biển",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 25 · ★★ 28 · ★★★ 32"
     },
     {
       "name": "Strawberry Crab",
@@ -5325,7 +5938,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/strawberry-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Cua Dâu Tây",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 59 · ★★ 65 · ★★★ 77"
     },
     {
       "name": "Blue Crab",
@@ -5339,7 +5955,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Cua Càng Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 23 · ★★ 25 · ★★★ 30"
     },
     {
       "name": "Brown Crab",
@@ -5353,7 +5972,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/brown-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Cua Hoàng Đạo",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78"
     },
     {
       "name": "Milky Fiddler Crab",
@@ -5367,7 +5989,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/milky-fiddler-crab.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Còng Trắng",
+      "distribution": "Hexia",
+      "starPrice": "★ 58 · ★★ 64 · ★★★ 75"
     },
     {
       "name": "Red Spiny Lobster",
@@ -5381,7 +6006,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-spiny-lobster.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Tôm Hùm Gai Đỏ",
+      "distribution": "Hexia",
+      "starPrice": "★ 220 · ★★ 242 · ★★★ 286"
     },
     {
       "name": "Green Rock Lobster",
@@ -5395,7 +6023,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/green-rock-lobster.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Tôm Hùm Đá",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 197 · ★★ 217 · ★★★ 256"
     },
     {
       "name": "Spear Lobster",
@@ -5409,7 +6040,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/spear-lobster.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Tôm Hùm Kiếm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78"
     },
     {
       "name": "Argus Spiny Lobster",
@@ -5423,7 +6057,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/argus-spiny-lobster.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Tôm Hùm Gai",
+      "distribution": "Taffeh",
+      "starPrice": "★ 228 · ★★ 251 · ★★★ 296"
     },
     {
       "name": "Keeltail Mantis Shrimp",
@@ -5437,7 +6074,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/keeltail-mantis-shrimp.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Tôm Tích Đuôi Sống Kiếm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 65 · ★★ 72 · ★★★ 84"
     },
     {
       "name": "Whiteleg Shrimp",
@@ -5451,7 +6091,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/whiteleg-shrimp.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Tôm Thẻ Chân Trắng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 25 · ★★ 28 · ★★★ 32",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Calling Fiddler Crab",
@@ -5465,7 +6109,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/calling-fiddler-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Dã Tràng Xấu Xí",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 25 · ★★ 28 · ★★★ 32",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Stained Collector Urchin",
@@ -5479,7 +6127,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/stained-collector-urchin.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Nhum Biển Đốm",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 21 · ★★ 23 · ★★★ 27",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Giant Isopod",
@@ -5493,7 +6145,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-isopod.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Bọ Biển Khổng Lồ",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 222 · ★★ 244 · ★★★ 289",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Round Bald Crab",
@@ -5507,7 +6163,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/round-bald-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Cua Đầu Hói Béo Ú",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 198 · ★★ 218 · ★★★ 257",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Tuberculate Pebble Crab",
@@ -5521,7 +6181,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/tuberculate-pebble-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Cua Đá Sần Sùi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 25 · ★★ 28 · ★★★ 32"
     },
     {
       "name": "Razor Clam",
@@ -5535,7 +6198,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/razor-clam.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Ốc Móng Tay",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 25 · ★★ 28 · ★★★ 32"
     },
     {
       "name": "Green Abalone",
@@ -5549,7 +6215,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/green-abalone.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bào Ngư Hoàng Kim",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 68 · ★★ 75 · ★★★ 88",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Red Swimming Crab",
@@ -5563,7 +6233,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-swimming-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Ghẹ Nhung",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Calico Box Crab",
@@ -5577,7 +6251,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/calico-box-crab.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Cua Cúm Núm",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Deep-Sea Clawed Lobster",
@@ -5591,7 +6269,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/deep-sea-clawed-lobster.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Tôm Càng Biển Giả",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 59 · ★★ 65 · ★★★ 77",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Regal Thorny Oyster",
@@ -5605,7 +6287,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/regal-thorny-oyster.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Hàu Gai",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78",
+      "islets": "Đảo Bãi Biển, Đảo Tôm Hùm"
     },
     {
       "name": "Blue Lobster",
@@ -5619,7 +6305,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-lobster.webp",
       "location": "Bờ biển / Bãi cát",
       "locCat": "shore",
-      "galaxy": "Bờ biển"
+      "galaxy": "Bờ biển",
+      "viName": "Tôm Hùm Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78"
     },
     {
       "name": "Golden Mantis Shrimp",
@@ -5633,7 +6322,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-mantis-shrimp.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Tôm Tít Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 60 · ★★ 66 · ★★★ 78"
     },
     {
       "name": "Sand Striker",
@@ -5647,7 +6339,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sand-striker.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Sâu Bobbit",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 191 · ★★ 210 · ★★★ 248"
     },
     {
       "name": "Skeleton Panda Sea Squirt",
@@ -5661,7 +6356,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/skeleton-panda-sea-squirt.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Hải Tiêu Gấu Trúc Xương",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 220 · ★★ 242 · ★★★ 286"
     },
     {
       "name": "Common Tiger",
@@ -5675,7 +6373,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/common-tiger.webp",
       "location": "Bay trên đồng cỏ / Hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Hổ Vằn",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Five-Bar Swordtail",
@@ -5689,7 +6390,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/five-bar-swordtail.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Phượng Cánh Kiếm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "Firefly",
@@ -5703,7 +6407,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/firefly.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Đom Đóm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Crimson Tip",
@@ -5717,7 +6424,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/crimson-tip.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Đầu Cánh Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Azure Metallic Hedge Blue",
@@ -5731,7 +6441,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/azure-metallic-hedge-blue.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Xanh Thiên Thanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ và 13 đảo khác"
     },
     {
       "name": "Common Bluebottle",
@@ -5745,7 +6459,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/common-bluebottle.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Phượng Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ và 13 đảo khác"
     },
     {
       "name": "Aurora Swallowtail",
@@ -5759,7 +6477,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/aurora-swallowtail.webp",
       "location": "Bay trên không / Hoa",
       "locCat": "air_flower",
-      "galaxy": "Hexia"
+      "galaxy": "Hexia",
+      "viName": "Bướm Phượng Cực Quang",
+      "distribution": "Hexia",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234"
     },
     {
       "name": "Constable Butterfly",
@@ -5773,7 +6494,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/constable-butterfly.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Điện",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 122 · ★★ 134 · ★★★ 159"
     },
     {
       "name": "Jade Baron",
@@ -5787,7 +6511,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/jade-baron.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Ngọc Baron",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 133 · ★★ 146 · ★★★ 173"
     },
     {
       "name": "Redbase Jezebel",
@@ -5801,7 +6528,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/redbase-jezebel.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Loang Báo Hỷ",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 13 · ★★ 14 · ★★★ 17"
     },
     {
       "name": "Sixbar Swordtail",
@@ -5815,7 +6545,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sixbar-swordtail.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Kiếm Thăng Thiên",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 18 · ★★ 20 · ★★★ 23"
     },
     {
       "name": "Empress Butterfly",
@@ -5829,7 +6562,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/empress-butterfly.webp",
       "location": "Vườn hoa / Bụi cỏ",
       "locCat": "grass_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Nữ Hoàng",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ"
     },
     {
       "name": "Helena Morpho",
@@ -5843,7 +6580,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/helena-morpho.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Morpho Xanh",
+      "distribution": "Taffeh",
+      "starPrice": "★ 185 · ★★ 204 · ★★★ 240"
     },
     {
       "name": "Red False Acraea",
@@ -5857,7 +6597,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-false-acraea.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Giả Ngọc Hiếm Đỏ",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 45 · ★★ 50 · ★★★ 58",
+      "islets": "Đảo Khu Mỏ, Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Hàng Rào, Đảo Gai Xương Rồng, Đảo Dạ Trùng"
     },
     {
       "name": "Owl Butterfly",
@@ -5871,7 +6615,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/owl-butterfly.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Cú",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 164 · ★★ 180 · ★★★ 213",
+      "islets": "Đảo Bờ Đêm, Đảo Dạ Trùng"
     },
     {
       "name": "Squeaking Silkmoth",
@@ -5885,7 +6633,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/squeaking-silkmoth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Nhật Lụa",
+      "distribution": "Hexia",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45"
     },
     {
       "name": "Hummingbird Hawkmoth",
@@ -5899,7 +6650,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/hummingbird-hawkmoth.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Chim Ruồi",
+      "distribution": "Hexia",
+      "starPrice": "★ 159 · ★★ 175 · ★★★ 207"
     },
     {
       "name": "Red-Necked Longhorn Beetle",
@@ -5913,7 +6667,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/red-necked-longhorn-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Xén Tóc Cổ Đỏ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Blue Riverdamselfly",
@@ -5927,7 +6684,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-riverdamselfly.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Kim Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Common Flangetail",
@@ -5941,7 +6701,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/common-flangetail.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Hổ Bá Vương",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 41 · ★★ 45 · ★★★ 53",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ"
     },
     {
       "name": "Common Red Stag Beetle",
@@ -5955,7 +6719,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/common-red-stag-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Kẹp Kìm Đỏ Hai Đốm",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ"
     },
     {
       "name": "Small Tortoiseshell",
@@ -5969,7 +6737,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/small-tortoiseshell.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Tầm Ma",
+      "distribution": "Hexia",
+      "starPrice": "★ 17 · ★★ 19 · ★★★ 22"
     },
     {
       "name": "Giant Helicopter Damselfly",
@@ -5983,7 +6754,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-helicopter-damselfly.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Kim Khổng Lồ",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Giant Flower Beetle",
@@ -5997,7 +6771,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-flower-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Hung Hoa",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Khu Mỏ, Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Hàng Rào, Đảo Gai Xương Rồng, Đảo Dạ Trùng"
     },
     {
       "name": "Ghostly Silkmoth",
@@ -6011,7 +6789,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/ghostly-silkmoth.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Ma",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Bờ Đêm, Đảo Dạ Trùng"
     },
     {
       "name": "Savagei Stag Beetle",
@@ -6025,7 +6807,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/savagei-stag-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Savagei",
+      "distribution": "Taffeh",
+      "starPrice": "★ 169 · ★★ 186 · ★★★ 220"
     },
     {
       "name": "Spider Wasp",
@@ -6039,7 +6824,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/spider-wasp.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Nhện",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Morgan's Sphinx Moth",
@@ -6053,7 +6841,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/morgans-sphinx-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Diều Hâu",
+      "distribution": "Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Woolly Aphid",
@@ -6067,7 +6858,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/woolly-aphid.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Rệp Len Tuyết",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 12 · ★★ 13 · ★★★ 16"
     },
     {
       "name": "Snowy Window Firefly",
@@ -6081,7 +6875,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/snowy-window-firefly.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Đom Đóm Tuyết Sừng Cưa",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 42 · ★★ 46 · ★★★ 55"
     },
     {
       "name": "Stinky Giant Mountain Ant",
@@ -6095,7 +6892,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/stinky-giant-mountain-ant.webp",
       "location": "Vùng núi / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Núi"
+      "galaxy": "Núi",
+      "viName": "Kiến Núi Hôi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 199 · ★★ 219 · ★★★ 259"
     },
     {
       "name": "Great Purple Hairstreak",
@@ -6109,7 +6909,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/great-purple-hairstreak.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Xanh Lục Bảo",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Pale Grass Blue",
@@ -6123,7 +6927,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/pale-grass-blue.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Xanh Cỏ Nhạt",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 12 · ★★ 13 · ★★★ 16",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Golden Emperor Moth",
@@ -6137,7 +6945,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/golden-emperor-moth.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Báo Vàng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Kabuto Beetle",
@@ -6151,7 +6963,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/kabuto-beetle.webp",
       "location": "Thân cây (Tree Trunk)",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Kabuto",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ và 13 đảo khác"
     },
     {
       "name": "Oleander Hawk Moth",
@@ -6165,7 +6981,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/oleander-hawk-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Trúc Đào",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 34 · ★★ 37 · ★★★ 44"
     },
     {
       "name": "Silk Moth",
@@ -6179,7 +6998,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/silk-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Tằm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "Unicolored Scarab Beetle",
@@ -6193,7 +7015,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/unicolored-scarab-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Hoa Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Indigo Beetle",
@@ -6207,7 +7032,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/indigo-beetle.webp",
       "location": "Thân cây / Bụi cây",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Chàm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 12 · ★★ 13 · ★★★ 16"
     },
     {
       "name": "Elephant Hawk Moth",
@@ -6221,7 +7049,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/elephant-hawk-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Diều Hâu Voi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "Milu Stag Beetle",
@@ -6235,7 +7066,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/milu-stag-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Sừng Hươu",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 40 · ★★ 44 · ★★★ 52"
     },
     {
       "name": "Jewel Beetle",
@@ -6249,7 +7083,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/jewel-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Ánh Kim",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45"
     },
     {
       "name": "Moon Moth",
@@ -6263,7 +7100,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/moon-moth.webp",
       "location": "Trong hang (Cave)",
       "locCat": "cave",
-      "galaxy": "Hang động"
+      "galaxy": "Hang động",
+      "viName": "Ngài Đuôi Dài",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 153 · ★★ 168 · ★★★ 199"
     },
     {
       "name": "Veil Hook Moth",
@@ -6277,7 +7117,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/veil-hook-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Móc Màn",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 146 · ★★ 161 · ★★★ 190"
     },
     {
       "name": "Green Flat-Horned Leaf Beetle",
@@ -6291,7 +7134,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/green-flat-horned-leaf-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Ăn Lá Xanh",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 42 · ★★ 46 · ★★★ 55",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ"
     },
     {
       "name": "Metallic Wood-Boring Beetle",
@@ -6305,7 +7152,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/metallic-wood-boring-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Kim Loại",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Khu Mỏ, Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Hàng Rào, Đảo Gai Xương Rồng, Đảo Dạ Trùng"
     },
     {
       "name": "Goliath Beetle",
@@ -6319,7 +7170,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/goliath-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Goliath",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 44 · ★★ 48 · ★★★ 57",
+      "islets": "Đảo Khu Mỏ, Đảo Bờ Đêm, Đảo Vườn Trái Cây, Đảo Hàng Rào, Đảo Gai Xương Rồng, Đảo Dạ Trùng"
     },
     {
       "name": "Green Tortoise Beetle",
@@ -6333,7 +7188,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/green-tortoise-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Rùa Đồng Tiền Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ và 13 đảo khác"
     },
     {
       "name": "Rimmed Window Firefly",
@@ -6347,7 +7206,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rimmed-window-firefly.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Đom Đóm Cửa Sổ Viền Cam",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Rosalia Longhorn Beetle",
@@ -6361,7 +7223,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/rosalia-longhorn-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Xén Tóc Xanh",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 194 · ★★ 213 · ★★★ 252"
     },
     {
       "name": "Satin Moth",
@@ -6375,7 +7240,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/satin-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Satin",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Giant Hornet",
@@ -6389,7 +7257,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-hornet.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Vò Vẽ",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 13 · ★★ 14 · ★★★ 17",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Gold-Spotted Flower Chafer",
@@ -6403,7 +7275,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/gold-spotted-flower-chafer.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Hung Đốm Vàng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Ground Beetle",
@@ -6417,7 +7293,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/ground-beetle.webp",
       "location": "Đồng cỏ (Grassland)",
       "locCat": "grass_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Đất",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 15 · ★★ 17 · ★★★ 19"
     },
     {
       "name": "Forest Caterpillar Hunter",
@@ -6431,7 +7310,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/forest-caterpillar-hunter.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Săn Sâu Bướm",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 178 · ★★ 196 · ★★★ 231",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ và 13 đảo khác"
     },
     {
       "name": "Six-Spot Ground Beetle",
@@ -6445,7 +7328,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/six-spot-ground-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Đất Sáu Chấm",
+      "distribution": "Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Honeypot Ant",
@@ -6459,7 +7345,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/honeypot-ant.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Kiến Mật",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Harvester Ant",
@@ -6473,7 +7362,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/harvester-ant.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Kiến Thợ Gặt",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 14 · ★★ 15 · ★★★ 18"
     },
     {
       "name": "White-Lipped Snail",
@@ -6487,7 +7379,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/white-lipped-snail.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ốc Sọc Vườn",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 12 · ★★ 13 · ★★★ 16"
     },
     {
       "name": "Leopard Gecko",
@@ -6501,7 +7396,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/leopard-gecko.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Thằn Lằn Da Báo",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 182 · ★★ 200 · ★★★ 237"
     },
     {
       "name": "Bombardier Beetle",
@@ -6515,7 +7413,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bombardier-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Thả Bom",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ và 13 đảo khác"
     },
     {
       "name": "Dark Stag Beetle",
@@ -6529,7 +7431,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/dark-stag-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Sừng Hươu To",
+      "distribution": "Hexia",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Guava Skipper",
@@ -6543,7 +7448,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/guava-skipper.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Đốm Sao",
+      "distribution": "Taffeh",
+      "starPrice": "★ 184 · ★★ 202 · ★★★ 239"
     },
     {
       "name": "Dung Beetle",
@@ -6557,7 +7465,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/dung-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Hung",
+      "distribution": "Taffeh",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Odorous House Ant",
@@ -6571,7 +7482,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/odorous-house-ant.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Kiến Hôi",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Metallic Comb-Clawed Beetle",
@@ -6585,7 +7499,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/metallic-comb-clawed-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Ánh Kim Tím",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234"
     },
     {
       "name": "Army Ant",
@@ -6599,7 +7516,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/army-ant.webp",
       "location": "Đồng cỏ (Đảo mùa tuyết)",
       "locCat": "grass_flower",
-      "galaxy": "Season of Snowfall"
+      "galaxy": "Season of Snowfall",
+      "viName": "Kiến Quân Đội",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 32 · ★★ 35 · ★★★ 42",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Orchid Mantis",
@@ -6613,7 +7534,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/orchid-mantis.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Ngựa Phong Lan",
+      "distribution": "Hexia",
+      "starPrice": "★ 194 · ★★ 213 · ★★★ 252"
     },
     {
       "name": "Honey Bee",
@@ -6627,7 +7551,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/honey-bee.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Mật",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Coffee Clearwing Moth",
@@ -6641,7 +7568,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/coffee-clearwing-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Cánh Trong Cà Phê",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 45 · ★★ 50 · ★★★ 58"
     },
     {
       "name": "Green-Banded Urania",
@@ -6655,7 +7585,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/green-banded-urania.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Mặt Trăng",
+      "distribution": "Taffeh",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47"
     },
     {
       "name": "Sunset Moth",
@@ -6669,7 +7602,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/sunset-moth.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ngài Mặt Trời",
+      "distribution": "Taffeh",
+      "starPrice": "★ 32 · ★★ 35 · ★★★ 42"
     },
     {
       "name": "Cape Honey Bee",
@@ -6683,7 +7619,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/cape-honey-bee.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Mật Cape",
+      "distribution": "Đặc Sản Đảo Sao Khu T31 Taffeh",
+      "starPrice": "★ 17 · ★★ 19 · ★★★ 22"
     },
     {
       "name": "Bumblebee",
@@ -6697,7 +7636,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/bumblebee.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Nghệ",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Common Mapwing",
@@ -6711,7 +7653,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/common-mapwing.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Cánh Lưới Bản Đồ",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ"
     },
     {
       "name": "Common Yellow Swallowtail",
@@ -6725,7 +7671,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/common-yellow-swallowtail.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bướm Phượng Cựu Thế Giới",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Dark Bee",
@@ -6739,7 +7688,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/dark-bee.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Đen",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Blushing Snail",
@@ -6753,7 +7705,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blushing-snail.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ốc Núi Xanh",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Yellow-Headed Yellowjacket",
@@ -6767,7 +7723,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yellow-headed-yellowjacket.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ong Bắp Cày Vàng",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49"
     },
     {
       "name": "Crimson Marsh Glider",
@@ -6781,7 +7740,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/crimson-marsh-glider.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Bình Minh",
+      "distribution": "Đặc Sản Đảo Sao Khu H83 Hexia",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43",
+      "islets": "Đảo Mỏ Xám, Đảo Đêm Rừng Tre, Đảo Ven Biển, Đảo Thu Phong, Đảo Hoa Viên, Đảo Nhà Nhỏ"
     },
     {
       "name": "Butterfly Dragonfly",
@@ -6795,7 +7758,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/butterfly-dragonfly.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Bướm",
+      "distribution": "Hexia",
+      "starPrice": "★ 42 · ★★ 46 · ★★★ 55"
     },
     {
       "name": "Wandering Glider",
@@ -6809,7 +7775,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/wandering-glider.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Ngô",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Banded Skimmer",
@@ -6823,7 +7792,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/banded-skimmer.webp",
       "location": "Ven sông (Trời mưa)",
       "locCat": "river_edge",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Đai Ngọc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 39 · ★★ 43 · ★★★ 51"
     },
     {
       "name": "Scarlet Skimmer",
@@ -6837,7 +7809,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/scarlet-skimmer.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Ớt",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 16 · ★★ 18 · ★★★ 21"
     },
     {
       "name": "Blue Dasher",
@@ -6851,7 +7826,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blue-dasher.webp",
       "location": "Bay trên không / Gần hoa",
       "locCat": "air_flower",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Chuồn Chuồn Trán Xanh",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 36 · ★★ 40 · ★★★ 47",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Jupiter Isopod",
@@ -6865,7 +7844,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/jupiter-isopod.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Mộc",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 37 · ★★ 41 · ★★★ 48"
     },
     {
       "name": "Clown Isopod",
@@ -6879,7 +7861,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/clown-isopod.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Hề",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 33 · ★★ 36 · ★★★ 43"
     },
     {
       "name": "Candy Red Pill Millipede",
@@ -6893,7 +7878,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/candy-red-pill-millipede.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Kẹo Ngọt",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 157 · ★★ 173 · ★★★ 204"
     },
     {
       "name": "Yeti Isopod",
@@ -6907,7 +7895,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/yeti-isopod.webp",
       "location": "Bãi đá / Mỏ quặng",
       "locCat": "shore",
-      "galaxy": "Islets"
+      "galaxy": "Islets",
+      "viName": "Bọ Chân Đều Yeti",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 41 · ★★ 45 · ★★★ 53"
     },
     {
       "name": "Giant Land Snail",
@@ -6921,7 +7912,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/giant-land-snail.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Ốc Sên Bạch Ngọc",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 13 · ★★ 14 · ★★★ 17",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Mantis",
@@ -6935,7 +7930,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/mantis.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Ngựa",
+      "distribution": "Hexia",
+      "starPrice": "★ 18 · ★★ 20 · ★★★ 23"
     },
     {
       "name": "Spotless Ladybug",
@@ -6949,7 +7947,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/spotless-ladybug.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Rùa Đỏ Rực",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 38 · ★★ 42 · ★★★ 49",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "White Scarab Beetle",
@@ -6963,7 +7965,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/white-scarab-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Hung Trắng",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 20 · ★★ 22 · ★★★ 26",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     },
     {
       "name": "Corrugated Leaf Beetle",
@@ -6977,7 +7983,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/corrugated-leaf-beetle.webp",
       "location": "Thân cây / Bụi cỏ / Mặt đất",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bọ Cánh Cứng Lá Gân",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 35 · ★★ 39 · ★★★ 45"
     },
     {
       "name": "Black Chafer Beetle",
@@ -6991,7 +8000,10 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/black-chafer-beetle.webp",
       "location": "Gần ruộng nông sản",
       "locCat": "tree_ground",
-      "galaxy": "Chung"
+      "galaxy": "Chung",
+      "viName": "Bù Rầy Đen",
+      "distribution": "Toàn Khu Vực",
+      "starPrice": "★ 18 · ★★ 20 · ★★★ 23"
     },
     {
       "name": "Blizzard Leopard Gecko",
@@ -7005,7 +8017,11 @@ window.PETIT_PLANET_DATA = {
       "img": "assets/creatures/blizzard-leopard-gecko.webp",
       "location": "Đảo tuyết (Snowfield Islet)",
       "locCat": "tree_ground",
-      "galaxy": "Season of Snowfall"
+      "galaxy": "Season of Snowfall",
+      "viName": "Thằn Lằn Da Báo Bão Tuyết",
+      "distribution": "Đặc Sản Đảo Sao Mùa Tuyết Phủ",
+      "starPrice": "★ 180 · ★★ 198 · ★★★ 234",
+      "islets": "Đảo Tuyết Khoáng, Đảo Dâu Tuyết, Đảo Suối Tuyết, Đảo Điền Viên, Đảo Suối Thông, Đảo Trạm Tuyết và 1 đảo khác"
     }
   ],
   "doughGuide": [
@@ -7033,6 +8049,332 @@ window.PETIT_PLANET_DATA = {
       "step": "Bước 5 (Mỗi ngày)",
       "title": "Nhặt Sao trôi dạt, bắt Sao băng & làm nhiệm vụ Hàng Xóm",
       "desc": "Chú ý các ngôi sao 7 cánh (Drifting Stars) rơi trên đất và cầm vợt bắt Sao băng (Shooting Stars) khi thấy bay ngang để lấy thêm Dough thưởng. Tặng quà cho hàng xóm mỗi ngày để mở nhiệm vụ cốt truyện riêng — hoàn thành thưởng một cục Dough lớn."
+    }
+  ],
+  "neighbors": [
+    {
+      "id": "glenn",
+      "name": "Glenn",
+      "viName": "Glenn",
+      "galaxy": "Chung",
+      "birthday": "1/5",
+      "desc": "Glenn là chủ tiệm của Loomix Co., người đứng sau Tiệm Của Glenn, nơi khởi đầu là một sạp hàng nhỏ rồi lớn dần thành cửa hàng tạp hóa của hành tinh. Anh nhập hàng mỗi ngày, mua gần như mọi thứ bạn muốn bán và thu mua nông sản theo giá Chợ Xanh hiện tại, nên anh là hàng xóm bạn sẽ ghé nhiều nhất. Anh nhỏ con đến mức với tới quầy của chính mình cũng phải tốn chút công sức.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/0003Npc_Gelian_s.webp"
+    },
+    {
+      "id": "elsasani",
+      "name": "Elsasani",
+      "viName": "Elsasani",
+      "galaxy": "Chung",
+      "birthday": "14/2",
+      "desc": "Elsasani trông coi Trạm Hành Tinh và cầm lái mỗi khi bạn ra Biển Sao, thường nhanh hơn mức hành khách mong muốn. Cô tinh nghịch và thích chơi khăm, và những hàng xóm khác thường nhắc đến cô với vẻ vừa nể vừa dè chừng.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/0005Npc_Shasha_mini.webp"
+    },
+    {
+      "id": "mors",
+      "name": "Mors",
+      "viName": "Mors",
+      "galaxy": "Chung",
+      "birthday": "8/12",
+      "desc": "Mors, được mọi người gọi là Dr. Mors, là nhà nghiên cứu điều hành Vạn Tượng Hội Quán. Hãy mang đến cho anh những sinh vật, nông sản và các món khác bạn thu thập được, anh sẽ giám định và thêm phần quyên tặng của bạn vào hội quán. Anh biết đôi chút về gần như mọi thứ và giải thích với tốc độ mà ít hàng xóm nào theo kịp.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/0007Npc_Mors_s.webp"
+    },
+    {
+      "id": "manna",
+      "name": "Manna",
+      "viName": "Manna",
+      "galaxy": "Hexia",
+      "birthday": "22/2",
+      "desc": "Manna là một diễn viên hành động tập Vịnh Xuân, lớn lên cùng những bộ phim võ thuật cũ xem ở quán trà nơi cô làm việc. Cô luyện tập chăm chỉ, nghiêm túc với nghề và vẫn đang theo đuổi cơ hội lớn trên màn ảnh. Bạn có thể gặp cô trên bản đồ sao Hexia.",
+      "lovedGifts": [
+        {
+          "eng": "Peach Grove Master Wooden Dummy",
+          "vie": "Cọc Người Gỗ Rừng Đào Kiếm Hiệp"
+        },
+        {
+          "eng": "Peach Grove Master Plum Blossom Poles",
+          "vie": "Cọc Hoa Mai Rừng Đào Kiếm Hiệp"
+        },
+        {
+          "eng": "Professional Projector",
+          "vie": "Máy Chiếu Chuyên Nghiệp"
+        }
+      ],
+      "img": "assets/neighbors/0011Npc_Manna_s.webp"
+    },
+    {
+      "id": "medowlyn",
+      "name": "Medowlyn",
+      "viName": "Medowlyn",
+      "galaxy": "Chung",
+      "birthday": "5/7",
+      "desc": "Medowlyn là một nhà thiết kế gấu bông, mềm lòng trước mọi thứ bông xù. Cô tự tay may gấu bông và gửi chúng đi khắp Biển Sao để chúng tạo nên kỷ niệm mới với người nhận, và cô thường xin ảnh cùng những món nho nhỏ để khơi gợi thiết kế tiếp theo.",
+      "lovedGifts": [
+        {
+          "eng": "Wildgrass",
+          "vie": "Cỏ Dại"
+        },
+        {
+          "eng": "Sleepymoon Nightgown",
+          "vie": "Áo Choàng Ngủ Trăng Thơ"
+        },
+        {
+          "eng": "Cloudlet Cookies",
+          "vie": "Bánh Quy Đám Mây"
+        },
+        {
+          "eng": "Fluffy Clouds Plushie",
+          "vie": "Gấu Bông Mây Bồng"
+        }
+      ],
+      "img": "assets/neighbors/npc_12_s.webp"
+    },
+    {
+      "id": "trixie",
+      "name": "Trixie",
+      "viName": "Trixie",
+      "galaxy": "Chung",
+      "birthday": "1/4",
+      "desc": "Trixie là phát thanh viên thực tập của hành tinh. Cô dẫn Bản Tin Sóng Siêu Ngắn cùng trợ lý, đưa tin về thời tiết và chuyện trong ngày, và phỏng vấn hàng xóm cho các bản tin trong lúc nỗ lực vượt qua kỳ sát hạch phát thanh viên.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/0016Npc_Queke_s.webp"
+    },
+    {
+      "id": "frostia",
+      "name": "Frostia",
+      "viName": "Frostia",
+      "galaxy": "Chung",
+      "birthday": "9/9",
+      "desc": "Frostia là một người ngắm sao trầm lặng đến từ Học Viện Khám Phá, dễ nhận ra nhờ ba chiếc đuôi tỏa sáng dịu nhẹ. Cô dành các buổi đêm bên kính viễn vọng để lần theo đường đi của các vì sao và đến hành tinh sau một thời gian dài du hành, tìm một nơi để nghỉ ngơi.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1005.webp"
+    },
+    {
+      "id": "mobai",
+      "name": "Mobai",
+      "viName": "Mobai",
+      "galaxy": "Chung",
+      "birthday": "19/2",
+      "desc": "Mobai làm việc cho Loomix Co. và là hàng xóm đầu tiên chào đón bạn, xuất hiện cùng một ấm trà nổi tiếng kỳ lạ của anh. Anh lo chỗ ở cho người mới đến, giúp hành tinh phát triển từ một khu trại thành thị trấn đàng hoàng, và tổ chức các sự kiện theo mùa như Lễ Hội Quà Tinh Tú và buổi bắn pháo hoa của khu phố.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/1007Npc_Mobai_s.webp"
+    },
+    {
+      "id": "rebella",
+      "name": "Rebella",
+      "viName": "Rebella",
+      "galaxy": "Chung",
+      "birthday": "9/2",
+      "desc": "Rebella là một thợ đá quý đến từ Phố Đá Quý, chưa từng gặp quy tắc nào mà cô muốn tuân theo. Đưa cho cô một Khối Đá Chưa Biết, cô sẽ đoán chất lượng của nó rồi bổ ra lấy khoáng vật bên trong. Cô sưu tầm đủ loại đá cuội và luôn tìm kiếm viên lấp lánh tiếp theo.",
+      "lovedGifts": [
+        {
+          "eng": "Goldflux Ore",
+          "vie": "Quặng Goldflux"
+        },
+        {
+          "eng": "BBQ Meatshrooms",
+          "vie": "Nấm Thịt Nướng BBQ"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1008.webp"
+    },
+    {
+      "id": "isaki",
+      "name": "Isaki",
+      "viName": "Isaki",
+      "galaxy": "Hexia",
+      "birthday": "22/7",
+      "desc": "Isaki là một Nhà Huấn Luyện Đấu Bọ, đi đâu cũng có bạn đồng hành Bọ Kabuto của mình, Daikabutomaru. Cậu từng là một đứa trẻ nhút nhát, và việc luyện tập cùng chú bọ là cách cậu tìm thấy lòng can đảm. Cậu lễ phép hết mực và hiếm khi cưỡng lại được một khu trưng bày côn trùng hay. Bạn có thể gặp cậu trên bản đồ sao Hexia.",
+      "lovedGifts": [
+        {
+          "eng": "Kabuto Beetle",
+          "vie": "Bọ Kabuto"
+        },
+        {
+          "eng": "Rustic Dog House",
+          "vie": "Ổ Chó Mộc Mạc"
+        },
+        {
+          "eng": "Golden Daikabutomaru Statue",
+          "vie": "Tượng Daikabutomaru Vàng"
+        },
+        {
+          "eng": "Kabuto Rice Bun",
+          "vie": "Bánh Gạo Kabuto"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1009.webp"
+    },
+    {
+      "id": "yunguo",
+      "name": "Yunguo",
+      "viName": "Yunguo",
+      "galaxy": "Hexia",
+      "birthday": "19/9",
+      "desc": "Yunguo là một nhà trồng trọt, học cách trồng cây trong vườn rau của bà và từ đó chưa bao giờ ngừng gieo trồng. Cô nhút nhát và dễ đỏ mặt, nhưng kiên nhẫn với hạt giống và đất đai, và rất vui khi được nói chuyện về cây trồng. Bạn có thể gặp cô trên bản đồ sao Hexia.",
+      "lovedGifts": [
+        {
+          "eng": "Granny's Veggie Fried Rice",
+          "vie": "Cơm Chiên Rau Củ Bà Nấu"
+        },
+        {
+          "eng": "Bamboo Apple Slushie",
+          "vie": "Đá Xay Táo Tre"
+        },
+        {
+          "eng": "Apple",
+          "vie": "Táo"
+        },
+        {
+          "eng": "Bamboo Log",
+          "vie": "Tre"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1010.webp"
+    },
+    {
+      "id": "dorjelang",
+      "name": "Dorjelang",
+      "viName": "Dorjelang",
+      "galaxy": "Hexia",
+      "birthday": "2/5",
+      "desc": "Dorjelang là một thợ làm mũ và là chàng khổng lồ hiền lành đến từ vùng núi, khỏe hơn nhiều so với anh tự biết. Anh rời quê theo một người bạn, tìm được việc ở Chợ Phiên Ngân Hà, và giờ làm mũ cho khách, mỗi chiếc đều mong mang lại chút may mắn. Bạn có thể gặp anh trên bản đồ sao Hexia.",
+      "lovedGifts": [
+        {
+          "eng": "Caterpillar Fungus Herbal Remedy",
+          "vie": "Thang Dược Đông Trùng Hạ Thảo"
+        },
+        {
+          "eng": "Cloudherder's Hatmaking Chest",
+          "vie": "Rương Làm Mũ Mây Lững Lờ"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1011.webp"
+    },
+    {
+      "id": "msafiri",
+      "name": "Msafiri",
+      "viName": "Msafiri",
+      "galaxy": "Taffeh",
+      "birthday": "8/8",
+      "desc": "Msafiri là một hướng dẫn viên thám hiểm, rời quê ngay trước ngưỡng cửa trưởng thành với ước mơ đo đạc mọi hành tinh và Đảo Sao trên Biển Sao. Anh lớn lên cùng việc săn bắn và chăm sóc em trai, nên có đôi mắt tinh tường và phản xạ nhanh nhạy. Bạn có thể gặp anh trên bản đồ sao Taffeh.",
+      "lovedGifts": [
+        {
+          "eng": "Grainharvester's Haystacks",
+          "vie": "Đống Rơm Gặt Lúa Mạch"
+        },
+        {
+          "eng": "Yellowbloom Potted Cactus",
+          "vie": "Chậu Xương Rồng Hoa Vàng"
+        },
+        {
+          "eng": "Handmade Tabby Cat Plushie",
+          "vie": "Mèo Vằn Bông Handmade"
+        },
+        {
+          "eng": "Sunny Orange Sneakers",
+          "vie": "Giày Thể Thao Cam Mặt Trời Chói Chang"
+        },
+        {
+          "eng": "Golden Savanna Tumbleweed",
+          "vie": "Cỏ Lăn Xavan Hoàng Hôn"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1013.webp"
+    },
+    {
+      "id": "nerina",
+      "name": "Nerina",
+      "viName": "Nerina",
+      "galaxy": "Chung",
+      "birthday": "8/6",
+      "desc": "Nerina là một nhạc sĩ ăn nói nhỏ nhẹ, chơi đàn Lyre và hát bên bờ biển, nơi các sinh vật biển tụ lại lắng nghe. Cô nói chậm rãi và sống khép kín, nhưng sẵn lòng chơi đàn cho bất kỳ ai yêu âm nhạc.",
+      "lovedGifts": [],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1015.webp"
+    },
+    {
+      "id": "harpeno",
+      "name": "Harpeno",
+      "viName": "Harpeno",
+      "galaxy": "Taffeh",
+      "birthday": "7/12",
+      "desc": "Harpeno là một tuần tra viên Biển Sao, giữ cho giao thông thông suốt và các tuyến đường an toàn. Mắt cô tinh đến mức phát hiện được rắc rối từ rất xa, dù khả năng định hướng của chính cô lại nổi tiếng là kém. Cô nghiêm khắc khi làm nhiệm vụ và mềm mỏng hơn vẻ bề ngoài. Bạn có thể gặp cô trên bản đồ sao Taffeh.",
+      "lovedGifts": [
+        {
+          "eng": "Harborlight Signal Mood Light",
+          "vie": "Đèn Tạo Không Gian Ánh Bạc"
+        },
+        {
+          "eng": "Carapulcra Stew",
+          "vie": "Carapulcra Hầm"
+        },
+        {
+          "eng": "Harborlight Charging Bookcase",
+          "vie": "Tủ Sách Nạp Năng Lượng Ánh Bạc"
+        },
+        {
+          "eng": "EV Charging Station",
+          "vie": "Trạm Sạc Xe Điện"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1017.webp"
+    },
+    {
+      "id": "tika",
+      "name": "Tika",
+      "viName": "Tika",
+      "galaxy": "Taffeh",
+      "birthday": "16/8",
+      "desc": "Tika là một sinh viên nông nghiệp và là đứa trẻ sáng dạ nhất của vườn cây quê nhà, quyết tâm trở thành người trồng cây ăn quả. Cô mang theo xẻng và cào nhỏ của riêng mình và muốn trồng một cái cây chưa ai từng thấy. Bạn có thể gặp cô trên bản đồ sao Taffeh.",
+      "lovedGifts": [
+        {
+          "eng": "Avocado",
+          "vie": "Bơ"
+        },
+        {
+          "eng": "Chic Black Cat-Eye Sunglasses",
+          "vie": "Kính Râm Mắt Mèo Đen Thời Trang"
+        },
+        {
+          "eng": "Fruit Fiesta Donut",
+          "vie": "Donut Bạch Quả"
+        },
+        {
+          "eng": "Avocuddle Experimental Planter Box",
+          "vie": "Hộp Thí Nghiệm Trái Cây Vui Nhộn"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1018.webp"
+    },
+    {
+      "id": "heyu",
+      "name": "Heyu",
+      "viName": "Heyu",
+      "galaxy": "Hexia",
+      "birthday": "15/2",
+      "desc": "Heyu là chủ Khu Suối Nước Nóng của hành tinh. Anh đến từ một gia tộc hằng năm dong thuyền về phương nam tránh rét, và đã dừng chân để mở một nơi cho khách ngâm mình nghỉ ngơi. Anh lịch thiệp, thong thả và vui nhất khi có người khác làm việc nặng thay mình. Bạn có thể gặp anh trên bản đồ sao Hexia.",
+      "lovedGifts": [
+        {
+          "eng": "Crane of Longevity Calligraphy Set",
+          "vie": "Bộ Thư Pháp Hạc Trường Sinh"
+        },
+        {
+          "eng": "Di San Xian",
+          "vie": "Địa Tam Tiên"
+        },
+        {
+          "eng": "Leisurely Pause Tea Stove",
+          "vie": "Bếp Đun Trà Nhàn Nhã"
+        },
+        {
+          "eng": "Welcoming Pine Seed",
+          "vie": "Hạt Giống Thông Đón Khách"
+        }
+      ],
+      "img": "assets/neighbors/Img_Common_Npc_Avatar1019.webp"
     }
   ]
 };

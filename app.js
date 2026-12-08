@@ -532,6 +532,7 @@
         if (!q) return true;
         return (
           r.name.toLowerCase().includes(q) ||
+          (r.viName || '').toLowerCase().includes(q) ||
           r.ingredients.toLowerCase().includes(q) ||
           (r.effect || '').toLowerCase().includes(q) ||
           (r.lovedBy || '').toLowerCase().includes(q)
@@ -551,8 +552,8 @@
           <div class="entry-top">
             ${r.img ? `<img class="entry-icon" src="${r.img}" alt="${r.name}" loading="lazy" />` : ''}
             <div>
-              <div class="entry-title">${r.name}</div>
-              <div class="entry-sub">${r.type} • ${r.station}</div>
+              <div class="entry-title">${r.viName ? `${r.viName}` : r.name}</div>
+              <div class="entry-sub">${r.viName ? `${r.name} • ` : ''}${r.type} • ${r.station}</div>
             </div>
           </div>
           <div class="entry-tags">
@@ -676,8 +677,11 @@
         if (!q) return true;
         return (
           c.name.toLowerCase().includes(q) ||
+          (c.viName || '').toLowerCase().includes(q) ||
           c.type.toLowerCase().includes(q) ||
           (c.location || '').toLowerCase().includes(q) ||
+          (c.distribution || '').toLowerCase().includes(q) ||
+          (c.islets || '').toLowerCase().includes(q) ||
           (c.galaxy || '').toLowerCase().includes(q) ||
           c.weather.toLowerCase().includes(q) ||
           c.time.toLowerCase().includes(q) ||
@@ -701,8 +705,8 @@
           <div class="entry-top">
             ${c.img ? `<img class="entry-icon" src="${c.img}" alt="${c.name}" loading="lazy" />` : ''}
             <div>
-              <div class="entry-title">${c.name}</div>
-              <div class="entry-sub">${c.type}</div>
+              <div class="entry-title">${c.viName || c.name}</div>
+              <div class="entry-sub">${c.viName ? `${c.name} • ` : ''}${c.type}</div>
             </div>
           </div>
           <div class="entry-tags">
@@ -713,11 +717,60 @@
             ${c.weather !== 'Any Weather' ? `<span class="entry-tag rare">${c.weather}</span>` : ''}
           </div>
           <div class="entry-detail">
-            <strong>Giờ:</strong> ${c.time} • <strong>Thời tiết:</strong> ${c.weather}<br/>
-            <strong>Mùa:</strong> ${c.season} • <strong>Kích thước:</strong> ${c.size}
+            <strong>Giờ:</strong> ${c.time} • <strong>Thời tiết:</strong> ${c.weather} • <strong>Mùa:</strong> ${c.season}<br/>
+            ${c.starPrice ? `<strong>Giá theo sao:</strong> ${c.starPrice}<br/>` : ''}
+            ${c.distribution ? `<strong>Phân bố:</strong> ${c.distribution}<br/>` : ''}
+            ${c.islets ? `<strong>Đảo Sao:</strong> ${c.islets}` : `<strong>Kích thước:</strong> ${c.size}`}
           </div>
         </article>`
       )
+      .join('');
+  }
+
+  // ========================
+  // TAB 5: HÀNG XÓM & QUÀ TẶNG
+  // ========================
+  function renderNeighbors() {
+    const gridEl = document.getElementById('neighbors-grid');
+    if (!gridEl) return;
+    const list = APP_DATA.neighbors || [];
+    const q = (document.getElementById('neighbor-search')?.value || '').trim().toLowerCase();
+    const filtered = list.filter((n) => {
+      if (!q) return true;
+      const giftHit = (n.lovedGifts || []).some(
+        (g) => (g.vie || '').toLowerCase().includes(q) || (g.eng || '').toLowerCase().includes(q)
+      );
+      return (
+        n.name.toLowerCase().includes(q) ||
+        (n.viName || '').toLowerCase().includes(q) ||
+        (n.galaxy || '').toLowerCase().includes(q) ||
+        giftHit
+      );
+    });
+
+    if (!filtered.length) {
+      gridEl.innerHTML = `<div class="species-card"><p style="color:var(--text-muted);">Không tìm thấy hàng xóm phù hợp.</p></div>`;
+      return;
+    }
+
+    gridEl.innerHTML = filtered
+      .map((n) => {
+        const giftsHtml = (n.lovedGifts || []).length
+          ? n.lovedGifts.map((g) => `<span class="entry-tag rare">${g.vie}</span>`).join('')
+          : `<span class="entry-tag">Chưa có dữ liệu quà yêu thích</span>`;
+        return `
+          <article class="entry-card">
+            <div class="entry-top">
+              ${n.img ? `<img class="entry-icon" src="${n.img}" alt="${n.viName}" loading="lazy" />` : ''}
+              <div>
+                <div class="entry-title">${n.viName}</div>
+                <div class="entry-sub">Thiên hà: ${n.galaxy} • Sinh nhật: ${n.birthday}</div>
+              </div>
+            </div>
+            <div class="entry-tags">${giftsHtml}</div>
+            <div class="entry-detail">${n.desc}</div>
+          </article>`;
+      })
       .join('');
   }
 
@@ -760,11 +813,13 @@
     renderCrops();
     renderRecipes();
     renderCreatures();
+    renderNeighbors();
     renderMechanics();
 
     document.getElementById('flower-search').addEventListener('input', renderFlowerList);
     document.getElementById('recipe-search')?.addEventListener('input', renderRecipes);
     document.getElementById('creature-search')?.addEventListener('input', renderCreatures);
+    document.getElementById('neighbor-search')?.addEventListener('input', renderNeighbors);
     ['cf-galaxy', 'cf-time', 'cf-weather', 'cf-season', 'cf-size', 'cf-strict'].forEach((id) => {
       document.getElementById(id)?.addEventListener('change', renderCreatures);
     });

@@ -1,0 +1,10 @@
+{
+  "monitor_idx": 1,
+  "frames": 9,
+  "interval_ms": 45,
+  "dark_offset": 35,
+  "perspective_k": 0.45,
+  "thresh_s_max": 750,
+  "thresh_m_max": 1800,
+  "thresh_l_max": 3600
+}
