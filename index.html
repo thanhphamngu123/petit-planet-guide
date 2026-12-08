@@ -4,37 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Petit Planet — Cẩm Nang Toàn Tập (macOS Edition)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="theme-dark">
   <div class="mac-desktop">
     <div class="mac-window">
-      <!-- macOS Titlebar -->
-      <header class="mac-titlebar">
-        <div class="titlebar-left">
+      <!-- macOS Full-Height Sidebar -->
+      <aside class="mac-sidebar" role="tablist">
+        <div class="sidebar-top">
           <div class="traffic-lights" aria-hidden="true">
             <span class="tl tl-red"></span>
             <span class="tl tl-yellow"></span>
             <span class="tl tl-green"></span>
           </div>
-          <span class="window-title">Petit Planet Guide</span>
+          <span class="window-title">Petit Planet</span>
         </div>
 
-        <div class="titlebar-center">
-          <span id="active-section-title" class="section-crumb">Lai Tạo Hoa</span>
-        </div>
-
-        <div class="titlebar-right">
-          <span class="collection-pill" id="collection-summary">Đã sưu tầm: 0</span>
-          <button type="button" class="mac-icon-btn" id="theme-toggle-btn" title="Đổi giao diện Sáng / Tối">Giao diện Sáng</button>
-        </div>
-      </header>
-
-      <!-- macOS Workspace: Sidebar + Main Content -->
-      <div class="mac-workspace">
-        <aside class="mac-sidebar" role="tablist">
+        <div class="sidebar-scroll">
           <div class="sidebar-group">
-            <div class="sidebar-heading">Nông Trại</div>
+            <div class="sidebar-heading">Nông trại</div>
             <button class="nav-item active" data-tab="breeding" data-title="Lai Tạo Hoa">
               <span>Lai Tạo Hoa</span>
               <span class="nav-count" id="cnt-flowers">13</span>
@@ -50,7 +41,7 @@
           </div>
 
           <div class="sidebar-group">
-            <div class="sidebar-heading">Khám Phá</div>
+            <div class="sidebar-heading">Khám phá</div>
             <button class="nav-item" data-tab="creatures" data-title="Cá &amp; Sinh Vật">
               <span>Cá &amp; Sinh Vật</span>
               <span class="nav-count" id="cnt-creatures">317</span>
@@ -66,7 +57,7 @@
           </div>
 
           <div class="sidebar-group">
-            <div class="sidebar-heading">Bộ Sưu Tập</div>
+            <div class="sidebar-heading">Bộ sưu tập</div>
             <button class="nav-item" data-tab="furniture" data-title="Nội Thất">
               <span>Nội Thất</span>
               <span class="nav-count" id="cnt-furniture">918</span>
@@ -78,12 +69,25 @@
           </div>
 
           <div class="sidebar-group">
-            <div class="sidebar-heading">Hướng Dẫn</div>
+            <div class="sidebar-heading">Hướng dẫn</div>
             <button class="nav-item" data-tab="mechanics" data-title="Farm Dough &amp; Mẹo">
               <span>Farm Dough &amp; Mẹo</span>
             </button>
           </div>
-        </aside>
+        </div>
+      </aside>
+
+      <!-- macOS Main Split Pane -->
+      <div class="mac-main">
+        <header class="mac-toolbar">
+          <div class="toolbar-left">
+            <h1 id="active-section-title" class="section-crumb">Lai Tạo Hoa</h1>
+          </div>
+          <div class="toolbar-right">
+            <span class="collection-pill" id="collection-summary">Đã sưu tầm: 0</span>
+            <button type="button" class="mac-icon-btn" id="theme-toggle-btn" title="Đổi giao diện Sáng / Tối">Giao diện Sáng</button>
+          </div>
+        </header>
 
         <main class="mac-content">
           <!-- TAB 1: LAI TẠO HOA -->

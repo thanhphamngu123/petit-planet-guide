@@ -1,39 +1,43 @@
 :root {
-  --desktop-bg: radial-gradient(circle at 15% 15%, #1d3557 0%, #0f172a 45%, #090d16 100%);
-  --win-bg: rgba(24, 28, 40, 0.84);
-  --titlebar-bg: rgba(30, 35, 50, 0.85);
-  --sidebar-bg: rgba(20, 24, 35, 0.72);
-  --card-bg: rgba(33, 39, 56, 0.72);
-  --card-solid: #1e2436;
-  --input-bg: rgba(15, 19, 30, 0.78);
-  --border: rgba(255, 255, 255, 0.1);
-  --border-strong: rgba(255, 255, 255, 0.18);
+  --desktop-bg: radial-gradient(circle at 18% 15%, #1c2d4a 0%, #111521 48%, #0a0c12 100%);
+  --win-bg: rgba(30, 30, 32, 0.88);
+  --sidebar-bg: rgba(24, 24, 27, 0.72);
+  --main-bg: rgba(36, 36, 39, 0.78);
+  --toolbar-bg: rgba(42, 42, 46, 0.68);
+  --card-bg: rgba(48, 48, 52, 0.64);
+  --card-solid: #2c2c2e;
+  --input-bg: rgba(28, 28, 30, 0.78);
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.16);
   --text: #f5f5f7;
-  --text-muted: #9ca3af;
+  --text-muted: #a1a1a6;
+  --text-tertiary: rgba(235, 235, 245, 0.45);
   --accent: #0a84ff;
   --accent-soft: rgba(10, 132, 255, 0.18);
   --accent-2: #64d2ff;
   --gold: #ffd60a;
   --green: #30d158;
   --danger: #ff453a;
-  --radius: 12px;
+  --radius: 10px;
 }
 
 body.theme-light {
-  --desktop-bg: linear-gradient(135deg, #dbeafe 0%, #ede9fe 50%, #fce7f3 100%);
-  --win-bg: rgba(255, 255, 255, 0.84);
-  --titlebar-bg: rgba(246, 246, 248, 0.9);
-  --sidebar-bg: rgba(238, 240, 245, 0.78);
-  --card-bg: rgba(255, 255, 255, 0.9);
+  --desktop-bg: linear-gradient(135deg, #e0ecff 0%, #efe9fe 48%, #fde8f3 100%);
+  --win-bg: rgba(255, 255, 255, 0.88);
+  --sidebar-bg: rgba(242, 242, 247, 0.78);
+  --main-bg: rgba(255, 255, 255, 0.92);
+  --toolbar-bg: rgba(250, 250, 252, 0.78);
+  --card-bg: rgba(255, 255, 255, 0.96);
   --card-solid: #ffffff;
-  --input-bg: rgba(255, 255, 255, 0.95);
-  --border: rgba(15, 23, 42, 0.09);
-  --border-strong: rgba(15, 23, 42, 0.16);
+  --input-bg: rgba(245, 245, 247, 0.92);
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.14);
   --text: #1d1d1f;
   --text-muted: #6e6e73;
+  --text-tertiary: rgba(60, 60, 67, 0.5);
   --accent: #007aff;
-  --accent-soft: rgba(0, 122, 255, 0.14);
-  --accent-2: #0071e3;
+  --accent-soft: rgba(0, 122, 255, 0.12);
+  --accent-2: #0066cc;
   --gold: #b45309;
   --green: #248a3d;
   --danger: #d70015;
@@ -46,17 +50,46 @@ body.theme-light {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  font-variant-numeric: tabular-nums;
   background: var(--desktop-bg);
   color: var(--text);
   min-height: 100vh;
-  line-height: 1.48;
+  font-size: 13px;
+  line-height: 1.45;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* Subtle macOS Overlay Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.45);
 }
 
 .mac-desktop {
   min-height: 100vh;
-  padding: 18px;
+  padding: 16px;
   display: flex;
   justify-content: center;
   align-items: stretch;
@@ -64,36 +97,42 @@ body {
 
 .mac-window {
   width: 100%;
-  max-width: 1420px;
-  min-height: calc(100vh - 36px);
+  max-width: 1400px;
+  height: calc(100vh - 32px);
+  min-height: 640px;
   background: var(--win-bg);
-  backdrop-filter: blur(28px) saturate(160%);
-  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  backdrop-filter: blur(32px) saturate(180%);
+  -webkit-backdrop-filter: blur(32px) saturate(180%);
   border: 1px solid var(--border-strong);
-  border-radius: 16px;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+  border-radius: 14px;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.42), inset 0 0.5px 0 rgba(255, 255, 255, 0.16);
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   overflow: hidden;
 }
 
-/* Titlebar */
-.mac-titlebar {
-  height: 50px;
+body.theme-light .mac-window {
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.16), inset 0 0.5px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Full-Height macOS Sidebar */
+.mac-sidebar {
+  width: 224px;
+  flex-shrink: 0;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.sidebar-top {
+  height: 52px;
   padding: 0 16px;
-  background: var(--titlebar-bg);
-  border-bottom: 1px solid var(--border);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
   flex-shrink: 0;
-}
-
-.titlebar-left {
-  display: flex;
-  align-items: center;
-  gap: 14px;
 }
 
 .traffic-lights {
@@ -107,7 +146,7 @@ body {
   height: 12px;
   border-radius: 50%;
   display: inline-block;
-  border: 0.5px solid rgba(0, 0, 0, 0.22);
+  border: 0.5px solid rgba(0, 0, 0, 0.24);
 }
 
 .tl-red { background: #ff5f57; }
@@ -115,92 +154,52 @@ body {
 .tl-green { background: #28c840; }
 
 .window-title {
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-tertiary);
   letter-spacing: -0.01em;
 }
 
-.section-crumb {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--text-muted);
-}
-
-.titlebar-right {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.collection-pill {
-  font-size: 12px;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent-2);
-  border: 1px solid var(--border);
-}
-
-.mac-icon-btn {
-  padding: 5px 11px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background: var(--card-bg);
-  color: var(--text);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.mac-icon-btn:hover {
-  border-color: var(--accent);
-}
-
-/* Workspace: Sidebar + Content */
-.mac-workspace {
-  display: flex;
+.sidebar-scroll {
   flex: 1;
-  min-height: 0;
-}
-
-.mac-sidebar {
-  width: 230px;
-  flex-shrink: 0;
-  background: var(--sidebar-bg);
-  border-right: 1px solid var(--border);
-  padding: 14px 10px;
+  overflow-y: auto;
+  padding: 4px 10px 16px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  overflow-y: auto;
+  gap: 14px;
+}
+
+.sidebar-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
 }
 
 .sidebar-heading {
   font-size: 11px;
-  font-weight: 700;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  padding: 0 10px 6px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  padding: 4px 10px 3px;
+  letter-spacing: 0;
 }
 
 .nav-item {
   width: 100%;
+  height: 30px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  padding: 8px 10px;
-  border-radius: 8px;
+  padding: 0 10px;
+  border-radius: 6px;
   border: none;
   background: transparent;
   color: var(--text);
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 400;
   cursor: pointer;
   text-align: left;
-  transition: background 0.14s ease;
+  transition: background 0.12s ease;
 }
 
 .nav-item:hover {
@@ -210,42 +209,114 @@ body {
 .nav-item.active {
   background: var(--accent);
   color: #ffffff;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .nav-count {
-  font-size: 11px;
-  padding: 1px 7px;
-  border-radius: 999px;
-  background: rgba(128, 128, 128, 0.2);
-  color: var(--text-muted);
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--text-tertiary);
 }
 
 .nav-item.active .nav-count {
-  background: rgba(255, 255, 255, 0.24);
-  color: #ffffff;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Main Split Pane */
+.mac-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--main-bg);
+}
+
+.mac-toolbar {
+  height: 52px;
+  padding: 0 24px;
+  background: var(--toolbar-bg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.section-crumb {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.collection-pill {
+  height: 26px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-2);
+  border: 1px solid var(--border);
+}
+
+.mac-icon-btn {
+  height: 28px;
+  padding: 0 11px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+
+.mac-icon-btn:hover {
+  border-color: var(--accent);
 }
 
 .mac-content {
   flex: 1;
-  padding: 20px 22px 36px;
+  padding: 20px 24px 36px;
   overflow-y: auto;
-  max-height: calc(100vh - 88px);
+  min-height: 0;
 }
 
 .tab-panel { display: none; }
 .tab-panel.active { display: block; }
 
 .section-intro {
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .section-intro h2 {
   font-size: 19px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  margin-bottom: 3px;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  margin-bottom: 4px;
 }
 
 .section-intro p {
@@ -275,13 +346,15 @@ body {
 
 .search-box input {
   width: 100%;
-  padding: 9px 13px;
-  border-radius: 10px;
+  height: 32px;
+  padding: 0 11px;
+  border-radius: 7px;
   border: 1px solid var(--border);
   background: var(--input-bg);
   color: var(--text);
   font-size: 13px;
   outline: none;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
 }
 
 .search-box input:focus {
@@ -294,9 +367,15 @@ body {
   align-items: center;
   gap: 7px;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 400;
   cursor: pointer;
   user-select: none;
+}
+
+.mac-check input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--accent);
 }
 
 .species-chips {
@@ -306,27 +385,30 @@ body {
 }
 
 .chip {
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
   background: var(--card-bg);
   border: 1px solid var(--border);
   color: var(--text-muted);
-  padding: 5px 11px;
+  padding: 0 11px;
   border-radius: 999px;
   font-size: 12px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.14s ease;
+  transition: all 0.12s ease;
 }
 
 .chip:hover {
   color: var(--text);
-  border-color: var(--accent);
+  border-color: var(--border-strong);
 }
 
 .chip.active {
   background: var(--accent);
   color: #ffffff;
   border-color: var(--accent);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 /* Breeding Layout */
@@ -355,7 +437,17 @@ body {
   border-radius: var(--radius);
 }
 
-.species-card { padding: 14px; }
+body.theme-light .species-card,
+body.theme-light .tree-panel,
+body.theme-light .smart-finder-card,
+body.theme-light .entry-card,
+body.theme-light .crop-card,
+body.theme-light .mech-card,
+body.theme-light .crop-stages-banner {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.species-card { padding: 14px 16px; }
 
 .species-header {
   display: flex;
@@ -365,8 +457,9 @@ body {
 }
 
 .species-title {
-  font-size: 15px;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .galaxy-badge {
@@ -933,21 +1026,27 @@ body.theme-light .entry-tag.rare { color: #7e22ce; }
 .field-label {
   display: block;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: 600;
   color: var(--text-muted);
   margin-bottom: 5px;
-  text-transform: uppercase;
+  letter-spacing: 0;
 }
 
 .select-input {
   width: 100%;
-  padding: 8px 10px;
-  border-radius: 9px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 7px;
   background: var(--input-bg);
   color: var(--text);
   border: 1px solid var(--border);
   font-size: 13px;
   outline: none;
+}
+
+.select-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
 .smart-finder-footer {
@@ -980,13 +1079,14 @@ body.theme-light .entry-tag.rare { color: #7e22ce; }
 }
 
 .btn-secondary {
-  padding: 6px 12px;
-  border-radius: 8px;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 6px;
   border: 1px solid var(--border);
   background: var(--input-bg);
   color: var(--text);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   cursor: pointer;
 }
 
@@ -1002,25 +1102,37 @@ body.theme-light .entry-tag.rare { color: #7e22ce; }
 /* Responsive mobile / tablet */
 @media (max-width: 900px) {
   .mac-desktop { padding: 0; }
-  .mac-window { border-radius: 0; min-height: 100vh; border: none; }
-  .mac-workspace { flex-direction: column; }
+  .mac-window {
+    border-radius: 0;
+    height: auto;
+    min-height: 100vh;
+    border: none;
+    flex-direction: column;
+  }
   .mac-sidebar {
     width: 100%;
     border-right: none;
     border-bottom: 1px solid var(--border);
+  }
+  .sidebar-top {
+    height: 44px;
+    padding: 0 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .sidebar-scroll {
     flex-direction: row;
     overflow-x: auto;
     padding: 8px 10px;
     gap: 8px;
   }
   .sidebar-group {
-    display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 6px;
   }
   .sidebar-heading { display: none; }
-  .nav-item { white-space: nowrap; width: auto; padding: 6px 10px; }
-  .mac-content { max-height: none; padding: 14px; }
+  .nav-item { white-space: nowrap; width: auto; padding: 0 10px; }
+  .mac-toolbar { padding: 0 14px; height: 46px; }
+  .mac-content { padding: 14px; overflow-y: visible; }
   .breeding-layout { grid-template-columns: 1fr; }
-  .titlebar-center { display: none; }
 }
