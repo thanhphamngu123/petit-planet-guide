@@ -3,191 +3,317 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Petit Planet — Cẩm Nang Lai Hoa &amp; Đột Biến Nông Sản</title>
+  <title>Petit Planet — Cẩm Nang Toàn Tập (macOS Edition)</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <div class="stars-bg" aria-hidden="true"></div>
-
-  <header class="topbar">
-    <div class="brand">
-      <div>
-        <h1>Petit Planet Guide</h1>
-        <p>Tra cứu công thức lai hoa &amp; đột biến nông sản</p>
-      </div>
-    </div>
-    <div class="meta-pill" id="data-version-pill">Dữ liệu v1.2</div>
-  </header>
-
-  <nav class="tabs" role="tablist">
-    <button class="tab-btn active" data-tab="breeding" role="tab">Lai Tạo Hoa</button>
-    <button class="tab-btn" data-tab="crops" role="tab">Đột Biến Nông Sản</button>
-    <button class="tab-btn" data-tab="cooking" role="tab">Nấu Ăn</button>
-    <button class="tab-btn" data-tab="creatures" role="tab">Cá &amp; Côn Trùng</button>
-    <button class="tab-btn" data-tab="neighbors" role="tab">Hàng Xóm &amp; Quà</button>
-    <button class="tab-btn" data-tab="mechanics" role="tab">Quy Tắc &amp; Mẹo</button>
-  </nav>
-
-  <main class="container">
-    <!-- TAB 1: TRA CỨU LAI HOA -->
-    <section id="tab-breeding" class="tab-panel active">
-      <div class="toolbar">
-        <div class="search-box">
-          <input type="text" id="flower-search" placeholder="Tìm tên hoa hoặc màu (VD: Hồng Pastel, Sunflower, Starlace...)" />
+<body class="theme-dark">
+  <div class="mac-desktop">
+    <div class="mac-window">
+      <!-- macOS Titlebar -->
+      <header class="mac-titlebar">
+        <div class="titlebar-left">
+          <div class="traffic-lights" aria-hidden="true">
+            <span class="tl tl-red"></span>
+            <span class="tl tl-yellow"></span>
+            <span class="tl tl-green"></span>
+          </div>
+          <span class="window-title">Petit Planet Guide</span>
         </div>
-        <div class="species-chips" id="species-chips"></div>
-      </div>
 
-      <div class="breeding-layout">
-        <div class="flower-list" id="flower-list"></div>
-        <aside class="tree-panel" id="tree-panel">
-          <div class="empty-tree">
-            <h3>Chọn một màu hoa lai để xem cây phả hệ</h3>
-            <p>Web sẽ tự động truy ngược từ màu gốc đến màu hiếm bạn muốn trồng.</p>
+        <div class="titlebar-center">
+          <span id="active-section-title" class="section-crumb">Lai Tạo Hoa</span>
+        </div>
+
+        <div class="titlebar-right">
+          <span class="collection-pill" id="collection-summary">Đã sưu tầm: 0</span>
+          <button type="button" class="mac-icon-btn" id="theme-toggle-btn" title="Đổi giao diện Sáng / Tối">Giao diện Sáng</button>
+        </div>
+      </header>
+
+      <!-- macOS Workspace: Sidebar + Main Content -->
+      <div class="mac-workspace">
+        <aside class="mac-sidebar" role="tablist">
+          <div class="sidebar-group">
+            <div class="sidebar-heading">Nông Trại</div>
+            <button class="nav-item active" data-tab="breeding" data-title="Lai Tạo Hoa">
+              <span>Lai Tạo Hoa</span>
+              <span class="nav-count" id="cnt-flowers">13</span>
+            </button>
+            <button class="nav-item" data-tab="crops" data-title="Đột Biến Nông Sản">
+              <span>Đột Biến Nông Sản</span>
+              <span class="nav-count">17</span>
+            </button>
+            <button class="nav-item" data-tab="cooking" data-title="Công Thức Nấu Ăn">
+              <span>Nấu Ăn</span>
+              <span class="nav-count" id="cnt-recipes">120</span>
+            </button>
+          </div>
+
+          <div class="sidebar-group">
+            <div class="sidebar-heading">Khám Phá</div>
+            <button class="nav-item" data-tab="creatures" data-title="Cá &amp; Sinh Vật">
+              <span>Cá &amp; Sinh Vật</span>
+              <span class="nav-count" id="cnt-creatures">317</span>
+            </button>
+            <button class="nav-item" data-tab="islets" data-title="Tiểu Đảo Starsea">
+              <span>Tiểu Đảo Starsea</span>
+              <span class="nav-count" id="cnt-islets">44</span>
+            </button>
+            <button class="nav-item" data-tab="neighbors" data-title="Hàng Xóm &amp; Quà">
+              <span>Hàng Xóm &amp; Quà</span>
+              <span class="nav-count" id="cnt-neighbors">17</span>
+            </button>
+          </div>
+
+          <div class="sidebar-group">
+            <div class="sidebar-heading">Bộ Sưu Tập</div>
+            <button class="nav-item" data-tab="furniture" data-title="Nội Thất">
+              <span>Nội Thất</span>
+              <span class="nav-count" id="cnt-furniture">918</span>
+            </button>
+            <button class="nav-item" data-tab="clothing" data-title="Thời Trang">
+              <span>Thời Trang</span>
+              <span class="nav-count" id="cnt-clothing">685</span>
+            </button>
+          </div>
+
+          <div class="sidebar-group">
+            <div class="sidebar-heading">Hướng Dẫn</div>
+            <button class="nav-item" data-tab="mechanics" data-title="Farm Dough &amp; Mẹo">
+              <span>Farm Dough &amp; Mẹo</span>
+            </button>
           </div>
         </aside>
-      </div>
-    </section>
 
-    <!-- TAB 2: ĐỘT BIẾN NÔNG SẢN -->
-    <section id="tab-crops" class="tab-panel">
-      <div class="section-intro">
-        <h2>Cơ Chế Đột Biến Nông Sản: Plump → Strange → Dreamcrown</h2>
-        <p>Chọn bất kỳ trong <strong>17 loại nông sản</strong> bên dưới để xem hình dạng biến thể, giá bán và sơ đồ xếp luống tương ứng.</p>
-      </div>
-      <div class="toolbar" style="margin-bottom: 14px;">
-        <div class="species-chips" id="crop-cat-chips"></div>
-      </div>
-      <div id="crop-catalog" class="crop-catalog"></div>
-      <div id="crop-stages-banner" class="crop-stages-banner"></div>
-      <div id="crops-container" class="crops-grid"></div>
-    </section>
+        <main class="mac-content">
+          <!-- TAB 1: LAI TẠO HOA -->
+          <section id="tab-breeding" class="tab-panel active">
+            <div class="toolbar">
+              <div class="toolbar-row">
+                <div class="search-box">
+                  <input type="text" id="flower-search" placeholder="Tìm tên hoa hoặc màu (VD: Hồng Pastel, Sunflower, Starlace...)" />
+                </div>
+                <label class="mac-check">
+                  <input type="checkbox" id="flower-missing-only" />
+                  <span>Chỉ hiện màu chưa có</span>
+                </label>
+              </div>
+              <div class="species-chips" id="species-chips"></div>
+            </div>
 
-    <!-- TAB 3: NẤU ĂN -->
-    <section id="tab-cooking" class="tab-panel">
-      <div class="section-intro">
-        <h2>Công Thức Nấu Ăn (Sắp xếp theo Stamina cao nhất)</h2>
-        <p>Tra cứu 120 món ăn, nguyên liệu cần dùng, dụng cụ nấu, lượng Stamina hồi phục và hiệu ứng hỗ trợ.</p>
-      </div>
-      <div class="toolbar">
-        <div class="search-box">
-          <input type="text" id="recipe-search" placeholder="Tìm tên món, nguyên liệu hoặc hiệu ứng (VD: Pizza, Dreamcrown, Mighty Strike...)" />
-        </div>
-        <div class="species-chips" id="recipe-filter-chips"></div>
-      </div>
-      <div id="recipes-grid" class="catalog-grid"></div>
-    </section>
+            <div class="breeding-layout">
+              <div class="flower-list" id="flower-list"></div>
+              <aside class="tree-panel" id="tree-panel">
+                <div class="empty-tree">
+                  <h3>Chọn một màu hoa lai để xem cây phả hệ</h3>
+                  <p>Hiển thị từng bước lai từ màu gốc đến màu hiếm và ô đất mẫu 3×3.</p>
+                </div>
+              </aside>
+            </div>
+          </section>
 
-    <!-- TAB 4: CÁ & CÔN TRÙNG -->
-    <section id="tab-creatures" class="tab-panel">
-      <div class="section-intro">
-        <h2>Cá &amp; Côn Trùng (Sắp xếp theo giá bán cao nhất)</h2>
-        <p>Chọn điều kiện nơi bạn đang đứng trong game để lọc chính xác những loài cá, bọ có thể xuất hiện ngay trước mặt.</p>
-      </div>
-      <div class="smart-finder-card">
-        <div class="smart-finder-grid">
-          <div>
-            <label class="field-label" for="cf-galaxy">Thiên hà / Khu vực</label>
-            <select id="cf-galaxy" class="select-input">
-              <option value="all">Tất cả khu vực</option>
-              <option value="Hexia">Hexia</option>
-              <option value="Taffeh">Taffeh</option>
-              <option value="Tiểu đảo Starsea">Tiểu đảo Starsea / Islets</option>
-              <option value="Season of Snowfall">Đảo mùa tuyết (Snowfall)</option>
-            </select>
-          </div>
-          <div>
-            <label class="field-label" for="cf-time">Giờ trong game</label>
-            <select id="cf-time" class="select-input">
-              <option value="all">Mọi lúc</option>
-              <option value="Daytime">Ban ngày (Daytime)</option>
-              <option value="Nighttime">Ban đêm (Nighttime)</option>
-            </select>
-          </div>
-          <div>
-            <label class="field-label" for="cf-weather">Thời tiết</label>
-            <select id="cf-weather" class="select-input">
-              <option value="all">Mọi thời tiết</option>
-              <option value="Any Weather">Nắng / Bình thường</option>
-              <option value="Rainy">Trời mưa (Rainy)</option>
-              <option value="Snowy">Tuyết rơi (Snowy)</option>
-            </select>
-          </div>
-          <div>
-            <label class="field-label" for="cf-season">Mùa</label>
-            <select id="cf-season" class="select-input">
-              <option value="all">Tất cả mùa</option>
-              <option value="Spring">Xuân (Spring)</option>
-              <option value="Summer">Hạ (Summer)</option>
-              <option value="Winter">Đông (Winter)</option>
-            </select>
-          </div>
-          <div>
-            <label class="field-label" for="cf-size">Cỡ bóng cá</label>
-            <select id="cf-size" class="select-input">
-              <option value="all">Mọi cỡ bóng</option>
-              <option value="S">Nhỏ (S: &lt;= 25cm)</option>
-              <option value="M">Vừa (M: 26 – 60cm)</option>
-              <option value="L">Lớn (L: 61 – 120cm)</option>
-              <option value="XL">Rất lớn (XL: &gt; 120cm)</option>
-            </select>
-          </div>
-        </div>
-        <div class="smart-finder-footer">
-          <label class="strict-toggle">
-            <input type="checkbox" id="cf-strict" />
-            <span>Chỉ hiện loài đặc biệt (bỏ qua loài xuất hiện mọi lúc / mọi nơi)</span>
-          </label>
-          <div class="smart-finder-actions">
-            <span id="cf-result-count" class="cf-count"></span>
-            <button type="button" id="cf-reset" class="btn-secondary">Đặt lại bộ lọc</button>
-          </div>
-        </div>
-      </div>
-      <div class="toolbar">
-        <div class="search-box">
-          <input type="text" id="creature-search" placeholder="Tìm nhanh theo tên loài hoặc loại (VD: Trout, Ray, Crab, Butterfly...)" />
-        </div>
-        <div class="species-chips" id="creature-filter-chips"></div>
-        <div class="species-chips" id="creature-loc-chips"></div>
-      </div>
-      <div id="creatures-grid" class="catalog-grid"></div>
-    </section>
+          <!-- TAB 2: ĐỘT BIẾN NÔNG SẢN -->
+          <section id="tab-crops" class="tab-panel">
+            <div class="section-intro">
+              <h2>Đột Biến Nông Sản: Plump → Strange → Dreamcrown</h2>
+              <p>Chọn bất kỳ trong 17 loại nông sản để xem hình dạng biến thể, giá bán và sơ đồ xếp luống tương ứng.</p>
+            </div>
+            <div class="toolbar" style="margin-bottom: 14px;">
+              <div class="species-chips" id="crop-cat-chips"></div>
+            </div>
+            <div id="crop-catalog" class="crop-catalog"></div>
+            <div id="crop-stages-banner" class="crop-stages-banner"></div>
+            <div id="crops-container" class="crops-grid"></div>
+          </section>
 
-    <!-- TAB 5: HÀNG XÓM & QUÀ TẶNG -->
-    <section id="tab-neighbors" class="tab-panel">
-      <div class="section-intro">
-        <h2>Hàng Xóm &amp; Quà Yêu Thích (17 Nhân Vật)</h2>
-        <p>Tra cứu thông tin sinh nhật, thiên hà và món quà yêu thích của từng hàng xóm để tặng quà tăng thân thiết nhanh nhất.</p>
-      </div>
-      <div class="toolbar">
-        <div class="search-box">
-          <input type="text" id="neighbor-search" placeholder="Tìm tên hàng xóm hoặc món quà yêu thích..." />
-        </div>
-      </div>
-      <div id="neighbors-grid" class="catalog-grid"></div>
-    </section>
+          <!-- TAB 3: NẤU ĂN -->
+          <section id="tab-cooking" class="tab-panel">
+            <div class="section-intro">
+              <h2>Công Thức Nấu Ăn (Sắp xếp theo Stamina cao nhất)</h2>
+              <p>Tra cứu 120 món ăn, nguyên liệu cần dùng, dụng cụ nấu, Stamina hồi phục và hiệu ứng.</p>
+            </div>
+            <div class="toolbar">
+              <div class="search-box">
+                <input type="text" id="recipe-search" placeholder="Tìm tên món (tiếng Việt/Anh), nguyên liệu hoặc hiệu ứng..." />
+              </div>
+              <div class="species-chips" id="recipe-filter-chips"></div>
+            </div>
+            <div id="recipes-grid" class="catalog-grid"></div>
+          </section>
 
-    <!-- TAB 6: QUY TẮC & MẸO -->
-    <section id="tab-mechanics" class="tab-panel">
-      <div class="section-intro">
-        <h2>Lộ Trình Farm Dough (Kiếm Tiền Nhanh Hàng Ngày)</h2>
-        <p>Thứ tự các bước tối ưu thời gian để kiếm nhiều Dough nhất mỗi ngày trong Petit Planet.</p>
-      </div>
-      <div id="dough-container" class="mechanics-grid" style="margin-bottom: 26px;"></div>
+          <!-- TAB 4: CÁ & SINH VẬT -->
+          <section id="tab-creatures" class="tab-panel">
+            <div class="section-intro">
+              <h2>Cá &amp; Sinh Vật (Đầy đủ 317 loài)</h2>
+              <p>Lọc theo điều kiện nơi bạn đang đứng, cỡ bóng cá, hoặc lọc nhanh các loài chưa bắt được.</p>
+            </div>
+            <div class="smart-finder-card">
+              <div class="smart-finder-grid">
+                <div>
+                  <label class="field-label" for="cf-galaxy">Thiên hà / Khu vực</label>
+                  <select id="cf-galaxy" class="select-input">
+                    <option value="all">Tất cả khu vực</option>
+                    <option value="Hexia">Hexia</option>
+                    <option value="Taffeh">Taffeh</option>
+                    <option value="Tiểu đảo Starsea">Tiểu đảo Starsea / Islets</option>
+                    <option value="Season of Snowfall">Đảo mùa tuyết (Snowfall)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="cf-time">Giờ trong game</label>
+                  <select id="cf-time" class="select-input">
+                    <option value="all">Mọi lúc</option>
+                    <option value="Daytime">Ban ngày (Daytime)</option>
+                    <option value="Nighttime">Ban đêm (Nighttime)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="cf-weather">Thời tiết</label>
+                  <select id="cf-weather" class="select-input">
+                    <option value="all">Mọi thời tiết</option>
+                    <option value="Any Weather">Nắng / Bình thường</option>
+                    <option value="Rainy">Trời mưa (Rainy)</option>
+                    <option value="Snowy">Tuyết rơi (Snowy)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="cf-season">Mùa</label>
+                  <select id="cf-season" class="select-input">
+                    <option value="all">Tất cả mùa</option>
+                    <option value="Spring">Xuân (Spring)</option>
+                    <option value="Summer">Hạ (Summer)</option>
+                    <option value="Winter">Đông (Winter)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="field-label" for="cf-size">Cỡ bóng cá</label>
+                  <select id="cf-size" class="select-input">
+                    <option value="all">Mọi cỡ bóng</option>
+                    <option value="S">Nhỏ (S: &lt;= 25cm)</option>
+                    <option value="M">Vừa (M: 26 – 60cm)</option>
+                    <option value="L">Lớn (L: 61 – 120cm)</option>
+                    <option value="XL">Rất lớn (XL: &gt; 120cm)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="smart-finder-footer">
+                <div class="footer-checks">
+                  <label class="mac-check">
+                    <input type="checkbox" id="cf-strict" />
+                    <span>Chỉ hiện loài đặc biệt</span>
+                  </label>
+                  <label class="mac-check">
+                    <input type="checkbox" id="cf-missing-only" />
+                    <span>Chỉ hiện loài chưa bắt</span>
+                  </label>
+                </div>
+                <div class="smart-finder-actions">
+                  <span id="cf-result-count" class="cf-count"></span>
+                  <button type="button" id="cf-reset" class="btn-secondary">Đặt lại</button>
+                </div>
+              </div>
+            </div>
+            <div class="toolbar">
+              <div class="search-box">
+                <input type="text" id="creature-search" placeholder="Tìm tên tiếng Việt/Anh, Đảo Sao, loại sinh vật..." />
+              </div>
+              <div class="species-chips" id="creature-filter-chips"></div>
+              <div class="species-chips" id="creature-loc-chips"></div>
+            </div>
+            <div id="creatures-grid" class="catalog-grid"></div>
+          </section>
 
-      <div class="section-intro">
-        <h2>Quy Tắc Trồng Trọt &amp; Mẹo Chơi Petit Planet</h2>
-        <p>Tổng hợp các cơ chế quan trọng giúp tối ưu đất trồng, lên cấp Luca Arbor nhanh và kiếm nhiều Dough.</p>
-      </div>
-      <div id="mechanics-container" class="mechanics-grid"></div>
+          <!-- TAB 5: TIỂU ĐẢO STARSEA -->
+          <section id="tab-islets" class="tab-panel">
+            <div class="section-intro">
+              <h2>44 Tiểu Đảo Starsea (Islets)</h2>
+              <p>Tra cứu từng tiểu đảo thuộc thiên hà nào, có loại tài nguyên và sinh vật đặc trưng nào trước khi dùng Star Anchor.</p>
+            </div>
+            <div class="toolbar">
+              <div class="search-box">
+                <input type="text" id="islet-search" placeholder="Tìm tên đảo, thiên hà hoặc sinh vật trên đảo..." />
+              </div>
+              <div class="species-chips" id="islet-filter-chips"></div>
+            </div>
+            <div id="islets-grid" class="catalog-grid"></div>
+          </section>
 
-      <div class="data-note-card">
-        <h3>Dành cho chủ web: Cách cập nhật dữ liệu mới</h3>
-        <p>Toàn bộ danh sách hoa, nông sản và quy tắc nằm trong file <code>data.json</code>. Khi game cập nhật thêm loài mới, chỉ cần mở <code>data.json</code> bổ sung vào mảng <code>flowers</code> hoặc <code>cropList</code> là web tự động cập nhật theo.</p>
+          <!-- TAB 6: HÀNG XÓM & QUÀ -->
+          <section id="tab-neighbors" class="tab-panel">
+            <div class="section-intro">
+              <h2>Hàng Xóm &amp; Quà Yêu Thích (17 Nhân Vật)</h2>
+              <p>Tra cứu sinh nhật, thiên hà và món quà yêu thích của từng hàng xóm để tặng quà tăng thân thiết nhanh nhất.</p>
+            </div>
+            <div class="toolbar">
+              <div class="search-box">
+                <input type="text" id="neighbor-search" placeholder="Tìm tên hàng xóm hoặc món quà yêu thích..." />
+              </div>
+            </div>
+            <div id="neighbors-grid" class="catalog-grid"></div>
+          </section>
+
+          <!-- TAB 7: NỘI THẤT -->
+          <section id="tab-furniture" class="tab-panel">
+            <div class="section-intro">
+              <h2>Kho Nội Thất (918 Món)</h2>
+              <p>Tra cứu tên tiếng Việt/Anh, bộ sưu tập, giá bán cho Glenn và nguyên liệu chế tạo DIY.</p>
+            </div>
+            <div class="toolbar">
+              <div class="toolbar-row">
+                <div class="search-box">
+                  <input type="text" id="furniture-search" placeholder="Tìm tên nội thất, bộ sưu tập hoặc nguyên liệu..." />
+                </div>
+                <label class="mac-check">
+                  <input type="checkbox" id="furniture-missing-only" />
+                  <span>Chỉ hiện món chưa có</span>
+                </label>
+              </div>
+              <div class="species-chips" id="furniture-filter-chips"></div>
+            </div>
+            <div id="furniture-grid" class="catalog-grid"></div>
+            <div id="furniture-more-wrap" class="more-wrap"></div>
+          </section>
+
+          <!-- TAB 8: THỜI TRANG -->
+          <section id="tab-clothing" class="tab-panel">
+            <div class="section-intro">
+              <h2>Kho Thời Trang (685 Món)</h2>
+              <p>Tra cứu trang phục, kiểu tóc, phụ kiện và giá bán.</p>
+            </div>
+            <div class="toolbar">
+              <div class="toolbar-row">
+                <div class="search-box">
+                  <input type="text" id="clothing-search" placeholder="Tìm tên trang phục, kiểu tóc..." />
+                </div>
+                <label class="mac-check">
+                  <input type="checkbox" id="clothing-missing-only" />
+                  <span>Chỉ hiện món chưa có</span>
+                </label>
+              </div>
+              <div class="species-chips" id="clothing-filter-chips"></div>
+            </div>
+            <div id="clothing-grid" class="catalog-grid"></div>
+            <div id="clothing-more-wrap" class="more-wrap"></div>
+          </section>
+
+          <!-- TAB 9: FARM DOUGH & MẸO -->
+          <section id="tab-mechanics" class="tab-panel">
+            <div class="section-intro">
+              <h2>Lộ Trình Farm Dough (Kiếm Tiền Nhanh Hàng Ngày)</h2>
+              <p>Thứ tự các bước tối ưu thời gian để kiếm nhiều Dough nhất mỗi ngày trong Petit Planet.</p>
+            </div>
+            <div id="dough-container" class="mechanics-grid" style="margin-bottom: 26px;"></div>
+
+            <div class="section-intro">
+              <h2>Quy Tắc Trồng Trọt &amp; Mẹo Chơi</h2>
+              <p>Tổng hợp các cơ chế quan trọng giúp tối ưu đất trồng, lên cấp Luca Arbor nhanh và kiếm nhiều Dough.</p>
+            </div>
+            <div id="mechanics-container" class="mechanics-grid"></div>
+          </section>
+        </main>
       </div>
-    </section>
-  </main>
+    </div>
+  </div>
 
   <script src="data.js"></script>
   <script src="app.js"></script>
