@@ -281,9 +281,9 @@
         ? cell(null, '', 'Trống') + cell(col, 'is-result', col.viName) + cell(null, '', 'Trống') +
           cell(p1, 'is-parent', p1?.viName) + cell(p2, 'is-parent', p2?.viName) + cell(null, '', 'Trống') +
           cell(null, '', 'Trống') + cell(col, 'is-result', col.viName) + cell(null, '', 'Trống')
-        : cell(p1, 'is-parent', p1?.viName) + cell(col, 'is-result', col.viName) + cell(p2, 'is-parent', p2?.viName) +
+        : cell(p1, 'is-parent', p1?.viName) + cell(col, 'is-result', col.viName) + cell(p1, 'is-parent', p1?.viName) +
           cell(col, 'is-result', col.viName) + cell(p2, 'is-parent', p2?.viName) + cell(col, 'is-result', col.viName) +
-          cell(p2, 'is-parent', p2?.viName) + cell(col, 'is-result', col.viName) + cell(p1, 'is-parent', p1?.viName);
+          cell(p1, 'is-parent', p1?.viName) + cell(col, 'is-result', col.viName) + cell(p1, 'is-parent', p1?.viName);
 
     panel.innerHTML = `
       <div class="tree-header">${headerIcon}<div><h3>${col.viName} (${col.name})</h3><span class="tier-tag ${tier.cls}">${tier.label}</span></div></div>
