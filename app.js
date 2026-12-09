@@ -851,7 +851,261 @@
   }
 
   // ========================
-  // TAB 9: FARM DOUGH & MẸO
+  // TAB 9: ĐỒ THU THẬP (FORAGE)
+  // ========================
+  let forageFilter = 'all';
+  function renderForage() {
+    const list = APP_DATA.forage || [];
+    const types = Array.from(new Set(list.map((x) => x.type).filter(Boolean)));
+    const chipsEl = document.getElementById('forage-filter-chips');
+    if (chipsEl) {
+      chipsEl.innerHTML = [
+        { id: 'all', label: `Tất cả (${list.length})` },
+        ...types.map((t) => ({ id: t, label: `${t} (${list.filter((x) => x.type === t).length})` }))
+      ]
+        .map((c) => `<button type="button" class="chip ${forageFilter === c.id ? 'active' : ''}" data-ff="${c.id}">${c.label}</button>`)
+        .join('');
+      chipsEl.querySelectorAll('.chip').forEach((btn) =>
+        btn.addEventListener('click', () => {
+          forageFilter = btn.dataset.ff;
+          renderForage();
+        })
+      );
+    }
+
+    const q = (document.getElementById('forage-search')?.value || '').trim().toLowerCase();
+    const missingOnly = document.getElementById('forage-missing-only')?.checked;
+    const filtered = list.filter((x) => {
+      if (forageFilter !== 'all' && x.type !== forageFilter) return false;
+      if (missingOnly && ownedSet.has(`forage:${x.id}`)) return false;
+      if (!q) return true;
+      return `${x.viName} ${x.name} ${x.type} ${(x.locations || []).join(' ')} ${x.description || ''}`.toLowerCase().includes(q);
+    });
+
+    const grid = document.getElementById('forage-grid');
+    if (!grid) return;
+    grid.innerHTML = filtered
+      .map((x) => {
+        const key = `forage:${x.id}`;
+        const isOwned = ownedSet.has(key);
+        return `
+        <article class="entry-card ${isOwned ? 'owned' : ''}">
+          <div class="entry-top">
+            <div class="entry-top-main">
+              ${x.icon ? `<img class="entry-icon" src="${x.icon}" alt="" loading="lazy" />` : ''}
+              <div>
+                <div class="entry-title">${x.viName || x.name}</div>
+                <div class="entry-sub">${x.name}</div>
+              </div>
+            </div>
+            <button type="button" class="own-btn ${isOwned ? 'active' : ''}" data-own="${key}">${isOwned ? 'Đã có' : 'Đánh dấu'}</button>
+          </div>
+          <div class="entry-tags">
+            <span class="entry-tag">${x.type}</span>
+            ${x.sellPrice ? `<span class="entry-tag highlight">Bán ${x.sellPrice} Xu</span>` : ''}
+            ${(x.locations || []).slice(0, 2).map((l) => `<span class="entry-tag effect">${l}</span>`).join('')}
+          </div>
+          ${x.description ? `<div class="entry-detail">${x.description}</div>` : ''}
+        </article>`;
+      })
+      .join('');
+
+    grid.querySelectorAll('.own-btn').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        toggleOwned(btn.dataset.own);
+        renderForage();
+      })
+    );
+  }
+
+  // ========================
+  // TAB 10: CHẾ TẠO & THẺ TẠO
+  // ========================
+  let craftLimit = 60;
+  function renderCrafting() {
+    const list = APP_DATA.craftRecipes || [];
+    const q = (document.getElementById('crafting-search')?.value || '').trim().toLowerCase();
+    const missingOnly = document.getElementById('crafting-missing-only')?.checked;
+    const filtered = list.filter((x) => {
+      if (missingOnly && ownedSet.has(`craft:${x.id}`)) return false;
+      if (!q) return true;
+      const matStr = (x.materials || []).map((m) => m.name).join(' ');
+      return `${x.viName} ${x.name} ${x.outputName} ${matStr} ${x.obtainedFrom || ''}`.toLowerCase().includes(q);
+    });
+
+    const slice = filtered.slice(0, craftLimit);
+    const grid = document.getElementById('crafting-grid');
+    const moreEl = document.getElementById('crafting-more-wrap');
+    if (!grid) return;
+
+    grid.innerHTML = slice
+      .map((x) => {
+        const key = `craft:${x.id}`;
+        const isOwned = ownedSet.has(key);
+        const mats = (x.materials || []).map((m) => `${m.name} ×${m.qty}`).join(', ');
+        return `
+        <article class="entry-card ${isOwned ? 'owned' : ''}">
+          <div class="entry-top">
+            <div class="entry-top-main">
+              ${x.icon ? `<img class="entry-icon" src="${x.icon}" alt="" loading="lazy" />` : ''}
+              <div>
+                <div class="entry-title">${x.viName || x.name}</div>
+                <div class="entry-sub">${x.outputName ? `Tạo ra: ${x.outputName} ×${x.outputQty || 1}` : x.name}</div>
+              </div>
+            </div>
+            <button type="button" class="own-btn ${isOwned ? 'active' : ''}" data-own="${key}">${isOwned ? 'Đã học' : 'Đánh dấu'}</button>
+          </div>
+          <div class="entry-tags">
+            ${x.obtainedFrom ? `<span class="entry-tag effect">${x.obtainedFrom}</span>` : ''}
+          </div>
+          ${mats ? `<div class="entry-detail"><strong>Nguyên liệu:</strong> ${mats}</div>` : ''}
+        </article>`;
+      })
+      .join('');
+
+    grid.querySelectorAll('.own-btn').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        toggleOwned(btn.dataset.own);
+        renderCrafting();
+      })
+    );
+
+    if (moreEl) {
+      moreEl.innerHTML =
+        filtered.length > craftLimit
+          ? `<button type="button" class="btn-secondary" id="btn-more-craft">Xem thêm (${filtered.length - craftLimit} thẻ nữa)</button>`
+          : '';
+      document.getElementById('btn-more-craft')?.addEventListener('click', () => {
+        craftLimit += 60;
+        renderCrafting();
+      });
+    }
+  }
+
+  // ========================
+  // TAB 11: BỘ SƯU TẬP (SETS)
+  // ========================
+  let setsFilter = 'all';
+  function renderSets() {
+    const fSets = (APP_DATA.furnitureSets || []).map((s) => ({ ...s, kindLabel: 'Bộ Nội Thất', kindKey: 'furniture' }));
+    const oSets = (APP_DATA.outfitSets || []).map((s) => ({ ...s, kindLabel: 'Bộ Thời Trang', kindKey: 'outfit' }));
+    const all = [...fSets, ...oSets];
+
+    const chipsEl = document.getElementById('sets-filter-chips');
+    if (chipsEl) {
+      chipsEl.innerHTML = [
+        { id: 'all', label: `Tất cả (${all.length})` },
+        { id: 'furniture', label: `Nội Thất (${fSets.length})` },
+        { id: 'outfit', label: `Thời Trang (${oSets.length})` },
+      ]
+        .map((c) => `<button type="button" class="chip ${setsFilter === c.id ? 'active' : ''}" data-sf="${c.id}">${c.label}</button>`)
+        .join('');
+      chipsEl.querySelectorAll('.chip').forEach((btn) =>
+        btn.addEventListener('click', () => {
+          setsFilter = btn.dataset.sf;
+          renderSets();
+        })
+      );
+    }
+
+    const q = (document.getElementById('sets-search')?.value || '').trim().toLowerCase();
+    const filtered = all.filter((s) => {
+      if (setsFilter !== 'all' && s.kindKey !== setsFilter) return false;
+      if (!q) return true;
+      return `${s.viName} ${s.name} ${(s.pieces || []).join(' ')} ${s.description || ''}`.toLowerCase().includes(q);
+    });
+
+    const grid = document.getElementById('sets-grid');
+    if (!grid) return;
+    grid.innerHTML = filtered
+      .map(
+        (s) => `
+        <article class="entry-card">
+          <div class="entry-top">
+            <div class="entry-top-main">
+              ${s.icon ? `<img class="entry-icon" src="${s.icon}" alt="" loading="lazy" />` : ''}
+              <div>
+                <div class="entry-title">${s.viName || s.name}</div>
+                <div class="entry-sub">${s.name}</div>
+              </div>
+            </div>
+          </div>
+          <div class="entry-tags">
+            <span class="entry-tag ${s.kindKey === 'outfit' ? 'rare' : 'effect'}">${s.kindLabel}</span>
+            <span class="entry-tag highlight">${s.pieceCount} món</span>
+          </div>
+          ${s.pieces && s.pieces.length ? `<div class="entry-detail"><strong>Gồm:</strong> ${s.pieces.slice(0, 8).join(', ')}${s.pieces.length > 8 ? ` (+${s.pieces.length - 8} món)` : ''}</div>` : ''}
+        </article>`
+      )
+      .join('');
+  }
+
+  // ========================
+  // TAB 12: CỬA HÀNG, TIỀN TỆ & DỤNG CỤ
+  // ========================
+  let econFilter = 'all';
+  function renderEconomy() {
+    const shops = (APP_DATA.shops || []).map((x) => ({ ...x, group: 'shop', groupLabel: 'Cửa Hàng' }));
+    const curs = (APP_DATA.currencies || []).map((x) => ({ ...x, group: 'currency', groupLabel: 'Tiền Tệ' }));
+    const items = (APP_DATA.items || []).map((x) => ({ ...x, group: 'item', groupLabel: 'Dụng Cụ / Vật Phẩm' }));
+    const all = [...shops, ...curs, ...items];
+
+    const chipsEl = document.getElementById('economy-filter-chips');
+    if (chipsEl) {
+      chipsEl.innerHTML = [
+        { id: 'all', label: `Tất cả (${all.length})` },
+        { id: 'shop', label: `Cửa Hàng (${shops.length})` },
+        { id: 'currency', label: `Tiền Tệ (${curs.length})` },
+        { id: 'item', label: `Dụng Cụ & Vật Phẩm (${items.length})` },
+      ]
+        .map((c) => `<button type="button" class="chip ${econFilter === c.id ? 'active' : ''}" data-ef="${c.id}">${c.label}</button>`)
+        .join('');
+      chipsEl.querySelectorAll('.chip').forEach((btn) =>
+        btn.addEventListener('click', () => {
+          econFilter = btn.dataset.ef;
+          renderEconomy();
+        })
+      );
+    }
+
+    const q = (document.getElementById('economy-search')?.value || '').trim().toLowerCase();
+    const filtered = all.filter((x) => {
+      if (econFilter !== 'all' && x.group !== econFilter) return false;
+      if (!q) return true;
+      return `${x.viName} ${x.name} ${x.keeper || ''} ${x.source || ''} ${x.category || ''} ${x.description || ''}`.toLowerCase().includes(q);
+    });
+
+    const grid = document.getElementById('economy-grid');
+    if (!grid) return;
+    grid.innerHTML = filtered
+      .map(
+        (x) => `
+        <article class="entry-card">
+          <div class="entry-top">
+            <div class="entry-top-main">
+              ${x.icon ? `<img class="entry-icon" src="${x.icon}" alt="" loading="lazy" />` : ''}
+              <div>
+                <div class="entry-title">${x.viName || x.name}</div>
+                <div class="entry-sub">${x.name}</div>
+              </div>
+            </div>
+          </div>
+          <div class="entry-tags">
+            <span class="entry-tag ${x.group === 'shop' ? 'highlight' : x.group === 'currency' ? 'effect' : ''}">${x.groupLabel}</span>
+            ${x.keeper ? `<span class="entry-tag effect">Chủ tiệm: ${x.keeper}</span>` : ''}
+            ${x.currencies && x.currencies.length ? `<span class="entry-tag">Tiền: ${x.currencies.join(', ')}</span>` : ''}
+            ${x.source ? `<span class="entry-tag">${x.source}</span>` : ''}
+            ${x.sellPrice ? `<span class="entry-tag highlight">Bán ${x.sellPrice}</span>` : ''}
+            ${x.buyPrice ? `<span class="entry-tag highlight">Mua ${x.buyPrice}</span>` : ''}
+          </div>
+          ${x.description ? `<div class="entry-detail">${x.description}</div>` : ''}
+        </article>`
+      )
+      .join('');
+  }
+
+  // ========================
+  // TAB 13: FARM DOUGH & MẸO
   // ========================
   function renderMechanics() {
     const doughEl = document.getElementById('dough-container');
@@ -893,32 +1147,46 @@
     setCnt('cnt-flowers', (APP_DATA.flowers || []).length);
     setCnt('cnt-recipes', (APP_DATA.recipes || []).length);
     setCnt('cnt-creatures', (APP_DATA.fish || []).length + (APP_DATA.bugs || []).length);
+    setCnt('cnt-forage', (APP_DATA.forage || []).length);
     setCnt('cnt-islets', (APP_DATA.islets || []).length);
     setCnt('cnt-neighbors', (APP_DATA.neighbors || []).length);
+    setCnt('cnt-crafting', (APP_DATA.craftRecipes || []).length);
     setCnt('cnt-furniture', (APP_DATA.furniture || []).length);
     setCnt('cnt-clothing', (APP_DATA.clothing || []).length);
+    setCnt('cnt-sets', (APP_DATA.furnitureSets || []).length + (APP_DATA.outfitSets || []).length);
+    setCnt('cnt-economy', (APP_DATA.shops || []).length + (APP_DATA.currencies || []).length + (APP_DATA.items || []).length);
 
     renderSpeciesChips();
     renderFlowerList();
     renderCrops();
     renderRecipes();
     renderCreatures();
+    renderForage();
     renderIslets();
     renderNeighbors();
+    renderCrafting();
     renderFurniture();
     renderClothing();
+    renderSets();
+    renderEconomy();
     renderMechanics();
 
     document.getElementById('flower-search')?.addEventListener('input', renderFlowerList);
     document.getElementById('flower-missing-only')?.addEventListener('change', renderFlowerList);
     document.getElementById('recipe-search')?.addEventListener('input', renderRecipes);
     document.getElementById('creature-search')?.addEventListener('input', renderCreatures);
+    document.getElementById('forage-search')?.addEventListener('input', renderForage);
+    document.getElementById('forage-missing-only')?.addEventListener('change', renderForage);
     document.getElementById('islet-search')?.addEventListener('input', renderIslets);
     document.getElementById('neighbor-search')?.addEventListener('input', renderNeighbors);
+    document.getElementById('crafting-search')?.addEventListener('input', () => { craftLimit = 60; renderCrafting(); });
+    document.getElementById('crafting-missing-only')?.addEventListener('change', () => { craftLimit = 60; renderCrafting(); });
     document.getElementById('furniture-search')?.addEventListener('input', () => { furnLimit = 60; renderFurniture(); });
     document.getElementById('furniture-missing-only')?.addEventListener('change', () => { furnLimit = 60; renderFurniture(); });
     document.getElementById('clothing-search')?.addEventListener('input', () => { clothLimit = 60; renderClothing(); });
     document.getElementById('clothing-missing-only')?.addEventListener('change', () => { clothLimit = 60; renderClothing(); });
+    document.getElementById('sets-search')?.addEventListener('input', renderSets);
+    document.getElementById('economy-search')?.addEventListener('input', renderEconomy);
 
     ['cf-galaxy', 'cf-time', 'cf-weather', 'cf-season', 'cf-size', 'cf-strict', 'cf-missing-only'].forEach((id) => {
       document.getElementById(id)?.addEventListener('change', renderCreatures);

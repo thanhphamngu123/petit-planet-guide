@@ -46,6 +46,10 @@
               <span>Cá &amp; Sinh Vật</span>
               <span class="nav-count" id="cnt-creatures">317</span>
             </button>
+            <button class="nav-item" data-tab="forage" data-title="Đồ Thu Thập">
+              <span>Đồ Thu Thập</span>
+              <span class="nav-count" id="cnt-forage">122</span>
+            </button>
             <button class="nav-item" data-tab="islets" data-title="Tiểu Đảo Starsea">
               <span>Tiểu Đảo Starsea</span>
               <span class="nav-count" id="cnt-islets">44</span>
@@ -58,6 +62,10 @@
 
           <div class="sidebar-group">
             <div class="sidebar-heading">Bộ sưu tập</div>
+            <button class="nav-item" data-tab="crafting" data-title="Chế Tạo &amp; Thẻ Tạo">
+              <span>Chế Tạo &amp; Thẻ Tạo</span>
+              <span class="nav-count" id="cnt-crafting">432</span>
+            </button>
             <button class="nav-item" data-tab="furniture" data-title="Nội Thất">
               <span>Nội Thất</span>
               <span class="nav-count" id="cnt-furniture">918</span>
@@ -66,10 +74,18 @@
               <span>Thời Trang</span>
               <span class="nav-count" id="cnt-clothing">685</span>
             </button>
+            <button class="nav-item" data-tab="sets" data-title="Bộ Sưu Tập (Sets)">
+              <span>Bộ Sưu Tập (Sets)</span>
+              <span class="nav-count" id="cnt-sets">80</span>
+            </button>
           </div>
 
           <div class="sidebar-group">
             <div class="sidebar-heading">Hướng dẫn</div>
+            <button class="nav-item" data-tab="economy" data-title="Cửa Hàng, Tiền Tệ &amp; Dụng Cụ">
+              <span>Cửa Hàng &amp; Tiền Tệ</span>
+              <span class="nav-count" id="cnt-economy">61</span>
+            </button>
             <button class="nav-item" data-tab="mechanics" data-title="Farm Dough &amp; Mẹo">
               <span>Farm Dough &amp; Mẹo</span>
             </button>
@@ -300,7 +316,79 @@
             <div id="clothing-more-wrap" class="more-wrap"></div>
           </section>
 
-          <!-- TAB 9: FARM DOUGH & MẸO -->
+          <!-- TAB 9: ĐỒ THU THẬP (FORAGE) -->
+          <section id="tab-forage" class="tab-panel">
+            <div class="section-intro">
+              <h2>Đồ Thu Thập (122 Nguyên Liệu)</h2>
+              <p>Gỗ, khoáng sản, trái cây, vỏ sò, nguyên liệu thu thập ngoài đảo và giá bán.</p>
+            </div>
+            <div class="toolbar">
+              <div class="toolbar-row">
+                <div class="search-box">
+                  <input type="text" id="forage-search" placeholder="Tìm tên nguyên liệu, vị trí hoặc mô tả..." />
+                </div>
+                <label class="mac-check">
+                  <input type="checkbox" id="forage-missing-only" />
+                  <span>Chỉ hiện món chưa có</span>
+                </label>
+              </div>
+              <div class="species-chips" id="forage-filter-chips"></div>
+            </div>
+            <div id="forage-grid" class="catalog-grid"></div>
+          </section>
+
+          <!-- TAB 10: CHẾ TẠO & THẺ TẠO (432) -->
+          <section id="tab-crafting" class="tab-panel">
+            <div class="section-intro">
+              <h2>Chế Tạo &amp; Thẻ Tạo (432 Công Thức)</h2>
+              <p>Toàn bộ Thẻ Tạo (Inspo Card) chế tạo nội thất, dụng cụ, trang trí kèm nguyên liệu và nguồn mở khóa.</p>
+            </div>
+            <div class="toolbar">
+              <div class="toolbar-row">
+                <div class="search-box">
+                  <input type="text" id="crafting-search" placeholder="Tìm tên thẻ tạo, sản phẩm hoặc nguyên liệu..." />
+                </div>
+                <label class="mac-check">
+                  <input type="checkbox" id="crafting-missing-only" />
+                  <span>Chỉ hiện thẻ chưa có</span>
+                </label>
+              </div>
+            </div>
+            <div id="crafting-grid" class="catalog-grid"></div>
+            <div id="crafting-more-wrap" class="more-wrap"></div>
+          </section>
+
+          <!-- TAB 11: BỘ SƯU TẬP (SETS) -->
+          <section id="tab-sets" class="tab-panel">
+            <div class="section-intro">
+              <h2>Bộ Sưu Tập Theo Chủ Đề (42 Bộ Nội Thất &amp; 38 Bộ Thời Trang)</h2>
+              <p>Xem nhanh từng bộ chủ đề và danh sách các món thuộc bộ đó.</p>
+            </div>
+            <div class="toolbar">
+              <div class="search-box">
+                <input type="text" id="sets-search" placeholder="Tìm tên bộ hoặc tên món bên trong..." />
+              </div>
+              <div class="species-chips" id="sets-filter-chips"></div>
+            </div>
+            <div id="sets-grid" class="catalog-grid"></div>
+          </section>
+
+          <!-- TAB 12: CỬA HÀNG, TIỀN TỆ & DỤNG CỤ -->
+          <section id="tab-economy" class="tab-panel">
+            <div class="section-intro">
+              <h2>Cửa Hàng, Tiền Tệ &amp; Dụng Cụ</h2>
+              <p>Tổng hợp 4 cửa hàng, 19 loại tiền tệ và 38 dụng cụ/vật phẩm hỗ trợ trong game.</p>
+            </div>
+            <div class="toolbar">
+              <div class="search-box">
+                <input type="text" id="economy-search" placeholder="Tìm cửa hàng, tiền tệ, dụng cụ..." />
+              </div>
+              <div class="species-chips" id="economy-filter-chips"></div>
+            </div>
+            <div id="economy-grid" class="catalog-grid"></div>
+          </section>
+
+          <!-- TAB 13: FARM DOUGH & MẸO -->
           <section id="tab-mechanics" class="tab-panel">
             <div class="section-intro">
               <h2>Lộ Trình Farm Dough (Kiếm Tiền Nhanh Hàng Ngày)</h2>
