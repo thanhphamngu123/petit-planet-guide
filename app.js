@@ -391,6 +391,81 @@
           </article>`;
       })
       .join('');
+
+    renderLayout65(cropList);
+  }
+
+  function renderLayout65(cropList) {
+    const box = document.getElementById('layout-65-container');
+    if (!box) return;
+    const byId = Object.fromEntries((cropList || []).map((c) => [c.id, c]));
+    const my9 = ['tomato', 'rice', 'wheat', 'carrot', 'pineapple', 'potato', 'melon', 'pepper', 'corn'];
+    const strangeGrid = [
+      ['tomato', 'carrot', 'pepper', 'potato', 'corn', 'wheat'],
+      ['rice', 'pineapple', 'melon', 'tomato', 'carrot', 'pepper'],
+      ['wheat', 'potato', 'corn', 'rice', 'pineapple', 'melon'],
+      ['tomato', 'carrot', 'pepper', 'potato', 'corn', 'wheat'],
+      ['rice', 'pineapple', 'melon', 'tomato', 'carrot', null],
+    ];
+
+    const seedCounts = {};
+    my9.forEach((id) => { seedCounts[id] = 4; });
+    strangeGrid.flat().forEach((id) => { if (id) seedCounts[id] = (seedCounts[id] || 0) + 1; });
+
+    const plumpHtml = my9.map((id) => {
+      const c = byId[id] || { viName: id, imgs: { normal: '' } };
+      const cells = Array.from({ length: 4 }, () => `
+        <div class="l65-cell l65-plump">
+          ${c.imgs?.normal ? `<img src="${c.imgs.normal}" alt="${c.viName}" loading="lazy" />` : ''}
+          <span>${c.viName}</span>
+        </div>`).join('');
+      return `
+        <div class="l65-cluster">
+          <div class="l65-cluster-title">${c.viName} (2×2 = 4 ô)</div>
+          <div class="l65-grid-2x2">${cells}</div>
+        </div>`;
+    }).join('');
+
+    const strangeHtml = strangeGrid.flat().map((id) => {
+      if (!id) {
+        return `<div class="l65-cell l65-empty"><span>Ô trống</span></div>`;
+      }
+      const c = byId[id] || { viName: id, imgs: { normal: '' } };
+      return `
+        <div class="l65-cell l65-strange">
+          ${c.imgs?.normal ? `<img src="${c.imgs.normal}" alt="${c.viName}" loading="lazy" />` : ''}
+          <span>${c.viName}</span>
+        </div>`;
+    }).join('');
+
+    const summaryHtml = my9.map((id) => {
+      const c = byId[id] || { viName: id, imgs: { normal: '' } };
+      return `<span class="l65-seed-pill">${c.imgs?.normal ? `<img src="${c.imgs.normal}" />` : ''}${c.viName}: <strong>${seedCounts[id]} hạt</strong></span>`;
+    }).join('');
+
+    box.innerHTML = `
+      <div class="crop-card l65-wrapper">
+        <div class="crop-header-row">
+          <div>
+            <span class="crop-badge" style="background:#10b981;">Giới hạn 65 ô • 9 loại cây</span>
+            <h3>Sơ Đồ Vườn 65 Ô Chuẩn (Cày Song Song Plump + Quả Kì Dị)</h3>
+          </div>
+        </div>
+        <p>Chia làm 2 khu tách nhau ít nhất 1 bước đi (khoảng trống đi lại không tính vào giới hạn 65 ô): <strong>36 ô Plump</strong> (9 cụm 2×2 riêng biệt) + <strong>29 ô Kì Dị</strong> (lưới bàn cờ 5×6 bỏ 1 góc, không cây nào chạm cùng loại) = <strong>65 ô vừa khít</strong>.</p>
+        <div class="l65-seed-bar">${summaryHtml}</div>
+        <div class="l65-boards">
+          <div class="l65-zone">
+            <h4>Khu 1: 9 Cụm 2×2 Cày Plump (36 ô)</h4>
+            <p class="l65-sub">Mỗi cụm cách nhau tối thiểu 1 ô đất trống. Bắt sâu bằng vợt &amp; tưới mỗi ngày.</p>
+            <div class="l65-clusters-wrap">${plumpHtml}</div>
+          </div>
+          <div class="l65-zone">
+            <h4>Khu 2: Bãi Bàn Cờ Cày Quả Kì Dị / Strange (29 ô)</h4>
+            <p class="l65-sub">Xếp liền nhau không cần chừa trống, bảo đảm không có 2 ô cùng loại kề ngang/dọc.</p>
+            <div class="l65-grid-strange">${strangeHtml}</div>
+          </div>
+        </div>
+      </div>`;
   }
 
   // ========================
