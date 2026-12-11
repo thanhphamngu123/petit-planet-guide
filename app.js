@@ -443,38 +443,28 @@
       return `<span class="l65-seed-pill">${c.imgs?.normal ? `<img src="${c.imgs.normal}" />` : ''}${c.viName}: <strong>${seedCounts[id]} hạt</strong></span>`;
     }).join('');
 
-    // Sơ đồ 75 ô chuẩn từ ed.obb (CropConstantCfgTable=75, CropGradeCfgTable 8 hướng): 36 Plump (4 cụm 3×3) + 39 Strange (5×8 bỏ 1 góc)
+    // Sơ đồ 75 ô gom gọn 1 khối 9×10 duy nhất: 40 Plump (2 khối 4×5) + 35 Strange (9×4 bỏ 1 góc), 0 lỗi 8 hướng
     const map75 = { A: 'pepper', B: 'rice', C: 'wheat', D: 'dragon-fruit' };
-    const plumpClusters75 = ['A', 'B', 'C', 'D'].map((code) => {
-      const id = map75[code];
-      const crop = byId[id] || { viName: id, imgs: { normal: '' } };
-      const cells = Array.from({ length: 9 }, () => `
-        <div class="l65-cell l75-plump" title="${crop.viName} — Mập Mạp (Plump)">
-          ${crop.imgs?.normal ? `<img src="${crop.imgs.normal}" alt="${crop.viName}" loading="lazy" />` : ''}
-          <span>${crop.viName}</span>
-        </div>`).join('');
-      return `
-        <div class="l65-cluster">
-          <div class="l65-cluster-title">${crop.viName} (3×3 = 9 ô)</div>
-          <div class="l65-grid-2x2" style="grid-template-columns:repeat(3,minmax(0,1fr));">${cells}</div>
-        </div>`;
-    }).join('');
-
-    const strangeGrid75 = [
-      ['A', 'B', 'A', 'B', 'A', 'B', 'A', 'B'],
-      ['C', 'D', 'C', 'D', 'C', 'D', 'C', 'D'],
-      ['A', 'B', 'A', 'B', 'A', 'B', 'A', 'B'],
-      ['C', 'D', 'C', 'D', 'C', 'D', 'C', 'D'],
-      ['A', 'B', 'A', 'B', 'A', 'B', 'A', null],
+    const grid75 = [
+      ['A', 'A', 'A', 'A', 'A', null, 'A', 'B', 'A', 'B'],
+      ['A', 'A', 'A', 'A', 'A', null, 'C', 'D', 'C', 'D'],
+      ['A', 'A', 'A', 'A', 'A', null, 'A', 'B', 'A', 'B'],
+      ['A', 'A', 'A', 'A', 'A', null, 'C', 'D', 'C', 'D'],
+      [null, null, null, null, null, null, 'A', 'B', 'A', 'B'],
+      ['B', 'B', 'B', 'B', 'B', null, 'C', 'D', 'C', 'D'],
+      ['B', 'B', 'B', 'B', 'B', null, 'A', 'B', 'A', 'B'],
+      ['B', 'B', 'B', 'B', 'B', null, 'C', 'D', 'C', 'D'],
+      ['B', 'B', 'B', 'B', 'B', null, 'A', 'B', 'A', null],
     ];
-    const counts75 = { pepper: 9, rice: 9, wheat: 9, 'dragon-fruit': 9 };
-    const strangeHtml75 = strangeGrid75.flatMap((row, r) => row.map((code, c) => {
-      if (!code) return `<div class="l65-cell l65-empty l75-cell"><span>Ô trống</span></div>`;
+    const counts75 = { pepper: 0, rice: 0, wheat: 0, 'dragon-fruit': 0 };
+    const cells75Html = grid75.flatMap((row, r) => row.map((code, c) => {
+      if (!code) return `<div class="l65-cell l65-empty l75-cell"><span>Lối đi</span></div>`;
       const id = map75[code];
       counts75[id] += 1;
       const crop = byId[id] || { viName: id, imgs: { normal: '' } };
+      const plump = c < 5;
       return `
-        <div class="l65-cell l75-cell l75-strange" title="Hàng ${r + 1}, Cột ${c + 1} — Kỳ Dị (Strange: 0 chạm cùng loài 8 hướng)">
+        <div class="l65-cell l75-cell ${plump ? 'l75-plump' : 'l75-strange'}" title="Hàng ${r + 1}, Cột ${c + 1} (${plump ? 'Mập Mạp / Plump — 0 chạm khác loài' : 'Kỳ Dị / Strange — 0 chạm cùng loài 8 hướng'})">
           ${crop.imgs?.normal ? `<img src="${crop.imgs.normal}" alt="${crop.viName}" loading="lazy" />` : ''}
           <span>${crop.viName}</span>
         </div>`;
@@ -488,7 +478,7 @@
       <div class="crop-card l65-wrapper">
         <div class="l65-mode-tabs">
           <button type="button" class="l65-mode-btn" data-layout-mode="65">Sơ Đồ 65 Ô (9 Loại)</button>
-          <button type="button" class="l65-mode-btn active" data-layout-mode="75">Sơ Đồ 75 Ô (Chuẩn 2 Khu 8 Hướng)</button>
+          <button type="button" class="l65-mode-btn active" data-layout-mode="75">Sơ Đồ 75 Ô (1 Khối 9×10 Tối Ưu)</button>
         </div>
 
         <div id="layout-pane-65" style="display:none;">
@@ -517,23 +507,17 @@
         <div id="layout-pane-75">
           <div class="crop-header-row">
             <div>
-              <span class="crop-badge" style="background:#38bdf8;color:#0b1324;">Giới hạn 75 ô • Chuẩn CropGradeCfgTable</span>
-              <h3>Sơ Đồ Ruộng 75 Ô Chuẩn — Tối Đa Mập Mạp (36) + Kỳ Dị (39)</h3>
+              <span class="crop-badge" style="background:#38bdf8;color:#0b1324;">Giới hạn 75 ô • 1 Khối 9×10 Duy Nhất</span>
+              <h3>Sơ Đồ Ruộng 75 Ô Gom Gọn 1 Khối 9×10 — 40 Mập Mạp + 35 Kỳ Dị</h3>
             </div>
           </div>
-          <p>Tách 2 khu cách nhau ít nhất 1 ô đất trống (không cuốc, không tính vào giới hạn 75 ô): <strong>36 ô Mập Mạp / Plump</strong> (4 cụm 3×3 riêng biệt, tâm đạt 8 cây cùng loài) + <strong>39 ô Kỳ Dị / Strange</strong> (lưới 5×8 bỏ 1 góc lặp 2×2, <strong>0 ô chạm cùng loài ở cả 8 hướng</strong>) = <strong>75 ô vừa khít</strong>.</p>
+          <p>Gom gọn trong <strong>1 khối 9×10 duy nhất</strong> (chừa đúng lối đi chữ T 15 ô đất trống không cuốc): bên trái là <strong>40 ô Mập Mạp / Plump</strong> (2 khối lớn 4×5, nhiều ô lõi đạt 8 cây cùng loài), bên phải là <strong>35 ô Kỳ Dị / Strange</strong> (9×4 bỏ 1 góc, <strong>0 ô chạm cùng loài ở cả 8 hướng</strong>) = <strong>75 ô vừa khít</strong>.</p>
           <div class="l65-seed-bar">${summary75Html}</div>
-          <div class="l65-boards">
-            <div class="l65-zone">
-              <h4>Khu 1: 4 Cụm 3×3 Cày Mập Mạp / Plump (36 ô)</h4>
-              <p class="l65-sub">Mỗi cụm cách nhau tối thiểu 1 ô trống để không chạm cây khác loài.</p>
-              <div class="l65-clusters-wrap">${plumpClusters75}</div>
-            </div>
-            <div class="l65-zone">
-              <h4>Khu 2: Lưới 5×8 Bỏ Góc Cày Kỳ Dị / Strange (39 ô)</h4>
-              <p class="l65-sub">Xếp chu kỳ 2×2 (4 loại). Mọi ô bên trong chạm đủ 8 cây khác loài, 0 chạm cùng loài.</p>
-              <div class="l65-grid-strange" style="grid-template-columns:repeat(8,minmax(0,1fr));">${strangeHtml75}</div>
-            </div>
+          <div class="l75-grid-9x9" style="grid-template-columns:repeat(10,minmax(0,1fr));max-width:760px;">${cells75Html}</div>
+          <div class="l75-legend">
+            <span><strong style="color:#38bdf8;">■ Viền xanh dương:</strong> 40 ô Mập Mạp (2 khối 4×5, 0 chạm khác loài)</span>
+            <span><strong style="color:#c084fc;">■ Viền tím:</strong> 35 ô Kỳ Dị (9×4 bỏ góc, 0 chạm cùng loài 8 hướng)</span>
+            <span><strong>□ Ô nét đứt:</strong> 15 ô lối đi chữ T (không tính vào 75 ô)</span>
           </div>
         </div>
       </div>`;
