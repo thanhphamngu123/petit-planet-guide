@@ -1130,6 +1130,65 @@ body.theme-light .entry-tag.rare { color: #7e22ce; }
   border-style: dashed;
 }
 
+.l65-mode-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.l65-mode-btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.l65-mode-btn.active {
+  background: #10b981;
+  border-color: #10b981;
+  color: #0b1324;
+}
+
+.l75-grid-9x9 {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 5px;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.l75-cell {
+  min-height: 48px;
+  padding: 4px 2px;
+}
+
+.l75-plump {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.55);
+}
+
+.l75-strange {
+  background: rgba(192, 132, 252, 0.14);
+  border-color: rgba(192, 132, 252, 0.5);
+}
+
+.l75-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
 .mini-cell {
   min-width: 76px;
   padding: 8px 6px;
